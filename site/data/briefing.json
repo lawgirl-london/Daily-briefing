@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-28T14:09:52.058760+00:00",
+ "generated_at": "2026-11-29T14:12:58.621033+00:00",
  "highlights": [
-  "https://www.psypost.org/psychology-says-killing-you-with-kindness-isnt-about-winning-everyones-approval-it-tracks-with-something-far-more-candid/",
-  "https://www.theguardian.com/us-news/2026/nov/28/kratom-synthetic-drug-overdoses-addiction-regulators",
-  "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+  "https://www.psypost.org/few-teens-use-ai-chatbots-for-mental-health-support-and-nearly-all-who-do-also-seek-help-elsewhere/",
+  "https://www.sciencedaily.com/releases/2026/11/261128010154.htm",
+  "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds",
   "https://dailynous.com/2026/11/27/kukla-to-leibniz-university-hannover/",
-  "https://www.theguardian.com/news/2026/nov/28/why-young-people-are-having-less-sex",
-  "https://www.theguardian.com/money/2026/nov/27/how-to-restore-dignity-to-the-world-of-work",
-  "https://www.sciencedaily.com/releases/2026/11/261128010416.htm"
+  "https://www.theguardian.com/lifeandstyle/2026/nov/29/this-is-how-we-do-it-my-husband-was-mean-jessie-tells-me-im-beautiful-a-thousand-times-a-day",
+  "https://www.theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid",
+  "https://www.sciencedaily.com/releases/2026/11/261127203635.htm"
  ],
  "topics": [
   {
@@ -17,57 +17,84 @@
    "color": "#7c5cff",
    "articles": [
     {
-     "title": "Psychology says killing you with kindness isn’t about winning everyone’s approval — it tracks with something far more candid",
-     "url": "https://www.psypost.org/psychology-says-killing-you-with-kindness-isnt-about-winning-everyones-approval-it-tracks-with-something-far-more-candid/",
-     "summary": "When someone tries to \"kill you with kindness,\" it isn't always about wanting everyone's approval. New psychology research links strategic generosity among women to manipulative traits, less genuine warmth, and a surprising willingness to admit it.",
+     "title": "Few teens use AI chatbots for mental health support, and nearly all who do also seek help elsewhere",
+     "url": "https://www.psypost.org/few-teens-use-ai-chatbots-for-mental-health-support-and-nearly-all-who-do-also-seek-help-elsewhere/",
+     "summary": "A survey of more than 24,000 students in England found that only 2.7% used AI chatbots for mental health support. Nearly all also sought help elsewhere, yet around two-thirds still wanted more support.",
      "source": "PsyPost",
-     "published": "2026-11-28T14:00:03+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/11/kindesspsychology.jpg",
+     "published": "2026-11-29T14:00:22+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2025/01/ai-chatbot-chatgpt-artificial-intelligence.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Caffeine reverses social memory deficits caused by sleep deprivation, mouse study finds",
-     "url": "https://www.psypost.org/caffeine-restores-social-memory-in-sleep-deprived-mice/",
-     "summary": "A new study reveals that sleep deprivation disrupts the brain's ability to recognize familiar faces by altering memory-related proteins, but continuous caffeine consumption may reverse this deficit in mice.",
-     "source": "PsyPost",
-     "published": "2026-11-28T12:00:52+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2025/05/caffeine.jpg",
+     "title": "Memory loss may not be the first warning sign of Alzheimer’s",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+     "summary": "Alzheimer’s disease may begin undermining the brain’s ability to adapt long before it affects memory. Researchers discovered that animal models struggled with changing rules months before showing signs of memory impairment. Calming an overactive brain circuit restored cognitive flexibility and reduced the buildup of Alzheimer’s-related amyloid-beta.",
+     "source": "ScienceDaily",
+     "published": "2026-11-29T13:17:14+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/woman-degenerative-brain-disease.webp",
      "topic": "psychology"
     },
     {
-     "title": "When it comes to wanting a partner, sexual satisfaction and sex frequency tell different stories",
-     "url": "https://www.psypost.org/when-it-comes-to-wanting-a-partner-sexual-satisfaction-and-sex-frequency-tell-different-stories/",
-     "summary": "Do single men and women show different patterns when their intimate lives shift? Following more than 3,400 never-married adults across 14 annual surveys, researchers found an unexpectedly similar pattern for both sexes.",
+     "title": "BDSM practitioners report higher well-being and more secure attachments than the general public",
+     "url": "https://www.psypost.org/bdsm-practitioners-report-higher-well-being-and-more-secure-attachments-than-the/",
+     "summary": "Despite persistent social stigma, new research reveals that BDSM practitioners tend to have higher levels of well-being, more secure relationship attachments, and lower neuroticism than those who do not engage in the practices.",
      "source": "PsyPost",
-     "published": "2026-11-28T11:00:49+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/01/couple-in-bed.jpg",
+     "published": "2026-11-29T13:00:17+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/05/handcuffs-on-bed.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Dysfunctional family patterns linked to adolescent depressive symptoms",
-     "url": "https://www.psypost.org/how-emotional-abuse-and-family-dynamics-shape-teen-depression-over-time/",
-     "summary": "A new longitudinal study tracks how verbal hostility at home disrupts family communication and increases the risk of depressive symptoms in teenagers over a one-year period.",
+     "title": "New study links teacher use of correct pronouns to modestly better well-being across entire student body",
+     "url": "https://www.psypost.org/new-study-links-teacher-use-of-correct-pronouns-to-modestly-better-well-being-across-entire-student-body/",
+     "summary": "Students whose teachers consistently use their correct pronouns report modestly better well-being, feeling safer, less lonely, and more certain that they matter, according to a study of 42,000+ Ontario adolescents in Journal of Youth and Adolescence.",
      "source": "PsyPost",
-     "published": "2026-11-27T23:00:32+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2025/10/depressed-teen.jpg",
+     "published": "2026-11-29T12:00:17+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2022/07/teacher-in-classroom-with-students.jpg",
      "topic": "psychology"
     },
     {
-     "title": "More REM sleep is linked to lower risk of dozens of diseases, wearable data from 95,000 adults suggest",
-     "url": "https://www.psypost.org/more-rem-sleep-is-linked-to-lower-risk-of-dozens-of-diseases-wearable-data-from-95000-adults-suggest/",
-     "summary": "Sleeping less than five hours a night was linked to higher risks of 37 conditions, from dementia to heart failure, in a study that tracked sleep with wrist-worn devices rather than self-reports.",
-     "source": "PsyPost",
-     "published": "2026-11-27T21:00:28+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2025/01/sleeping-man.jpg",
+     "title": "Are we in the middle of a crisis of relational intelligence?",
+     "url": "https://www.theguardian.com/books/2026/nov/29/are-we-in-the-middle-of-a-crisis-of-relational-intelligence",
+     "summary": "Devices allow us to disconnect from everyday experience – and we’re paying the price in social skill A few weeks ago, I walked into my office building when the doorman, who’s been working at New York University for decades, came barrelling out of his security booth. He was irritated as hell. “MISS, I NEED TO SEE YOUR ID!” The student he began chasing should have known this, but she carried on walking, eyes forward.…",
+     "source": "The Guardian",
+     "published": "2026-11-29T12:00:08+00:00",
+     "image": "https://i.guim.co.uk/img/media/50de2a3b11684a1e8c6a0870d0da90050c03b8b8/37_49_1773_1418/master/1773.jpg?width=700&quality=85&auto=format&fit=max&s=128995c6131e78c5b1d45caa5f30d0a8",
      "topic": "psychology"
     },
     {
-     "title": "Your scrambled eggs aren’t just breakfast — scientists found eating at least five a week is linked to a 27 percent lower Alzheimer’s risk",
-     "url": "https://www.psypost.org/your-scrambled-eggs-arent-just-breakfast-scientists-found-eating-at-least-five-a-week-is-linked-to-a-27-percent-lower-alzheimers-risk/",
-     "summary": "You may not need to eat eggs every morning for them to matter as you age. Large-scale research suggests that even occasional egg consumption — compared with skipping them altogether — tracks with a noticeably lower risk of Alzheimer's disease.",
+     "title": "Psychology says people who volunteer for reality dating shows aren’t begging for reassurance — they actually tended to worry less about romantic rejection",
+     "url": "https://www.psypost.org/psychology-says-people-who-volunteer-for-reality-dating-shows-arent-begging-for-reassurance-they-actually-tended-to-worry-less-about-romantic-rejection/",
+     "summary": "Viewers often assume reality dating show contestants are secretly insecure or fiercely competitive, but psychology research points in a different direction. Signing up to date on camera actually tracks with bold, admiration-seeking confidence, less fear of romantic rejection, and basing self-worth on physical appearance.",
      "source": "PsyPost",
-     "published": "2026-11-27T19:00:30+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/11/eggs.jpg",
+     "published": "2026-11-29T11:00:09+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/11/reality-tv-dating.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "Why do people love true crime? New study points to curiosity about dangerous minds",
+     "url": "https://www.psypost.org/why-do-people-love-true-crime-new-study-points-to-curiosity-about-dangerous-minds/",
+     "summary": "People who consume more true crime tend to be curious about the minds of dangerous people rather than violence itself, and they show little sign of poorer mental health",
+     "source": "PsyPost",
+     "published": "2026-11-28T21:00:55+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2018/06/brain-1.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "Psychology says reading on your own every day isn’t shutting people out — it tracks with feeling less lonely than monthly group activities",
+     "url": "https://www.psypost.org/psychology-says-reading-on-your-own-every-day-isnt-shutting-people-out-it-tracks-with-feeling-less-lonely-than-monthly-group-activities/",
+     "summary": "Standard advice for loneliness usually pushes volunteering or joining a class, but a quieter routine stood out in new psychology research. Across 31,935 older adults, a daily reading habit tracked with lower loneliness in ways that monthly group activities and daily crosswords didn't.",
+     "source": "PsyPost",
+     "published": "2026-11-28T19:00:06+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/11/psychology-reading.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "A single psychedelic dose may relieve depression in just 48 hours",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261126063324.htm",
+     "summary": "A single dose of psilocybin, the psychedelic compound in magic mushrooms, significantly reduced depressive symptoms within days, with patients reporting benefits lasting more than three months. The findings suggest a promising fast-acting alternative to traditional antidepressants, although questions remain about its long-term effectiveness and safety.",
+     "source": "ScienceDaily",
+     "published": "2026-11-28T02:12:41+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/psychedelics-sync-neurons-consciousness-psychosis.webp",
      "topic": "psychology"
     },
     {
@@ -114,33 +141,6 @@
      "published": "2026-11-25T09:30:54+00:00",
      "image": "https://www.sciencedaily.com/images/1920/human-vs-ai-brain-thought-consciousness.webp",
      "topic": "psychology"
-    },
-    {
-     "title": "Stanford scientists discover 3 hidden brain types behind ADHD and anxiety",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261124055713.htm",
-     "summary": "An AI-powered analysis of thousands of children's brain scans has revealed three distinct brain types underlying ADHD and anxiety that do not neatly fit traditional diagnoses. These hidden biological patterns can appear before a diagnosis is made, potentially enabling earlier detection and more effective, personalized treatments.",
-     "source": "ScienceDaily",
-     "published": "2026-11-25T04:11:59+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/human-head-adhd-mental-health.webp",
-     "topic": "psychology"
-    },
-    {
-     "title": "New nose drops restore youthful memory and fight Alzheimer’s in aging mice",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261123005337.htm",
-     "summary": "A revolutionary new nasal treatment has restored youthful learning and memory performance in aging mice while preventing severe cognitive decline in mice with Alzheimer’s-like disease. Developed using technology similar to COVID-19 mRNA vaccines, the nose drops stimulate production of a brain-protecting protein that strengthens neurons and supports memory. Remarkably, the treatment preserved brain function without…",
-     "source": "ScienceDaily",
-     "published": "2026-11-24T23:31:52+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/senior-man-nasal-spray-nose-drops.webp",
-     "topic": "psychology"
-    },
-    {
-     "title": "Scientists discover a new type of depression that common antidepressants struggle to treat",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261123005352.htm",
-     "summary": "Researchers have discovered a new subtype of depression that may affect nearly one in four people with severe, recurrent, or persistent depression. Known as \"circadian depression,\" it is linked to the body's internal clock and is associated with night owl tendencies, excessive sleep, persistent exhaustion, and more severe symptoms. Traditional antidepressants often work less effectively for these individuals…",
-     "source": "ScienceDaily",
-     "published": "2026-11-24T10:47:51+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/happy-and-sad-smiley-faces-depression.webp",
-     "topic": "psychology"
     }
    ],
    "sources": [
@@ -171,129 +171,129 @@
    "color": "#0fa3b1",
    "articles": [
     {
-     "title": "US regulators eye kratom as overdose deaths mount",
-     "url": "https://www.theguardian.com/us-news/2026/nov/28/kratom-synthetic-drug-overdoses-addiction-regulators",
-     "summary": "Kratom advocates say a ‘critical distinction’ should be made between natural and chemically enhanced versions of drug The US government is paying more attention to kratom after the apparent overdose deaths of young people, but advocates say the synthetic drug hurting people is not the same as the supplement and users should be aware of the difference. But chemical dependency specialists and law enforcement figures…",
+     "title": "A single injection could lubricate joints and fight osteoarthritis for weeks",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128010154.htm",
+     "summary": "Researchers at the University at Buffalo have developed an innovative injectable hydrogel that could transform the treatment of osteoarthritis by simultaneously lubricating damaged joints and delivering medication for weeks at a time. After a single injection, the liquid transforms into a slippery, semi-solid gel at body temperature, creating a reservoir that gradually releases therapeutic compounds directly into…",
+     "source": "ScienceDaily",
+     "published": "2026-11-29T13:26:57+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/human-anatomy-knee-joint-treatment-osteoarthritis-injection.webp",
+     "topic": "medicine"
+    },
+    {
+     "title": "Memory loss may not be the first warning sign of Alzheimer’s",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+     "summary": "Alzheimer’s disease may begin undermining the brain’s ability to adapt long before it affects memory. Researchers discovered that animal models struggled with changing rules months before showing signs of memory impairment. Calming an overactive brain circuit restored cognitive flexibility and reduced the buildup of Alzheimer’s-related amyloid-beta.",
+     "source": "ScienceDaily",
+     "published": "2026-11-29T13:17:14+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/woman-degenerative-brain-disease.webp",
+     "topic": "medicine"
+    },
+    {
+     "title": "Menopause hormone therapy prescriptions surge 141% as patients face shortages",
+     "url": "https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages",
+     "summary": "Driven partly by social media and changes to FDA warnings, some patients have struggled to find estrogen patches Prescriptions for menopause hormone treatments have increased by 141%, according to a new study – and patients are struggling with shortages, especially of estrogen patches, across the country as social media influencers tout the medications and federal regulators remove black-box warnings. “There…",
      "source": "The Guardian",
-     "published": "2026-11-28T14:00:41+00:00",
-     "image": "https://i.guim.co.uk/img/media/ff7d23ea446082e78dd36a6e9762ef42de900ef0/259_0_4320_3456/master/4320.jpg?width=700&quality=85&auto=format&fit=max&s=8dcdbe50cae7f72397874bb3efa1f41e",
+     "published": "2026-11-29T13:00:11+00:00",
+     "image": "https://i.guim.co.uk/img/media/f6aff90d08ae354aa3712143208fd0a6c2ae7502/480_0_4800_3840/master/4800.jpg?width=700&quality=85&auto=format&fit=max&s=f3c67cc3f070b0383425a79e23e9f532",
      "topic": "medicine"
     },
     {
-     "title": "Scientists may have discovered the hidden root cause of allergies",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
-     "summary": "Scientists are challenging decades of medical thinking with a surprising hypothesis that allergies may begin with an energy failure inside the body's protective barrier cells rather than an overactive immune system. When these cells cannot cope with environmental stresses, they may trigger the immune reactions associated with eczema, food allergies, and other allergic conditions.",
-     "source": "ScienceDaily",
-     "published": "2026-11-28T13:58:25+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/woman-suffering-from-allergies.webp",
-     "topic": "medicine"
-    },
-    {
-     "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-     "summary": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimic some of the benefits of eating less and help people stay healthier for longer.",
-     "source": "ScienceDaily",
-     "published": "2026-11-28T13:44:12+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/longevity-anti-aging-beauty-skincare.webp",
-     "topic": "medicine"
-    },
-    {
-     "title": "MIT scientists discover a hidden switch that helps colon cancer spread",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261126063326.htm",
-     "summary": "Scientists have discovered a hidden biological pathway that allows colon cancer to spread and found that a high-fat diet can amplify its activity in mice. Blocking this pathway could offer a powerful new strategy for preventing potentially deadly metastasis.",
-     "source": "ScienceDaily",
-     "published": "2026-11-28T13:20:15+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/colon-cancer.webp",
-     "topic": "medicine"
-    },
-    {
-     "title": "New cancer drug tears down tumors’ walls and unleashes the immune system",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261126063318.htm",
-     "summary": "A promising experimental drug breaks down the protective barriers that many deadly cancers use to hide from the immune system. In mice, it eliminated aggressive pancreatic tumors, prevented breast cancer from spreading, and made otherwise resistant tumors vulnerable to immunotherapy. The treatment also created lasting immune memory that protected animals against future tumors.",
-     "source": "ScienceDaily",
-     "published": "2026-11-28T12:54:23+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/destroying-cancer-tumor-from-inside-out.webp",
-     "topic": "medicine"
-    },
-    {
-     "title": "Sleeping 9 hours a night after 50 may be a surprising warning sign",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261127203617.htm",
-     "summary": "A large Finnish study suggests that how well and how long you sleep after age 50 may influence the length of your working career. Both severely disrupted sleep and sleeping nine or more hours a night were associated with spending less time in the workforce.",
-     "source": "ScienceDaily",
-     "published": "2026-11-28T12:04:21+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/middle-aged-man-sleeping-in-bed.webp",
-     "topic": "medicine"
-    },
-    {
-     "title": "‘I thought I could outsmart biology’: more and more women are freezing their eggs – but what happens next?",
-     "url": "https://www.theguardian.com/society/2026/nov/28/more-women-freezing-eggs-ivf-what-happens-next",
-     "summary": "The procedure has never been more popular, with high-profile women such as Alexandria Ocasio-Cortez publicly getting in on the act. But outcomes vary. Women around the world tell their stories Earlier this year, US congresswoman Alexandria Ocasio-Cortez made an announcement that many interpreted as a sign of a future presidential run. It had nothing to do with policies or elections. Instead, she was freezing her…",
-     "source": "The Guardian",
-     "published": "2026-11-28T12:00:38+00:00",
-     "image": "https://i.guim.co.uk/img/media/ca6e976a85c2d8d374f9d6ab09102ad6a40441ee/128_0_6750_5400/master/6750.jpg?width=700&quality=85&auto=format&fit=max&s=9988853de75999a71b83430f43501abf",
-     "topic": "medicine"
-    },
-    {
-     "title": "New project to provide free mental health courses",
-     "url": "https://www.bbc.co.uk/news/articles/c8vg2ndz0d1zo?at_medium=RSS&at_campaign=rss",
-     "summary": "There will be free courses on mental health, wellbeing, recovery, personal growth and creativity.",
-     "source": "BBC Health",
-     "published": "2026-11-28T09:45:27+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/473f/live/878692a0-e9d7-11f1-a652-278841d9ecc5.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "New once-daily pill slashes “bad” cholesterol by up to 65%",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
-     "summary": "A newly approved once-daily pill can slash \"bad\" cholesterol by up to 65%, delivering the benefits of powerful injectable cholesterol-lowering drugs without the needles. With relatively few side effects, enlicitide could open up new treatment possibilities for people struggling to control their cholesterol.",
-     "source": "ScienceDaily",
-     "published": "2026-11-28T09:37:58+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/cholesterol-plaque-buildup-narrowed-blood-vessel.webp",
-     "topic": "medicine"
-    },
-    {
-     "title": "Mental health patients refusing NHS treatment over shared therapy notes",
-     "url": "https://www.theguardian.com/society/2026/nov/28/mental-health-patients-refusing-nhs-treatment-medical-history-shared",
-     "summary": "Exclusive: Uploading of intimate psychiatric information to wider medical records prompts some to shun support altogether Some psychiatric patients are refusing treatment over the NHS adding intimate details from therapy sessions to their medical notes, fuelling fears that breaching privacy is posing a risk to health, the Guardian can reveal. One stopped medical care for a heart condition when he discovered that…",
-     "source": "The Guardian",
-     "published": "2026-11-28T06:47:29+00:00",
-     "image": "https://i.guim.co.uk/img/media/004c94c765569b58a3c94c48e641df8c020432a6/605_0_6030_4827/master/6030.jpg?width=700&quality=85&auto=format&fit=max&s=8523fcf770d28aba046a34626b56c8fd",
-     "topic": "medicine"
-    },
-    {
-     "title": "Why young people are having less sex, according to an ethicist, a matchmaker … and you",
-     "url": "https://www.theguardian.com/news/2026/nov/28/why-young-people-are-having-less-sex",
-     "summary": "As theories fly about the latest ‘sex slump’, the Guardian sought the views of people with their finger on the non-racing pulse How was it for you: is having sex good for your health? When it comes to sex, or the lack of it, everyone has a theory. Porn is to blame, say some. For others, it’s dating apps. Men fearing rejection, and women preferring pilates, may be factors too. The reasons for it may not be clear, but…",
-     "source": "The Guardian",
-     "published": "2026-11-28T06:00:34+00:00",
-     "image": "https://i.guim.co.uk/img/media/f0475626050407111ec20fb510bef09ace353917/0_1006_4000_3200/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=4ba3e2f8ca6d9b77d641e899db1fd813",
-     "topic": "medicine"
-    },
-    {
-     "title": "How was it for you: is having sex good for your health?",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/nov/28/sex-good-for-your-health-benefits",
-     "summary": "Recent surveys suggest young people are having less sex. Are they missing out on health benefits? Why young people are having less sex, according to an ethicist, a matchmaker … and you While recent surveys suggest young people might be having less sex , experts say those who fancy it may experience a variety of health benefits. We take a look at the evidence.",
-     "source": "The Guardian",
-     "published": "2026-11-28T06:00:32+00:00",
-     "image": "https://i.guim.co.uk/img/media/cf9edf0636ec8a43bafa96a9978933bf2315dd76/1087_0_5150_4121/master/5150.jpg?width=700&quality=85&auto=format&fit=max&s=fba3246c4516b8b1905c7fc34c94b934",
-     "topic": "medicine"
-    },
-    {
-     "title": "Pharmacies get new powers to swap prescriptions during shortages",
-     "url": "https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro?at_medium=RSS&at_campaign=rss",
-     "summary": "If a medicine is out of stock, staff can offer the same drug in a different strength or form, like a capsule instead of a pill.",
-     "source": "BBC Health",
-     "published": "2026-11-28T06:00:11+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1d4d/live/7569eb90-ea5d-11f1-89b9-f318b11567ea.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "The sleepy sickness in Vilhelmina—100-year-old mystery investigated",
-     "url": "https://medicalxpress.com/news/2026-11-sleepy-sickness-vilhelmina-year-mystery.html",
-     "summary": "Researchers at CEDAR have studied and perhaps found an important piece in understanding one of the biggest medicinal mysteries of our time: the Sleepy Sickness that swept over Europe in the early 1900´s. During the 1920's, Sweden was one of the hardest-hit countries in the world, with the highest number of reported cases in Västerbotten, and especially the inland community of Vilhelmina.",
+     "title": "Thousands of training trials reveal how motor skills improve beyond initial gains",
+     "url": "https://medicalxpress.com/news/2026-11-thousands-trials-reveal-motor-skills.html",
+     "summary": "Learning to move in unfamiliar conditions, for instance while using a new tool or after a physical injury, often involves a trial-and-error process. This learning can be done via sensorimotor adaptation, which entails adjusting movements based on information gathered via the senses.",
      "source": "Medical Xpress",
-     "published": "2026-11-28T03:40:02+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-sleepy-sickness-in.jpg",
+     "published": "2026-11-29T13:00:04+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/motor-skills-improve-w.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Paramedic talks mental health with Prince William",
+     "url": "https://www.bbc.co.uk/news/articles/cq0l36pdknp1o?at_medium=RSS&at_campaign=rss",
+     "summary": "Joe Cartwright says more support is needed for front-line workers who are dealing with trauma.",
+     "source": "BBC Health",
+     "published": "2026-11-29T12:22:07+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dc59/live/ce53f7b0-e99e-11f1-b880-15b494ba858d.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Table for one: Why my self-care treat is a fancy meal on my own",
+     "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+     "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+     "source": "BBC Health",
+     "published": "2026-11-29T10:42:17+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3f61/live/b46e53f0-ea3d-11f1-99a1-253766e7ad8b.png",
+     "topic": "medicine"
+    },
+    {
+     "title": "LSD and psilocybin leave surprisingly different marks on the brain",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+     "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each drug produced a unique pattern of brain activity, with differences still detectable a week later.",
+     "source": "ScienceDaily",
+     "published": "2026-11-29T09:13:43+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/magic-mushrooms-psilocybin-brain-therapy.webp",
+     "topic": "medicine"
+    },
+    {
+     "title": "Bargain hunting at 4.30am and hiding post from my family: am I addicted to Vinted?",
+     "url": "https://www.theguardian.com/money/2026/nov/29/vinted-shopping-am-i-addicted",
+     "summary": "The experts who treat gambling and substance misuse are increasingly seeing online shopping addicts, too. But fixing the problem isn’t as simple as just deleting the apps One Monday morning, eight days before I got married, I sat on my bathroom floor staring at my phone, convinced that the success of the wedding depended on whether I bought the Prada patent peep-toes or the Miu Miu wedges with small, triangular…",
+     "source": "The Guardian",
+     "published": "2026-11-29T06:00:03+00:00",
+     "image": "https://i.guim.co.uk/img/media/6849cebc9e2cb1a0a6e85c8c1c710d8d91142b42/651_1770_4237_3387/master/4237.jpg?width=700&quality=85&auto=format&fit=max&s=e46d113fd7795ab7912d029d9cc1579b",
+     "topic": "medicine"
+    },
+    {
+     "title": "Why damaged nerves struggle to heal may come down to a single protein",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+     "summary": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spinal cord injuries and other neurological conditions.",
+     "source": "ScienceDaily",
+     "published": "2026-11-29T00:58:19+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/neurons-electrical-signal-regeneration.webp",
+     "topic": "medicine"
+    },
+    {
+     "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
+     "url": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
+     "summary": "The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex.",
+     "source": "BBC Health",
+     "published": "2026-11-29T00:06:11+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2f9c/live/e8884040-ea76-11f1-99b6-a35a62fa4264.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Brain scans reveal that autistic brains are far more diverse than expected",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
+     "summary": "Brain scans taken during movie viewing revealed that people with and without autism process the same scenes surprisingly similarly on average, but individual responses vary much more among those with autism. The findings suggest that the key to better understanding autism may lie in individual brain differences rather than broad group comparisons.",
+     "source": "ScienceDaily",
+     "published": "2026-11-28T23:51:04+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/brain-scan-mri.webp",
+     "topic": "medicine"
+    },
+    {
+     "title": "Investigation under way into E.coli outbreak linked to nursery",
+     "url": "https://www.bbc.co.uk/news/articles/c3j4ryq2nv4zo?at_medium=RSS&at_campaign=rss",
+     "summary": "The Public Health Agency is managing the outbreak, but did not confirm how many children have been affected.",
+     "source": "BBC Health",
+     "published": "2026-11-28T23:41:19+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5260/live/915e7310-2404-11ef-b479-218cd9628f98.png",
+     "topic": "medicine"
+    },
+    {
+     "title": "Why a common cold can trigger an asthma flare: A single protein may fuel two kinds of inflammation",
+     "url": "https://medicalxpress.com/news/2026-11-common-cold-trigger-asthma-flare.html",
+     "summary": "A common cold can quickly trigger an asthma episode, with respiratory viruses such as rhinovirus being among the most common culprits. During these viral flare-ups, levels of G-CSF (granulocyte colony-stimulating factor) rise in the body. This growth factor protein regulates the production, release and survival of neutrophils, a type of white blood cell that helps fight infections. A recent study investigated how…",
+     "source": "Medical Xpress",
+     "published": "2026-11-28T18:40:01+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-study-reveals-the.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
+     "url": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
+     "summary": "The first minister urged people to attend medical appointments after a leaked report highlighted avoidable deaths at NHS Grampian.",
+     "source": "BBC Health",
+     "published": "2026-11-28T18:02:35+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8f59/live/5bfce680-eb39-11f1-b514-bbaea63b50f5.jpg",
      "topic": "medicine"
     }
    ],
@@ -331,129 +331,129 @@
    "color": "#e4572e",
    "articles": [
     {
-     "title": "Argentina's bid to stop Falklands oil drilling rejected",
-     "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-     "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+     "title": "Almost 25% of Tory voters will back Labour to block Reform, survey finds",
+     "url": "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds",
+     "summary": "Compass report argues Burnham can unite a highly volatile electorate with ‘shared progressive vision’ Nearly a quarter of Conservative voters are willing to switch to Labour to block Reform UK, according to a study that shows how important tactical voting is expected to be at the next election. The survey by the leftwing group Compass shows 22% of Tory voters say they would vote Labour in a two-way marginal seat…",
+     "source": "The Guardian",
+     "published": "2026-11-29T14:03:55+00:00",
+     "image": "https://i.guim.co.uk/img/media/7521773ba2d633a233b9bfa25ed3e56ef67d746e/0_265_2077_1661/master/2077.jpg?width=700&quality=85&auto=format&fit=max&s=8c54f0429547526dc08b048b5f1bd0be",
+     "topic": "world"
+    },
+    {
+     "title": "With Victoria entering ‘uncharted territory’, are the Greens ready to be opposition – while Labor becomes a party of activism?",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism",
+     "summary": "Although Labor may overtake them as counting progresses, Greens currently have secured more seats in the state’s lower house Live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast For a moment, it seemed the political landscape of Victoria had flipped on its head. As an outgoing Labor MP suggested chaining themselves to public infrastructure as an activist, the Greens…",
+     "source": "The Guardian",
+     "published": "2026-11-29T14:00:14+00:00",
+     "image": "https://i.guim.co.uk/img/media/5e1f13d875d7839bd76a427c4361b528917960ec/762_682_3033_2427/master/3033.jpg?width=700&quality=85&auto=format&fit=max&s=bae62a955b7c9fc757aa2b01e8661d98",
+     "topic": "world"
+    },
+    {
+     "title": "Angus Taylor urged to copy Victorian Liberals playbook to defeat federal Labor",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor",
+     "summary": "Liberal figures point to disciplined focus on unity and economic fears amid Labor concern that inflation a sore point for Albanese government Beleaguered federal Liberals say Jess Wilson’s victory in Victoria provides a playbook for Angus Taylor at the next election, insisting a relentless focus on voters’ economic concerns and party competence is required to challenge a Labor party severely wounded. Just as the…",
+     "source": "The Guardian",
+     "published": "2026-11-29T14:00:14+00:00",
+     "image": "https://i.guim.co.uk/img/media/f5c0e817f6d8f3d2a889c0b8c9155c2946110536/1239_0_4075_3260/master/4075.jpg?width=700&quality=85&auto=format&fit=max&s=cf0c448c0db47f346f1bcd642a964423",
+     "topic": "world"
+    },
+    {
+     "title": "Farmers and traditional owners form unlikely alliance to prevent NT becoming datacentre ‘dumping ground’",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
+     "summary": "Regional communities fear they will pay price of urban datacentre backlash, with proposals including a hyperscale campus 370km south of Katherine Get our daily political email , free app or daily news podcast New alliances are being formed between cattle farmers, traditional owners and other residents in the Northern Territory, an environment group has said, amid fears the territory will become a dumping ground for…",
+     "source": "The Guardian",
+     "published": "2026-11-29T14:00:13+00:00",
+     "image": "https://i.guim.co.uk/img/media/267fc4586e61640e75f202191e8e14ffe3f1d383/362_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=ab4657c5254d7628ff73c5fac5c21017",
+     "topic": "world"
+    },
+    {
+     "title": "Christmas comes earlier as more Britons order trees and party food in November",
+     "url": "https://www.theguardian.com/business/2026/nov/29/christmas-earlier-order-trees-party-food-november",
+     "summary": "RHS Christmas tree purchases up 70% compared with 2024 in first week of sales, while mince pies also popular It may feel like Christmas comes earlier every year but in 2026 it actually has – with mince pies flying off the shelves, record sales of Christmas trees in November, and people streaming festive tunes earlier than ever before. During the first week of sales at Royal Horticultural Society (RHS) plant centres…",
+     "source": "The Guardian",
+     "published": "2026-11-29T14:00:12+00:00",
+     "image": "https://i.guim.co.uk/img/media/aca1df96c716e6a16b1470de589ad705a54d8397/0_0_7057_5645/master/7057.jpg?width=700&quality=85&auto=format&fit=max&s=30c75e9259e87eea28d155ca99e8fa28",
+     "topic": "world"
+    },
+    {
+     "title": "‘Big bang’ reform of UK electricity prices needed to revive industry, firms say",
+     "url": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
+     "summary": "Lobby group Made UK says bringing down cost will be one of first tests of Burnham’s reindustrialisation drive in 10-year plan Britain’s manufacturers are calling for a “big bang” reform of electricity prices, claiming it would reduce inflation and increase economic growth, as well as cutting bills for industry. Modelling commissioned by the lobby group Make UK suggests that moving policy costs, including the cost of…",
+     "source": "The Guardian",
+     "published": "2026-11-29T14:00:12+00:00",
+     "image": "https://i.guim.co.uk/img/media/2392e781bcf08b221e2140bf7642849901a7a97f/582_27_2418_1934/master/2418.jpg?width=700&quality=85&auto=format&fit=max&s=c9ec9d88a715a8dd536656191514eb88",
+     "topic": "world"
+    },
+    {
+     "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
+     "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss",
+     "summary": "The Iranian government has printed money to plug budget holes, amid economic crisis.",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T13:45:06+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2022/06/000_1AJ432.jpg?resize=1920%2C1440",
+     "topic": "world"
+    },
+    {
+     "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
+     "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
+     "summary": "Saudi-led coalition spokesman Turki al-Maliki says the 'best solution is the political solution'.",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T13:40:35+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0c0e54-1795952212.jpg?resize=1920%2C1440",
+     "topic": "world"
+    },
+    {
+     "title": "Arsenal vs Manchester City LIVE: Premier League",
+     "url": "https://www.aljazeera.com/sports/liveblog/2026/11/29/arsenal-vs-manchester-city-live-premier-league?traffic_source=rss",
+     "summary": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T13:30:00+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0c1be076-1795955680.jpg?resize=1920%2C1440",
+     "topic": "world"
+    },
+    {
+     "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
+     "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
+     "summary": "The talks come a month after October 27 elections left neither political bloc with majority to form government.",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T13:26:13+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261129__D8XT3T3__v1__HighRes__FilesComboIsraelPoliticsGovernmentTalks-1795945268.jpg?resize=1920%2C1440",
+     "topic": "world"
+    },
+    {
+     "title": "Sudan’s disappeared: Displacement and detentions tear families apart",
+     "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss",
+     "summary": "Thousands of Sudanese have gone missing in a war that has divided the country.",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T13:14:03+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/4U0A1951-copy-1795935799.jpg?resize=1920%2C1440",
+     "topic": "world"
+    },
+    {
+     "title": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
+     "url": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
+     "summary": "Aden, the government's interim capital and Yemen's aid hub, could be the next front line.",
+     "source": "Al Jazeera",
+     "published": "2026-11-29T13:12:25+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-09-23T161511Z_681813577_RC2XONAJUBHN_RTRMADP_3_IRAN-CRISIS-YEMEN-DISPLACED-1795948173.jpg?resize=1200%2C675",
+     "topic": "world"
+    },
+    {
+     "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+     "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+     "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
      "source": "BBC World",
-     "published": "2026-11-28T13:36:36+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
+     "published": "2026-11-29T12:51:56+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
      "topic": "world"
     },
     {
-     "title": "Putin unveils new nuclear submarine",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
-     "summary": "Russian President Vladimir Putin attended the commissioning of the nuclear-powered submarine in Russia.",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T13:32:51+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795872738.jpg?resize=1920%2C1080&quality=80",
-     "topic": "world"
-    },
-    {
-     "title": "Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making",
-     "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb",
-     "summary": "Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate ‘wild’ success Full report: Victorian Coalition wins majority government as Labor suffers historic defeat ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Victoria election live results: votes tracker, map and seat counts It is difficult to overstate how far the…",
-     "source": "The Guardian",
-     "published": "2026-11-28T13:31:11+00:00",
-     "image": "https://i.guim.co.uk/img/media/410de3602ab2ab8903a9af5f132992edaef060f8/918_0_6498_5199/master/6498.jpg?width=700&quality=85&auto=format&fit=max&s=8730d4693487c81dd14b0fcb36eaea1c",
-     "topic": "world"
-    },
-    {
-     "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
-     "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
-     "summary": "An international tribunal refuses Buenos Aires's application, giving the green light to the project off the disputed region.",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T13:24:24+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6af429fa4f-1794386426.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "Argentina fails to block oil drilling off Falkland Islands",
-     "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
-     "summary": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an offshore oil project vital to the future of the British overseas territory. An application by the South American country for suspension of the Sea Lion project…",
-     "source": "The Guardian",
-     "published": "2026-11-28T13:22:10+00:00",
-     "image": "https://i.guim.co.uk/img/media/32371dbe4bb863597422e9658bc6f2ab94586f6c/301_0_2043_1635/master/2043.jpg?width=700&quality=85&auto=format&fit=max&s=57c51b42f3636da8725143b9c0acd2c1",
-     "topic": "world"
-    },
-    {
-     "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
-     "url": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
-     "summary": "A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T13:12:56+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0aae5963eb4-1795862105.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
-     "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
-     "summary": "Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government See all of our Victorian state election coverage Get our daily political email , free app or daily news podcast…",
-     "source": "The Guardian",
-     "published": "2026-11-28T13:06:42+00:00",
-     "image": "https://i.guim.co.uk/img/media/70dd71dda5062cecb8d206d21febef2cfb8c172f/275_0_3756_3005/master/3756.jpg?width=700&quality=85&auto=format&fit=max&s=66a1a30cb127ef1e54d9dd2091e4234e",
-     "topic": "world"
-    },
-    {
-     "title": "Black barrister tells of racist abuse after Rupert Lowe viral tweet",
-     "url": "https://www.theguardian.com/law/2026/nov/28/black-barrister-tells-of-racist-abuse-after-rupert-lowe-viral-tweet",
-     "summary": "Exclusive: Hard-right MP claimed photo featuring Joseph Ashong was sign of discrimination against white Britons A newly qualified black barrister who took part in a group photo that went viral after Rupert Lowe cited the image as evidence of discrimination against white Britons has said he has never before experienced such racism in the UK. Joseph Ashong, who was in a cohort attending their “call to the bar”…",
-     "source": "The Guardian",
-     "published": "2026-11-28T13:00:40+00:00",
-     "image": "https://i.guim.co.uk/img/media/af42e39c8f8a57455f945e49972147e7db725e9b/364_341_1213_970/master/1213.jpg?width=700&quality=85&auto=format&fit=max&s=224a59c09278ae57df2e321258daa95f",
-     "topic": "world"
-    },
-    {
-     "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
-     "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
-     "summary": "The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T12:56:53+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-27T084023Z_1981778991_RC2KVS9E178Z_RTRMADP_3_NORSE-ATLANTIC-LIQUIDITY-1795868147_9dd6c1-1795868228.jpg?resize=1200%2C630&quality=80",
-     "topic": "world"
-    },
-    {
-     "title": "Channel 4 defends controversial Huw Edwards documentary",
-     "url": "https://www.theguardian.com/media/2026/nov/28/channel-4-defends-controversial-huw-edwards-documentary",
-     "summary": "Film following disgraced former BBC presenter for almost a year faces fierce backlash ahead of airing on 1 December Channel 4 has defended its controversial Huw Edwards documentary, with the broadcaster saying the film does not diminish the “seriousness” of his actions nor “entitle him to sympathy, redemption or rehabilitation”. The film, Huw Edwards – Guilty , which has followed the disgraced former BBC presenter…",
-     "source": "The Guardian",
-     "published": "2026-11-28T12:50:55+00:00",
-     "image": "https://i.guim.co.uk/img/media/c762cb369cb53cb43446c4ab8e110d573bb1a3f3/324_0_2076_1660/master/2076.jpg?width=700&quality=85&auto=format&fit=max&s=43742933360164c7319c55ef23f1575f",
-     "topic": "world"
-    },
-    {
-     "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-     "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-     "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+     "title": "Why Spain's election is so important",
+     "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+     "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
      "source": "BBC World",
-     "published": "2026-11-28T12:49:44+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg",
-     "topic": "world"
-    },
-    {
-     "title": "Wilson vows to ‘bring back hope’ after historic victory in Vic election – as it happened",
-     "url": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
-     "summary": "This blog is now closed. Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making Election winners and losers – in pictures…",
-     "source": "The Guardian",
-     "published": "2026-11-28T12:38:46+00:00",
-     "image": "https://i.guim.co.uk/img/media/bb2db059012c85c6edac6613a79e6cc7f16055f1/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=0936667ff4e961110f2f29ce094eac83",
-     "topic": "world"
-    },
-    {
-     "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
-     "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
-     "summary": "Voters across Taiwan have cast ballots for mayors, council members and other local leaders.",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T12:36:19+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261128__D8VZ8VP__v1__MidRes__TaiwanPoliticsVote-1795866735.jpg?resize=1200%2C630",
-     "topic": "world"
-    },
-    {
-     "title": "Tarantulas, scorpions and more found in luggage at Peru airport",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/tarantulas-scorpions-and-more-found-in-luggage-at-peru-airport?traffic_source=rss",
-     "summary": "Tarantulas, scorpions and more found in luggage at Peru airport",
-     "source": "Al Jazeera",
-     "published": "2026-11-28T12:21:52+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795868503.jpg?resize=1920%2C1080&quality=80",
+     "published": "2026-11-29T08:41:47+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg",
      "topic": "world"
     }
    ],
@@ -645,6 +645,33 @@
    "color": "#e0457b",
    "articles": [
     {
+     "title": "This is how we do it: ‘My husband was mean. Jessie tells me I’m beautiful a thousand times a day‘",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/nov/29/this-is-how-we-do-it-my-husband-was-mean-jessie-tells-me-im-beautiful-a-thousand-times-a-day",
+     "summary": "Both Evie and Jessie were scarred by cruel previous partners, but now they make each other feel sexy and confident • How do you do it? Share the story of your sex life, anonymously She is such a hottie – I wonder if the universe is playing a prank on me sometimes",
+     "source": "The Guardian",
+     "published": "2026-11-29T11:00:07+00:00",
+     "image": "https://i.guim.co.uk/img/media/7a95881c14655d41847550a96d4ae018f7619580/0_0_2000_1600/master/2000.jpg?width=700&quality=85&auto=format&fit=max&s=4e34ab755ab4b4c56df0de81e430fcc5",
+     "topic": "relationships"
+    },
+    {
+     "title": "Two toilets in one bathroom? Do the Rooneys seriously think this is the secret to a happy marriage? | Polly Hudson",
+     "url": "https://www.theguardian.com/commentisfree/2026/nov/29/two-toilets-one-bathroom-rooneys-secret-happy-marriage",
+     "summary": "Wayne and Coleen have been singing the praises of defecation à deux . But there are some experiences that even the closest of couples should not share Most long-term couples have their rows down by rote. The issues that crop up regularly have done so millions of times, so you always know exactly what opposing counsel is going to say next. You’re both reciting a script that would be rejected by Casualty for being too…",
+     "source": "The Guardian",
+     "published": "2026-11-29T05:00:05+00:00",
+     "image": "https://i.guim.co.uk/img/media/eee960b611b4a8c346f803e5dd4ba88d7bf6c781/9_791_1331_1064/master/1331.jpg?width=700&quality=85&auto=format&fit=max&s=a5dad15baff1baa6d3e09bfa66306255",
+     "topic": "relationships"
+    },
+    {
+     "title": "The moment I knew: Hearing her cackle with my grandma on a three-way call, I realised I had to put a ring on it",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/nov/29/the-moment-i-knew-hearing-her-with-my-grandma-i-had-to-put-a-ring-on-it",
+     "summary": "High school sweethearts Trent Foo and Georgia were dating long distance after university. Then a chance phone call made him realise she was already part of his family Find more stories from the moment I knew series I met Georgia on the first day of high school in 2013. We moved in the same circles and I definitely considered her a friend, but it wasn’t until year 10 that I started to develop a big crush on her. She…",
+     "source": "The Guardian",
+     "published": "2026-11-28T19:00:48+00:00",
+     "image": "https://i.guim.co.uk/img/media/1678236a88608b1fe083ee6756f94db6a930f4e0/367_0_2994_2395/master/2994.jpg?width=700&quality=85&auto=format&fit=max&s=02688afd32cb6dba4cbbff09c0f1bea2",
+     "topic": "relationships"
+    },
+    {
      "title": "Why young people are having less sex, according to an ethicist, a matchmaker … and you",
      "url": "https://www.theguardian.com/news/2026/nov/28/why-young-people-are-having-less-sex",
      "summary": "As theories fly about the latest ‘sex slump’, the Guardian sought the views of people with their finger on the non-racing pulse How was it for you: is having sex good for your health? When it comes to sex, or the lack of it, everyone has a theory. Porn is to blame, say some. For others, it’s dating apps. Men fearing rejection, and women preferring pilates, may be factors too. The reasons for it may not be clear, but…",
@@ -669,33 +696,6 @@
      "source": "The Guardian",
      "published": "2026-11-27T17:23:35+00:00",
      "image": "https://i.guim.co.uk/img/media/b433b15fab82c43584df2b7017c0915bf91328c3/0_816_4080_3264/master/4080.jpg?width=700&quality=85&auto=format&fit=max&s=10472c8c8f4f50b9f98d88c688f45def",
-     "topic": "relationships"
-    },
-    {
-     "title": "Why aren’t we having more sex? – podcast",
-     "url": "https://www.theguardian.com/news/audio/2026/nov/27/why-arent-we-having-more-sex-podcast",
-     "summary": "A study of sexual trends in Great Britain has found that one in three 16 to 25 year olds have never had sex. So what might be behind the ‘sex recession’? How many times a month do you think your average Briton has sex? Do you think that number has gone up or down since the 1990s?",
-     "source": "The Guardian",
-     "published": "2026-11-27T03:00:51+00:00",
-     "image": "https://i.guim.co.uk/img/media/a8b2b4c3935eb6dcc223a0009363bf429ad0c97e/322_0_4080_3263/master/4080.jpg?width=700&quality=85&auto=format&fit=max&s=004c0840c5fbc06d730f82a0a6e98b39",
-     "topic": "relationships"
-    },
-    {
-     "title": "I’m not interested in having sex with near strangers. As a newly single man, how do I navigate dating? | Leading questions",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/nov/27/im-not-interested-in-having-sex-with-near-strangers-as-a-newly-single-man-how-do-i-navigate-dating",
-     "summary": "You don’t have to have sex because it’s ‘what’s expected’, advice columnist Eleanor Gordon-Smith writes. But you may want to be explicit about what you do want Read more Leading questions How do I navigate being single when I’m not interested in sex with near strangers? I don’t judge anyone, consenting adults can do whatever they like – but, for me, sex has to come with trust and, frankly, love, or at least the…",
-     "source": "The Guardian",
-     "published": "2026-11-26T14:00:38+00:00",
-     "image": "https://i.guim.co.uk/img/media/fc787683773a13cb148d66ae7a02acdaa1844129/72_696_1562_1248/master/1562.jpg?width=700&quality=85&auto=format&fit=max&s=32e029276cb5acac82d12739cdc42661",
-     "topic": "relationships"
-    },
-    {
-     "title": "Young people are having less sex. What's going on? - video",
-     "url": "https://www.theguardian.com/science/video/2026/nov/26/young-people-are-having-less-sex-than-ever-whats-going-on-video",
-     "summary": "Sex among British adults has slumped in recent decades, with under-45s having half as many monthly encounters as in 1990 and one in three under-25s reporting that they have never had sexual intercourse. To unpick some of the possible reasons behind these declines, Madeleine Finlay hears from science editor and co-host Ian Sample. He tells her why young people might be having sex later, and what could account for the…",
-     "source": "The Guardian",
-     "published": "2026-11-26T11:35:55+00:00",
-     "image": "https://i.guim.co.uk/img/media/8b0df053bb59e32134457ee3c6b8e69600cc2086/436_0_4384_3508/master/4384.jpg?width=700&quality=85&auto=format&fit=max&s=95222447ec200bd2512e7b11798dc4dd",
      "topic": "relationships"
     },
     {
@@ -753,6 +753,15 @@
    "icon": "📈",
    "color": "#2e86de",
    "articles": [
+    {
+     "title": "‘I watch YouTube for six hours then go home’: the ‘quiet quitters’ skiving off work – but still getting paid",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid",
+     "summary": "Some do it to punish their bosses, others because their jobs are no longer rewarding. A few just want more time for household chores. But how do the growing number of slackers get away with it? And what about the poor mugs left working even harder? ‘Tomorrow’s going to be a great day,” my friend Nina announced, scrolling through her Google calendar app. We were having an after-work drink and the statement almost…",
+     "source": "The Guardian",
+     "published": "2026-11-29T14:00:10+00:00",
+     "image": "https://i.guim.co.uk/img/media/9b16853ba18a050964751a4a5bfc27bf4dd1b995/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=1a69adbf0d1543bcfb2768bbdfa159be",
+     "topic": "career"
+    },
     {
      "title": "How to restore dignity to the world of work | Letters",
      "url": "https://www.theguardian.com/money/2026/nov/27/how-to-restore-dignity-to-the-world-of-work",
@@ -851,15 +860,6 @@
      "published": "2026-11-23T12:00:07+00:00",
      "image": "https://sloanreview.mit.edu/wp-content/uploads/2026/10/Gratton_Capability-1290x860-1.jpg",
      "topic": "career"
-    },
-    {
-     "title": "A truism for our political leaders: until work again involves respect and decent levels of pay, this crisis will continue | John Harris",
-     "url": "https://www.theguardian.com/commentisfree/2026/nov/22/work-respect-pay-crisis-neets-milburn-review",
-     "summary": "Last week’s Milburn review contained telling phrases, but the core problem is not Neets: it’s what capitalism as we know it has done to employment Everyday pride and contentment. That’s what work should give us. In 15-plus years of speaking to ordinary people and politicians about the UK’s serial woes and crises, one thing has revealed itself to me time and time again: the mess of cant, contradictions and tensions…",
-     "source": "The Guardian",
-     "published": "2026-11-22T10:00:24+00:00",
-     "image": "https://i.guim.co.uk/img/media/e99c4064df5af1c4d381edc987f8d7c0f2950483/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=8e4e3eaca5eaaf70da5d7eea5870eac1",
-     "topic": "career"
     }
    ],
    "sources": [
@@ -889,6 +889,15 @@
    "icon": "🥗",
    "color": "#3aa655",
    "articles": [
+    {
+     "title": "Memory loss may not be the first warning sign of Alzheimer’s",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+     "summary": "Alzheimer’s disease may begin undermining the brain’s ability to adapt long before it affects memory. Researchers discovered that animal models struggled with changing rules months before showing signs of memory impairment. Calming an overactive brain circuit restored cognitive flexibility and reduced the buildup of Alzheimer’s-related amyloid-beta.",
+     "source": "ScienceDaily",
+     "published": "2026-11-29T13:17:14+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/woman-degenerative-brain-disease.webp",
+     "topic": "nutrition"
+    },
     {
      "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
      "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
@@ -932,15 +941,6 @@
      "source": "ScienceDaily",
      "published": "2026-11-26T23:34:32+00:00",
      "image": "https://www.sciencedaily.com/images/1920/man-holding-supplement-capsule.webp",
-     "topic": "nutrition"
-    },
-    {
-     "title": "Too much of this common nutrient could be accelerating blood vessel aging",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261124055847.htm",
-     "summary": "Researchers have uncovered a kidney protein that may hold an important key to vascular aging and longevity. The protein helps prevent excess phosphate from accumulating in the blood and gradually turning flexible blood vessels rigid. In animal models, a deficiency accelerated blood vessel aging and significantly shortened lifespan, while reducing dietary phosphate helped lessen the damage.",
-     "source": "ScienceDaily",
-     "published": "2026-11-26T03:53:48+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/blood-cells-in-vein.webp",
      "topic": "nutrition"
     }
    ],
