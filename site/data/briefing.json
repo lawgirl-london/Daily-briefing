@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-03T04:58:17.145106+00:00",
+ "generated_at": "2026-12-04T05:55:29.885562+00:00",
  "highlights": [
-  "https://www.psypost.org/psychology-says-people-who-get-the-ick-over-minor-quirks-often-share-one-trait/",
-  "https://medicalxpress.com/news/2026-12-microrobots-blood-vessels-future-cancer.html",
-  "https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw",
-  "https://dailynous.com/2026/12/02/misak-wins-sshrc-gold-medal/",
-  "https://www.theguardian.com/wellness/2026/dec/02/aging-solo-adults",
+  "https://www.psypost.org/psilocybin-s-antidepressant-effects-might-not-require-a-psychedelic-trip/",
+  "https://medicalxpress.com/news/2026-12-caffeine-comeback-teens-energy.html",
+  "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+  "https://dailynous.com/2026/12/03/philosophers-win-grant-to-continue-philosophy-of-ai-summer-graduate-training-program/",
+  "https://www.theguardian.com/lifeandstyle/2026/dec/03/you-be-the-judge-should-my-girlfriend-stop-peeing-with-the-door-open",
   "https://knowledge.wharton.upenn.edu/article/the-digital-divide-has-moved-beyond-access/",
-  "https://www.sciencedaily.com/releases/2026/11/261128193123.htm"
+  "https://www.sciencedaily.com/releases/2026/11/261130004239.htm"
  ],
  "topics": [
   {
@@ -17,57 +17,66 @@
    "color": "#7c5cff",
    "articles": [
     {
-     "title": "Psychology says people who get “the ick” over minor quirks often share one trait",
-     "url": "https://www.psypost.org/psychology-says-people-who-get-the-ick-over-minor-quirks-often-share-one-trait/",
-     "summary": "Instant romantic turn-offs often feel like a simple verdict on the other person. Together, two relationship studies suggest those sudden reactions are shaped just as much by your own dating goals, expectations, and personal standards.",
+     "title": "Psilocybin’s antidepressant effects might not require a psychedelic trip",
+     "url": "https://www.psypost.org/psilocybin-s-antidepressant-effects-might-not-require-a-psychedelic-trip/",
+     "summary": "A new study in rats suggests that psilocybin’s antidepressant effects rely on a different brain receptor than the one responsible for its psychedelic trip. This discovery could pave the way for fast-acting depression treatments without hallucinogenic side effects.",
      "source": "PsyPost",
-     "published": "2026-12-03T01:00:52+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/yuck-ick-woman.jpg",
+     "published": "2026-12-04T01:00:51+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2024/11/psychedelic-psilocybin-mushrooms-1.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Certain personality traits are tied to severe insomnia, but new research points to a state of mind that alters that link",
-     "url": "https://www.psypost.org/how-severe-anxiety-masks-the-influence-of-personality-on-insomnia/",
-     "summary": "People with certain personality traits, such as high neuroticism, are generally more likely to experience severe insomnia. But a new study reveals that when acute anxiety sets in, these underlying personality traits matter less in determining who struggles to sleep.",
+     "title": "Neuroscience says sleep apnea isn’t only hurting you at night — it’s linked to weaker brain blood flow during simple daytime effort",
+     "url": "https://www.psypost.org/neuroscience-says-sleep-apnea-isnt-only-hurting-you-at-night-its-linked-to-weaker-brain-blood-flow-during-simple-daytime-effort/",
+     "summary": "Two UCLA studies from 2013 and 2014 show that obstructive sleep apnea does not only disrupt breathing at night. During simple waking physical tasks, people with the disorder showed weaker brain blood flow and slower heart-rate responses, with an even steeper lag in women who may appear healthy at rest.",
      "source": "PsyPost",
-     "published": "2026-12-02T23:00:44+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2024/08/woman-with-insomnia-trouble-sleeping.jpg",
+     "published": "2026-12-03T23:00:50+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/sleepap.jpg",
      "topic": "psychology"
     },
     {
-     "title": "People who leave organized religion aren’t simply losing God — dropping the label is linked to strained ties at home, two studies found",
-     "url": "https://www.psypost.org/people-who-leave-organized-religion-arent-simply-losing-god-dropping-the-label-is-linked-to-strained-ties-at-home-two-studies-found/",
-     "summary": "Many young Americans walk away from organized religion to protect their values while keeping spirituality alive, yet two long-term studies suggest dropping a religious label completely is uniquely tied to cooler warmth from parents at home.",
+     "title": "Cognitive processing speed training may have the potential to delay dementia",
+     "url": "https://www.psypost.org/cognitive-processing-speed-training-may-have-the-potential-to-delay-dementia/",
+     "summary": "A 20-year study found that older adults who completed processing speed training with booster sessions had a 25% lower risk of diagnosed dementia. Memory, reasoning, and speed training without boosters showed no statistically significant benefit.",
      "source": "PsyPost",
-     "published": "2026-12-02T21:00:26+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/leaving-religion-scaled.jpg",
+     "published": "2026-12-03T21:00:30+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2025/11/old-man-talking.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Midlife memory is improving across much of the world, but a 16-country study hints at why Americans are falling behind",
-     "url": "https://www.psypost.org/midlife-memory-is-improving-across-much-of-the-world-but-a-16-country-study-hints-at-why-americans-are-falling-behind/",
-     "summary": "A 16-country analysis found that declining midlife wealth, rising depressive symptoms, and unchanged rates of chronic health conditions set the United States apart—and partly account for why American midlife memory has declined across generations.",
+     "title": "Scientists create light-powered “BrainBots” that cross the blood-brain barrier",
+     "url": "https://www.psypost.org/scientists-create-light-powered-brainbots-that-cross-the-blood-brain-barrier/",
+     "summary": "Scientists have built light-activated nanorobots that cross the blood-brain barrier without breaking its seals. In mouse experiments, the tiny carriers delivered chemotherapy into brain tumors, slowing growth while causing fewer side effects.",
      "source": "PsyPost",
-     "published": "2026-12-02T19:00:21+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/sad-stressed-man-scaled.jpg",
+     "published": "2026-12-03T19:00:11+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/blood-cells.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Psychologists challenge a common assumption about how people get attached to AI chatbots",
-     "url": "https://www.psypost.org/psychologists-challenge-a-common-assumption-about-how-people-get-attached-to-ai-chatbots/",
-     "summary": "People can form meaningful bonds with robots and AI chatbots, yet a new review of 12 studies falls short of showing true attachment or behavioral addiction. Instead, researchers say involvement spans a wide spectrum.",
+     "title": "Neuroscience says your coffee habit isn’t the sleep-wrecker you think — in heavy drinkers, the brain seems to make a trade-off after lights out",
+     "url": "https://www.psypost.org/neuroscience-says-your-coffee-habit-isnt-the-sleep-wrecker-you-think-in-heavy-drinkers-the-brain-seems-to-make-a-trade-off-after-lights-out/",
+     "summary": "Two genetic studies challenge the idea that a daily coffee habit quietly wrecks your nights. Habitual intake boosted daytime alertness without causing insomnia, and even when heavy drinkers lost roughly 11 to 13 minutes of sleep, their brains ramped up deeper restorative waves.",
      "source": "PsyPost",
-     "published": "2026-12-02T17:00:20+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/07/ai-chatbot-on-phone.jpg",
+     "published": "2026-12-03T17:00:09+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/coffeesleep.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Scientists examined 302 human brains to answer a basic question about PTSD and depression",
-     "url": "https://www.psypost.org/scientists-examined-302-human-brains-to-answer-a-basic-question-about-ptsd-and-depression/",
-     "summary": "A study of 302 postmortem human brains links PTSD and depression to distinct chemical marks on DNA across emotion and memory centers, with immune patterns standing out specifically in women with PTSD.",
+     "title": "Your fond memories of an ex aren’t always bad for your relationship — psychologists found the real warning sign is how they show up",
+     "url": "https://www.psypost.org/your-fond-memories-of-an-ex-arent-always-bad-for-your-relationship-psychologists-found-the-real-warning-sign-is-how-they-show-up/",
+     "summary": "A fond memory of an ex isn't automatically bad for your current relationship. Taken together, a 2026 experiment and a 2020 diary study suggest that while a brief, deliberate look back can leave you happier with your partner, chronic daily nostalgia for past sexual partners is tied to fading satisfaction months later.",
      "source": "PsyPost",
-     "published": "2026-12-02T15:00:13+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/brain-scans-scaled.jpg",
+     "published": "2026-12-03T15:00:08+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/thinkingofex.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
+     "summary": "A single 20-minute workout can trigger a surge of activity in brain networks involved in learning and memory. Using implanted electrodes, scientists directly observed exercise-induced bursts of brain waves traveling from the hippocampus to other regions associated with cognitive function. The discovery offers an unprecedented glimpse into how physical activity may sharpen the mind.",
+     "source": "ScienceDaily",
+     "published": "2026-12-03T10:22:30+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/translucent-glowing-human-brain-signals-waves.webp",
      "topic": "psychology"
     },
     {
@@ -132,15 +141,6 @@
      "published": "2026-11-28T02:12:41+00:00",
      "image": "https://www.sciencedaily.com/images/1920/psychedelics-sync-neurons-consciousness-psychosis.webp",
      "topic": "psychology"
-    },
-    {
-     "title": "Ursula Cornish obituary",
-     "url": "https://www.theguardian.com/science/2026/nov/27/ursula-cornish-obituary",
-     "summary": "My friend and former colleague Ursula Cornish, who has died of cancer aged 84, was a dedicated and exceptional educational psychologist, whose compassion and skilled interventions improved the lives of many children and their parents. I met Ursula when she joined the Educational Psychology Service in Hounslow, west London, in 1986. Out of her work in Hounslow with a school for children with moderate learning…",
-     "source": "The Guardian",
-     "published": "2026-11-27T16:11:41+00:00",
-     "image": "https://i.guim.co.uk/img/media/45d3dcb3595bfc97aa9165e71cc4adc43f639a84/0_68_640_512/master/640.jpg?width=700&quality=85&auto=format&fit=max&s=ac960f5da4d6447fc587a7e0d5b728c6",
-     "topic": "psychology"
     }
    ],
    "sources": [
@@ -171,129 +171,129 @@
    "color": "#0fa3b1",
    "articles": [
     {
-     "title": "Microrobots that swim through blood vessels could transform the future of cancer treatment",
-     "url": "https://medicalxpress.com/news/2026-12-microrobots-blood-vessels-future-cancer.html",
-     "summary": "Microscopic wireless robots swimming through blood vessels, guided by an external magnetic field: This is not science fiction, but an ongoing project by a team of researchers from HealthTech Nexus . The Radioactive Untethered Magnetic Robots (RUMARS) they are developing are intended to deliver a highly precise dose of radiation directly to tumors located deeper within the body. Their research is a revolution in…",
+     "title": "Caffeine comeback: Teens turn again to energy drinks",
+     "url": "https://medicalxpress.com/news/2026-12-caffeine-comeback-teens-energy.html",
+     "summary": "Consumption of energy drinks by U.S. adolescents has increased after a decline in previous years, especially among teen athletes, a new University of Michigan study found.",
      "source": "Medical Xpress",
-     "published": "2026-12-03T04:40:01+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/microbots-could-transf.jpg",
+     "published": "2026-12-04T04:20:04+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/caffeine-comeback-teen.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Q&A: What losing measles elimination status means",
-     "url": "https://medicalxpress.com/news/2026-12-qa-measles-status.html",
-     "summary": "In Nov. 2026, the United States lost its measles elimination status, which it had held since 2000, meaning the country is once again experiencing sustained local transmission of a disease that public health officials had largely kept contained for decades. Erin Carlson, a clinical professor and infectious disease expert at The University of Texas at Arlington's College of Nursing and Health Innovation, explains what…",
+     "title": "Health systems must stop evaluating clinical AI in silos to unlock shared learning, new editorial urges",
+     "url": "https://medicalxpress.com/news/2026-12-health-clinical-ai-silos-editorial.html",
+     "summary": "As clinical artificial intelligence (AI) rapidly enters routine medical care—exemplified by Canada's national AI Scribe Program, which scaled to over 12,000 primary care clinicians and 1.22 million monthly patient encounters by early 2026—individual hospitals and clinics are racing to evaluate whether these tools actually work. Yet because organizations measure different outcomes and rarely share negative or mixed…",
      "source": "Medical Xpress",
-     "published": "2026-12-03T03:40:04+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2021/child-vaccination.jpg",
+     "published": "2026-12-04T03:20:01+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2020/healthrecords.jpg",
      "topic": "medicine"
     },
     {
-     "title": "FDA approves Rinvoq for nonsegmental vitiligo in adults and children aged 12+",
-     "url": "https://medicalxpress.com/news/2026-12-fda-rinvoq-nonsegmental-vitiligo-adults.html",
-     "summary": "The U.S. Food and Drug Administration has approved AbbVie's Rinvoq (upadacitinib; 15 mg once daily) for the treatment of adult and pediatric patients ages 12 years and older with nonsegmental vitiligo (NSV).",
+     "title": "Mindfulness meditation may ease pain, cravings and stress",
+     "url": "https://medicalxpress.com/news/2026-12-mindfulness-meditation-ease-pain-cravings.html",
+     "summary": "Can mindfulness meditation be good medicine for both mental and physical ills? Yes, says one expert who explains the practice and what conditions it might help.",
      "source": "Medical Xpress",
-     "published": "2026-12-03T02:40:04+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2022/vitiligo.jpg",
+     "published": "2026-12-04T02:00:04+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2022/meditation-2.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Q&A: What can the new AI tool ERIS2 tell us about our disease risk?",
-     "url": "https://medicalxpress.com/news/2026-12-qa-ai-tool-eris2-disease.html",
-     "summary": "A team at the University of Virginia has created a new tool that uses artificial intelligence to predict how genetic mutations affect protein stability, a key factor in many human diseases. Researchers hope it will lead to quicker development of new treatments for complex diseases, the core mission of UVA's new Paul and Diane Manning Institute of Biotechnology.",
+     "title": "Vaginal laser devices for menopause symptoms show no clear benefit",
+     "url": "https://medicalxpress.com/news/2026-12-vaginal-laser-devices-menopause-symptoms.html",
+     "summary": "Vaginal laser and other energy-based devices, widely marketed to women for menopause symptoms, do not appear to provide clinically important short-term benefit over sham treatment for most symptoms, according to new research in the Cochrane Database of Systematic Reviews .",
      "source": "Medical Xpress",
-     "published": "2026-12-03T02:00:04+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-and-medical-researc-1.jpg",
+     "published": "2026-12-04T01:00:02+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2024/menopause-1.jpg",
      "topic": "medicine"
     },
     {
-     "title": "2021 to 2023 saw modest increase in hearing aid use in seniors",
-     "url": "https://medicalxpress.com/news/2026-12-modest-aid-seniors.html",
-     "summary": "For community-dwelling adults aged 71 years or older with audiometrically measured hearing loss, the proportion using hearing aids increased moderately from 2021 to 2023, with a larger increase among those with moderate or greater hearing loss, according to a research letter published online in the Annals of Internal Medicine.",
-     "source": "Medical Xpress",
-     "published": "2026-12-03T01:00:01+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/hearing-aid-1.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "Got the winter itch? Here's why - and how to treat it",
-     "url": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss",
-     "summary": "Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to ease the symptoms.",
+     "title": "Your go-to hangover foods could be making you feel worse - try these swaps instead",
+     "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+     "summary": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night",
      "source": "BBC Health",
-     "published": "2026-12-03T00:57:45+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2482/live/56f85260-e75f-11f1-b407-33329b1ec67a.jpg",
+     "published": "2026-12-04T00:42:54+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1038/live/290a7390-ef7c-11f1-9a02-21b7fa3f7630.jpg",
      "topic": "medicine"
     },
     {
-     "title": "New studies find higher COVID hospitalization rates in pregnant women, lingering symptoms after childbirth",
-     "url": "https://medicalxpress.com/news/2026-12-higher-covid-hospitalization-pregnant-women.html",
-     "summary": "Pregnant women without a recent COVID-19 vaccination were about four times more likely than nonpregnant women to be hospitalized with the virus after the emergency phase of the pandemic ended, according to a new study published in Obstetrics & Gynecology.",
+     "title": "Report details rare fatal case of alpha-gal syndrome in Missouri man who ate cheesesteak",
+     "url": "https://medicalxpress.com/news/2026-12-rare-fatal-case-alpha-gal.html",
+     "summary": "One evening, a Missouri man in his mid-30s enjoyed a cheesesteak sandwich for dinner and went to bed. About six hours after eating, stomach cramps and diarrhea jolted him from sleep, and he headed to the bathroom. In the morning, he was found dead on the bathroom floor.",
      "source": "Medical Xpress",
-     "published": "2026-12-03T00:40:11+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/pregnant-woman-sick.jpg",
+     "published": "2026-12-04T00:40:06+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cheesesteak-1.jpg",
      "topic": "medicine"
     },
     {
-     "title": "NHS could offer Wegovy to patients in England with serious fatty liver disease",
-     "url": "https://www.theguardian.com/science/2026/dec/03/nhs-wegovy-england-fatty-liver-disease-mash",
-     "summary": "GLP-1 approved for metabolic dysfunction-associated steatohepatitis (MASH) and could be used to treat 60,000 patients a year More than 60,000 patients a year in England with serious fatty liver disease could be treated with Wegovy on the NHS, officials announced. Wegovy is a prescription GLP-1 used as a weight-loss drug in pill or injection form.",
+     "title": "High-speed imaging reveals how monoclonal antibody binds to Aβ aggregates associated with Alzheimer's disease",
+     "url": "https://medicalxpress.com/news/2026-12-high-imaging-reveals-monoclonal-antibody.html",
+     "summary": "A research group led by professor Kenjiro Ono of the Department of Neurology, Faculty of Medicine, Institute of Medical, Pharmaceutical and Health Sciences, Kanazawa University, and associate professor Takahiro Watanabe-Nakayama of the Nano Life Science Institute (WPI-NanoLSI) used high-speed atomic force microscopy (HS-AFM) to successfully visualize, in real time and at the single-molecule level, how aducanumab, an…",
+     "source": "Medical Xpress",
+     "published": "2026-12-04T00:40:02+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/high-speed-afm-reveals.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Christmas fears grow amid record flu hospitalisations in England for time of year",
+     "url": "https://www.theguardian.com/society/2026/dec/03/flu-hospital-england-record-number-nhs-vaccine",
+     "summary": "Festive socialising could put extra pressure on NHS, as experts cite low vaccine uptake Flu has left a record number of people in hospital in England for this time of year, prompting fears that Christmas socialising could overwhelm the NHS. Hospitals have more than double the number of people in beds because of flu than at the start of winter last year: 3,834 on average last week, compared with 1,718. That means…",
      "source": "The Guardian",
-     "published": "2026-12-03T00:01:35+00:00",
-     "image": "https://i.guim.co.uk/img/media/34549bbc0037bc5a361d3d4409b5702b36f47254/0_73_4261_3410/master/4261.jpg?width=700&quality=85&auto=format&fit=max&s=027b5f6e4abeb2252fc03b5630ffc27b",
+     "published": "2026-12-04T00:00:03+00:00",
+     "image": "https://i.guim.co.uk/img/media/fc33edb646961b235f6db467026a3025beb96a51/424_0_2652_2121/master/2652.jpg?width=700&quality=85&auto=format&fit=max&s=a24f1a67571662a4c22f38acad67b01b",
      "topic": "medicine"
     },
     {
-     "title": "Pennsylvania measles cases continue to climb amid worst US outbreak in decades",
-     "url": "https://www.theguardian.com/us-news/2026/dec/02/pennsylvania-measles-outbreak",
-     "summary": "State now reports 1,771 measles cases including nine measles-related deaths and 370 hospitalizations Pennsylvania ’s health department reported 1,771 measles cases ⁠in the state on Wednesday, an increase of 64 since the ⁠last update two days prior, as ⁠the state finds itself the most severely affected by the nation’s worst measles outbreak in decades. According to the department’s 2 December update , Pennsylvania’s…",
-     "source": "The Guardian",
-     "published": "2026-12-02T22:11:53+00:00",
-     "image": "https://i.guim.co.uk/img/media/6a6fb74a5a4e091e13aeecfd9de3299f0adc8f8b/671_0_6711_5369/master/6711.jpg?width=700&quality=85&auto=format&fit=max&s=9e29d44e3cdf674077439aa9b2101126",
-     "topic": "medicine"
-    },
-    {
-     "title": "Avoidable deaths still happening in 'overwhelmed' NHS Grampian hospitals, MSPs told",
-     "url": "https://www.bbc.co.uk/news/articles/c94gn4415lmgo?at_medium=RSS&at_campaign=rss",
-     "summary": "While MSPs heard of dangerous conditions, one former surgeon took aim at a fellow whistleblower.",
+     "title": "I had chemo in a room with a picture of me on the wall, says comedian Rhod Gilbert",
+     "url": "https://www.bbc.co.uk/news/articles/c6808154en8go?at_medium=RSS&at_campaign=rss",
+     "summary": "The comedian says there's nothing funny about cancer but the irony and humour inspired his new show.",
      "source": "BBC Health",
-     "published": "2026-12-02T18:29:22+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9ec0/live/417a5490-ee4b-11f1-a094-5fdc692f3e33.jpg",
+     "published": "2026-12-03T23:02:29+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/45ea/live/e5aac1d0-495f-11f1-8cde-350b393d70a2.png",
      "topic": "medicine"
     },
     {
-     "title": "Low sexual wellbeing in young adults is a worry | Letters",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/02/low-sexual-wellbeing-in-young-adults-is-a-worry",
-     "summary": "Readers respond to research that found people in Britain are having less sex, especially the under-25s It shouldn’t concern us that young people are having less sex. I understand the numbers look stark, but being less active doesn’t correlate to less interest in sex. Instead, the lower levels of sexual activity among young adults might be a nod to a different, and more concerning, trend around young people’s sexual…",
-     "source": "The Guardian",
-     "published": "2026-12-02T17:17:32+00:00",
-     "image": "https://i.guim.co.uk/img/media/c3dc93b554fa71f90329fe88eff89e387ac6483a/407_0_4189_3350/master/4189.jpg?width=700&quality=85&auto=format&fit=max&s=662a9c69d2c44c305fd3ae2b92846fe1",
-     "topic": "medicine"
-    },
-    {
-     "title": "Scotland's health boards to be cut from 14 to two by 2028",
-     "url": "https://www.bbc.co.uk/news/articles/cvrlg9p8xk99o?at_medium=RSS&at_campaign=rss",
-     "summary": "The government has announced its timetable for the sweeping reforms to the country's health service.",
+     "title": "Maternity hospital whistleblowers to meet committee",
+     "url": "https://www.bbc.co.uk/news/articles/cmx2rxq3d0gro?at_medium=RSS&at_campaign=rss",
+     "summary": "The whistleblowers alleged trust bosses were advised not to accept the building because of ongoing issues.",
      "source": "BBC Health",
-     "published": "2026-12-02T16:19:52+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9d2b/live/a4a026b0-ee66-11f1-99a1-253766e7ad8b.jpg",
+     "published": "2026-12-03T18:23:22+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6fb2/live/34816d80-4512-11ef-9bf6-a9736cd43191.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Second person tests positive for bird flu in Oregon as outbreak grows",
-     "url": "https://www.theguardian.com/us-news/2026/dec/02/bird-flu-h5n1-oregon-washington",
-     "summary": "Health officials make avian influenza a ‘top priority’ as second dairy worker exposed to sick cows contracts H5N1 A second person has tested positive for H5N1 bird flu in Oregon, according to publicly available data confirmed by state and federal officials. It is the fifth case in a growing outbreak of the highly pathogenic avian influenza in Oregon and Washington this year. Even with major funding cuts and decades…",
+     "title": "Women don’t have to justify their decision to have an abortion | Letters",
+     "url": "https://www.theguardian.com/world/2026/dec/03/women-dont-have-to-justify-their-decision-to-have-an-abortion",
+     "summary": "Jayne Kavanagh and Samuel Yosef note that doctors can authorise an abortion without interrogating anyone’s motives Zoe Williams’ column on rising abortion rates ( I am staunchly pro-choice – but abortion statistics in the latest sexual attitudes survey shocked even me, 26 November ) says MSI Reproductive Choices “legally has to ask women why they want an abortion”. It is important to clarify that the law does not…",
      "source": "The Guardian",
-     "published": "2026-12-02T14:44:02+00:00",
-     "image": "https://i.guim.co.uk/img/media/da3c64bf00a71ffe0ec12a94b9b4eeb81e85ec30/1051_1016_2898_2319/master/2898.jpg?width=700&quality=85&auto=format&fit=max&s=80b8a73a6870e2f72201694b83a7c8f9",
+     "published": "2026-12-03T17:32:09+00:00",
+     "image": "https://i.guim.co.uk/img/media/a38e25cfb26e8797bead4a6f85924f65d5a5acaf/959_0_7217_5773/master/7217.jpg?width=700&quality=85&auto=format&fit=max&s=05a1df234cc3f067f95257a24a37b607",
      "topic": "medicine"
     },
     {
-     "title": "AI reveals why deadly brain cancer may be so difficult to stop",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
-     "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading and returning.",
-     "source": "ScienceDaily",
-     "published": "2026-12-02T12:25:20+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/glioblastoma-cells-invading-living-brain-tissue.webp",
+     "title": "Nurses on action short of strike- but what does that mean?",
+     "url": "https://www.bbc.co.uk/news/videos/ckgj3w8qy819o?at_medium=RSS&at_campaign=rss",
+     "summary": "Nurses in Northern Ireland have begun continuous action short of strike, including working to rule, as part of a dispute about pay.",
+     "source": "BBC Health",
+     "published": "2026-12-03T17:15:29+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3bf7/live/24b77cb0-ef46-11f1-99b6-a35a62fa4264.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Flu in five charts: How bad could it get this winter?",
+     "url": "https://www.bbc.co.uk/news/articles/cwyvd5epv77vo?at_medium=RSS&at_campaign=rss",
+     "summary": "Flu is hitting earlier and harder this year, with hospital cases in England already double last year's level. How bad might it get?",
+     "source": "BBC Health",
+     "published": "2026-12-03T17:04:54+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/aa15/live/9f63de30-ef15-11f1-ac3d-8f9cc99cd63e.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Health board reintroduces mandatory face masks as flu cases rise",
+     "url": "https://www.bbc.co.uk/news/articles/crjeq1x99l8eo?at_medium=RSS&at_campaign=rss",
+     "summary": "The measures come as flu numbers rose by nearly 40% in the last week of November, according to the latest data from Public Health Scotland.",
+     "source": "BBC Health",
+     "published": "2026-12-03T16:48:05+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/21ea/live/c686c6c0-ef11-11f1-bd44-5519a705eaf5.jpg",
      "topic": "medicine"
     }
    ],
@@ -331,129 +331,129 @@
    "color": "#e4572e",
    "articles": [
     {
-     "title": "‘Hottest it’s ever been for me’: Australia’s heatwave has emergency services on alert",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/03/australia-extreme-weather-warning-summer-heatwave-wa-sa-nt-qld-nsw",
-     "summary": "Temperatures in the 40s forecast for parts of Western Australia, South Australia, Northern Territory, Queensland and New South Wales Get our breaking news email , free app or daily news podcast Millions of Australians have been urged to limit time outside, stay hydrated and monitor vulnerable community members this week as much of the country swelters through summer’s first heatwave, with parts of all mainland…",
+     "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+     "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+     "summary": "The verdict comes nearly four years after the discovery of parts of her dismembered body in the city A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong influencer and socialite Abby Choi guilty of murder, nearly four years after the discovery of parts of her dismembered body at a house shocked the city. Choi’s ex-husband Alex Kwong, his father, Kwong Kau, and his brother Anthony Kwong were…",
      "source": "The Guardian",
-     "published": "2026-12-03T04:02:27+00:00",
-     "image": "https://i.guim.co.uk/img/media/141be99d349fb039f66ec35693a1b93a409f3fbf/1020_0_10121_8096/master/10121.jpg?width=700&quality=85&auto=format&fit=max&s=d227e2e99e561591a3111e076669b4dd",
+     "published": "2026-12-04T05:24:48+00:00",
+     "image": "https://i.guim.co.uk/img/media/962d506f4d063080e6b467704b3ebd5f23760cd7/0_29_816_653/master/816.jpg?width=700&quality=85&auto=format&fit=max&s=d36915731a73a7d77d532277a00c9076",
      "topic": "world"
     },
     {
-     "title": "AI users as satisfied with life as general public, Anthropic study says",
-     "url": "https://www.aljazeera.com/economy/2026/12/3/ai-users-as-satisfied-with-life-as-general-public-anthropic-study-says?traffic_source=rss",
-     "summary": "Claude users who engage with AI intentionally report greater wellbeing, study finds.",
+     "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+     "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+     "summary": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations. The prime minister said on Thursday that the previous climate plan, launched after his predecessor…",
+     "source": "The Guardian",
+     "published": "2026-12-04T05:24:32+00:00",
+     "image": "https://i.guim.co.uk/img/media/4c88d1add099c6c3b3ded55639b8edc0d08fe00e/488_0_5807_4648/master/5807.jpg?width=700&quality=85&auto=format&fit=max&s=100de8942be6dfbf6b4680698f692fbe",
+     "topic": "world"
+    },
+    {
+     "title": "Why is the UK delaying a decision on Rosebank oil until 2027?",
+     "url": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss",
+     "summary": "UK pushes Rosebank oilfield decision to next year as Labour MPs split over climate, jobs and energy security.",
      "source": "Al Jazeera",
-     "published": "2026-12-03T03:50:29+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-10T184736Z_1618194784_RC2UNLANRGUU_RTRMADP_3_ANTHROPIC-CLAUDE-GOOGLE-1796259075_af91c3-1796267411.jpg?resize=1200%2C630&quality=80",
+     "published": "2026-12-04T05:24:06+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b11628772-1796301447.jpg?resize=1920%2C1440",
      "topic": "world"
     },
     {
-     "title": "Trump condemns decision to strip John Wayne's name from California airport",
-     "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-     "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+     "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+     "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
+     "summary": "The maritime incidents have been confirmed in and around the Strait of Hormuz, disrupting oil flow.",
+     "source": "Al Jazeera",
+     "published": "2026-12-04T05:22:45+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Cover-3-1796302966.gif?resize=1920%2C1250",
+     "topic": "world"
+    },
+    {
+     "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
+     "summary": "Venezuelan opposition leader Edmundo Gonzalez received a hero’s welcome after two years in exile.",
+     "source": "Al Jazeera",
+     "published": "2026-12-04T05:12:21+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796361059.jpg?resize=1619%2C1080&quality=80",
+     "topic": "world"
+    },
+    {
+     "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+     "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+     "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
      "source": "BBC World",
-     "published": "2026-12-03T03:46:06+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cbca/live/bc645de0-ee73-11f1-b90e-97940d1d4fba.jpg",
+     "published": "2026-12-04T05:10:30+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg",
      "topic": "world"
     },
     {
-     "title": "Coroner may hold public inquest into death of Kumanjayi Little Baby",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/03/coroner-may-hold-public-inquest-into-death-of-kumanjayi-little-baby-ntwnfb",
-     "summary": "Five-year-old’s death has already triggered a review of the NT’s child protection system, but man accused of killing her is yet to stand trial Warning: this story contains references to Indigenous Australians who have died Get our breaking news email , free app or daily news podcast The Northern Territory coroner is considering holding a public inquest into the death of Warlpiri child Kumanjayi Little Baby, The…",
-     "source": "The Guardian",
-     "published": "2026-12-03T03:39:44+00:00",
-     "image": "https://i.guim.co.uk/img/media/372ea1b2ce13adbf835ee67de609738e088051dc/114_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=9aea4639d4b1cfb54a773968fea5cdb8",
-     "topic": "world"
-    },
-    {
-     "title": "Jess Wilson rewards loyal MPs and former Liberal leaders as she reveals new cabinet",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/03/jess-wilson-rewards-loyal-mps-and-former-liberal-leaders-as-she-reveals-new-cabinet-ntwnfb",
-     "summary": "Former opposition leader John Pesutto to become lower house speaker as new Victorian premier says he will bring ‘gravitas’ to role Get our daily political email , free app or daily news podcast The Victorian premier, Jess Wilson, has announced her cabinet after the Coalition’s historic victory at the Victorian election, rewarding loyal MPs and elevating three former Liberal leaders. Wilson unveiled her cabinet on…",
-     "source": "The Guardian",
-     "published": "2026-12-03T03:38:40+00:00",
-     "image": "https://i.guim.co.uk/img/media/2f2ff42e6e9a34154fce64917db74513b864a3cd/989_107_4040_3232/master/4040.jpg?width=700&quality=85&auto=format&fit=max&s=dd625e280524a26298e1f75f357fec14",
-     "topic": "world"
-    },
-    {
-     "title": "Ressa recounts ‘hog tied’ drug-war victims at Duterte trial",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/ressa-recounts-hog-tied-drug-war-victims-at-duterte-trial?traffic_source=rss",
-     "summary": "Philippines journalist Maria Ressa has told the ICC that drug-war linked murders began when Duterte took office in 2016.",
+     "title": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
+     "url": "https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash?traffic_source=rss",
+     "summary": "Isha Khan's resignation follows criticism by Canadian-Jewish groups over the controversial exhibit.",
      "source": "Al Jazeera",
-     "published": "2026-12-03T03:31:53+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796268679.jpg?resize=1920%2C1080&quality=80",
+     "published": "2026-12-04T05:07:15+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b124a75-1796360821.jpg?resize=1920%2C1440",
      "topic": "world"
     },
     {
-     "title": "Italy’s Salvini calls Islam the country’s ‘number one problem’",
-     "url": "https://www.aljazeera.com/news/2026/12/3/italys-salvini-calls-islamic-hatred-the-countrys-number-one-problem?traffic_source=rss",
-     "summary": "The deputy prime minister attacks Islam as he rallies young League supporters ahead of next year's elections.",
-     "source": "Al Jazeera",
-     "published": "2026-12-03T03:05:08+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b10cd49-1796263241.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
-     "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
-     "summary": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state broadcasting regulator issued measures intended to reduce “vulgar” and “homogeneous” content. Microdramas – soap…",
+     "title": "‘Setting the agenda’: Meloni to welcome Le Pen and Abascal at meeting of Europe’s aspiring far right",
+     "url": "https://www.theguardian.com/world/2026/dec/04/giorgia-meloni-welcomes-marine-le-pen-meeting-europe-aspiring-far-right",
+     "summary": "Gathering in Rome allows Italian PM to position herself as a unifying figure of various political factions ahead of series of key elections All roads lead to Rome for European far-right leaders – including France’s Marine Le Pen and Spain’s Santiago Abascal – as they gather in the Italian capital from Friday for Atreju, the annual political festival organised by Giorgia Meloni’s Brothers of Italy. Entitled Il futuro…",
      "source": "The Guardian",
-     "published": "2026-12-03T03:00:38+00:00",
-     "image": "https://i.guim.co.uk/img/media/181b937139ed74703f507acdab1e3177daeb9731/307_0_4341_3472/master/4341.jpg?width=700&quality=85&auto=format&fit=max&s=9d953ef5611678c62ddda2cf85c86437",
+     "published": "2026-12-04T05:00:37+00:00",
+     "image": "https://i.guim.co.uk/img/media/b500dde64d04449e69615e41f28f1d373bb9f820/114_0_3605_2884/master/3605.jpg?width=700&quality=85&auto=format&fit=max&s=7aa65dffe3a48adf5fbd2f39ea5ce5d2",
      "topic": "world"
     },
     {
-     "title": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-     "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-     "summary": "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence Violence swept across Indonesia’s Papua region on Wednesday, with angry mobs burning homes, shops and vehicles and killing at least 17 people amid heightened tensions surrounding the anniversary of Papua’s independence declaration , police said. Unidentified attackers set fire to buildings and vehicles in Jayapura…",
+     "title": "Irish trivia game Boreen goes global as players take a trip down memory lane",
+     "url": "https://www.theguardian.com/world/2026/dec/04/irish-trivia-game-boreen-global-quiz",
+     "summary": "Free daily quiz, originally designed for a group of friends, has spawned versions in England, Scotland and US It’s named after an Irish word for a small rural road. But the online game Boreen now stretches around the world, paved with nostalgia. Oisín McKnight created the trivia game in October for a handful of Irish friends and just over six weeks later it has hundreds of thousands of adherents and has spawned…",
      "source": "The Guardian",
-     "published": "2026-12-03T02:48:06+00:00",
-     "image": "https://i.guim.co.uk/img/media/5b83cf26366c503661556da4aa6a4182258c3fe8/281_0_2810_2248/master/2810.jpg?width=700&quality=85&auto=format&fit=max&s=d175a7fb8c675293e23f80287b33d0c1",
+     "published": "2026-12-04T05:00:37+00:00",
+     "image": "https://i.guim.co.uk/img/media/b259e67cb560e2229983a29e1b3058796d6827cd/170_0_5032_4028/master/5032.jpg?width=700&quality=85&auto=format&fit=max&s=8a1221182dacbfb66f06430332a57568",
      "topic": "world"
     },
     {
-     "title": "BBC launches independent review of its coverage of Israel and Palestine",
-     "url": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine?traffic_source=rss",
-     "summary": "Five-member panel to spend a year assessing the BBC's reporting for accuracy, fairness and context.",
-     "source": "Al Jazeera",
-     "published": "2026-12-03T02:41:59+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261202__D98T37B__v3__HighRes__TopshotPalestinianIsraelGazaConflict-1796218543.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "Albanese government approves largest coalmine expansion in NSW history",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
-     "summary": "Hunter Valley Operations project, which will create more than 800m tonnes of climate pollution, will continue until 2045 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The Albanese government has approved the largest coalmine expansion in New South Wales history, allowing mining to continue until 2045 at a Hunter Valley project that would create more than 800m tonnes of…",
+     "title": "The UK’s divided working class: the legacy of transatlantic slavery? – podcast",
+     "url": "https://www.theguardian.com/news/audio/2026/dec/04/uk-divided-working-class-legacy-transatlantic-slavery-podcast",
+     "summary": "Cotton Capital: The Long Shadow is a six-part podcast series that explores whether we can trace some of today’s major crises back to transatlantic enslavement. Courtney Yusuf travels around the Atlantic to answer that question. In episode one, he examines racialised division in the British working class Guardian reporter Courtney Yusuf asks whether racialised division in the UK’s working class is the legacy of…",
      "source": "The Guardian",
-     "published": "2026-12-03T02:29:51+00:00",
-     "image": "https://i.guim.co.uk/img/media/3272e979d1c458e75bdac58062613bdac54f387d/570_0_2835_2268/master/2835.jpg?width=700&quality=85&auto=format&fit=max&s=a6ba7431174c414cb5c579253558c218",
+     "published": "2026-12-04T05:00:37+00:00",
+     "image": "https://i.guim.co.uk/img/media/7e643982340ef55e256a828674f896f87720a418/1_0_2999_2400/master/2999.jpg?width=700&quality=85&auto=format&fit=max&s=a9136bc97837592d3ec8edb8aad892d8",
      "topic": "world"
     },
     {
-     "title": "Moment missile hits central Kyiv",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
-     "summary": "Dashcam footage captures a missile striking central Kyiv during a Russian attack.",
-     "source": "Al Jazeera",
-     "published": "2026-12-03T02:24:57+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796264662.jpg?resize=1920%2C1080&quality=80",
-     "topic": "world"
-    },
-    {
-     "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
-     "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss",
-     "summary": "A major Second Amendment case could determine how far states can go in banning the firearms owned by millions.",
-     "source": "Al Jazeera",
-     "published": "2026-12-03T02:18:48+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b10cc577b5c-1796262999.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-     "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-     "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+     "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+     "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+     "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
      "source": "BBC World",
-     "published": "2026-12-03T00:15:42+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
+     "published": "2026-12-04T04:38:48+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg",
+     "topic": "world"
+    },
+    {
+     "title": "Man shot dead at suburban Sydney pub",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/04/sydney-pub-shooting-canley-heights-man-shot-dead-ntwnfb",
+     "summary": "Paramedics pronounce man found with gunshot wounds at Canley hotel in Sydney’s south-west dead at the scene Get our breaking news email , free app or daily news podcast A man has been shot dead at a suburban Sydney pub at lunchtime. Emergency services received reports of gunshots in south-west Sydney’s Canley hotel about noon on Friday. A man was discovered with gunshot wounds before paramedics pronounced him dead…",
+     "source": "The Guardian",
+     "published": "2026-12-04T04:36:55+00:00",
+     "image": "https://i.guim.co.uk/img/media/b8762dae5231e2d59dc808bf0e1fb66f3fc8ec77/531_0_7857_6286/master/7857.jpg?width=700&quality=85&auto=format&fit=max&s=49404066f7d01be3c540d73f8178e350",
+     "topic": "world"
+    },
+    {
+     "title": "Taybeh lights Christmas tree days after Israeli settlers torch church",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-days-after-israeli-settlers-torch-church?traffic_source=rss",
+     "summary": "Taybeh, the only entirely Christian village in the occupied West Bank, put on a Christmas tree-lighting event.",
+     "source": "Al Jazeera",
+     "published": "2026-12-04T04:36:06+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796358944.jpg?resize=1620%2C1080&quality=80",
+     "topic": "world"
+    },
+    {
+     "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+     "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+     "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+     "source": "BBC World",
+     "published": "2026-12-04T04:22:31+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg",
      "topic": "world"
     }
    ],
@@ -485,6 +485,51 @@
    "color": "#b8860b",
    "articles": [
     {
+     "title": "Philosophers Win Grant to Continue Philosophy of AI Summer Graduate Training Program",
+     "url": "https://dailynous.com/2026/12/03/philosophers-win-grant-to-continue-philosophy-of-ai-summer-graduate-training-program/",
+     "summary": "The Alfred P. Sloan Foundation has awarded philosophers Katie Creel (Michigan) and John Basl (Northeastern) $580,000 in continued support of their AI + Data Ethics and Philosophy of Science of […]",
+     "source": "Daily Nous",
+     "published": "2026-12-03T23:09:24+00:00",
+     "image": "https://dailynous.com/wp-content/uploads/2026/12/AIDE-summer-program-1024x576.jpg",
+     "topic": "philosophy"
+    },
+    {
+     "title": "A people’s history of cement",
+     "url": "https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown",
+     "summary": "Magic dust? Cement bones? Archive footage mixes with local legend in this history of the cement boomtown of Davenport, CA - by Aeon Video Watch on Aeon",
+     "source": "Aeon",
+     "published": "2026-12-03T11:01:00+00:00",
+     "image": "https://images.aeonmedia.co/images/a724da12-a40b-4a6a-a78d-ab30188b1288/a-people_s-history-of-cement-landscape-1.jpg?width=1200&quality=75&format=auto",
+     "topic": "philosophy"
+    },
+    {
+     "title": "Should women be kings?",
+     "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+     "summary": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises - by Zachary H Garfield Read on Aeon",
+     "source": "Aeon",
+     "published": "2026-12-03T11:00:00+00:00",
+     "image": "https://images.aeonmedia.co/images/03309417-8c7f-4a76-b482-4ab454c65c98/essay-panos_00147920.jpg?width=1200&quality=75&format=auto",
+     "topic": "philosophy"
+    },
+    {
+     "title": "Anatomy of a fall",
+     "url": "https://psyche.co/turning-points/after-his-fall-i-struggled-to-help-my-father-face-a-new-reality",
+     "summary": "My ageing father loved to quote Rilke: ‘You must change your life.’ He resisted accepting that himself - by Vicky Grut Read on Psyche",
+     "source": "Psyche",
+     "published": "2026-12-03T11:00:00+00:00",
+     "image": "https://images.aeonmedia.co/images/28174f44-bcd8-4543-8b1c-15732302f0a7/sz-par183703.jpg?top=133&left=0&cropWidth=2544&cropHeight=1431&width=1200&quality=75&format=auto",
+     "topic": "philosophy"
+    },
+    {
+     "title": "Mini-Heap",
+     "url": "https://dailynous.com/2026/12/03/mini-heap-741/",
+     "summary": "The new set of links… Mini-Heap posts usually appear when several new items accumulate in the Heap of Links, a collection of items from around the […]",
+     "source": "Daily Nous",
+     "published": "2026-12-03T09:00:00+00:00",
+     "image": "https://dailynous.com/wp-content/uploads/2022/01/miniheap-7-darkmode-compatible-1024x622.png",
+     "topic": "philosophy"
+    },
+    {
      "title": "Misak Wins SSHRC Gold Medal",
      "url": "https://dailynous.com/2026/12/02/misak-wins-sshrc-gold-medal/",
      "summary": "Cheryl Misak, professor of philosophy at the University of Toronto, is the winner of the 2026 Gold Medal from Canada’s Social Sciences and Humanities Research […]",
@@ -496,7 +541,7 @@
     {
      "title": "Pitt HPS’s AI Policy",
      "url": "https://dailynous.com/2026/12/02/pitt-hpss-ai-policy/",
-     "summary": "To help with our discussion of philosophy department AI policies, I share below the current draft of the AI policy of the Department of History […]",
+     "summary": "To help with our discussion of philosophy department AI policies (here, for example), I share below the current draft of the AI policy of the […]",
      "source": "Daily Nous",
      "published": "2026-12-02T14:26:00+00:00",
      "image": "https://dailynous.com/wp-content/uploads/2026/12/pencils-black-white-glow-1024x463.jpg",
@@ -564,51 +609,6 @@
      "published": "2026-12-01T11:00:00+00:00",
      "image": "https://images.aeonmedia.co/images/6c96d9e4-85c2-48c6-b280-70e3c58ffb27/nathan-jennings-cgrnilod0eu-unsplash.jpg?top=100&left=0&cropWidth=1920&cropHeight=1080&width=1200&quality=75&format=auto",
      "topic": "philosophy"
-    },
-    {
-     "title": "“Simply a matter of not letting the student get away with anything, either stylistically or philosophically”",
-     "url": "https://dailynous.com/2026/11/30/simply-a-matter-of-not-letting-the-student-get-away-with-anything-either-stylistically-or-philosophically/",
-     "summary": "Perhaps now more than ever, it’s a pleasure to read about writers discussing their craft. This post is actually about graduate advising, but it was […]",
-     "source": "Daily Nous",
-     "published": "2026-11-30T17:11:58+00:00",
-     "image": "https://dailynous.com/wp-content/uploads/2026/11/puzzle-missing-pieces.jpg",
-     "topic": "philosophy"
-    },
-    {
-     "title": "Albany Philosophy’s AI Policy",
-     "url": "https://dailynous.com/2026/11/30/albany-philosophys-ai-policy/",
-     "summary": "How’s the construction of your department’s AI policy going? We previously discussed the policy of the Department of Philosophy at the University of Edinburgh. Recently, […]",
-     "source": "Daily Nous",
-     "published": "2026-11-30T12:00:00+00:00",
-     "image": "https://dailynous.com/wp-content/uploads/2026/11/paper-airplane-circuits-1024x670.jpg",
-     "topic": "philosophy"
-    },
-    {
-     "title": "Cricket, grasshopper and beetle jumps",
-     "url": "https://aeon.co/videos/in-slo-mo-grasshopper-leaps-are-a-thing-of-rare-biological-beauty",
-     "summary": "Slowed down and zoomed in, the dazzling legwork of grasshoppers and crickets makes for a beautifully efficient exit - by Aeon Video Watch on Aeon",
-     "source": "Aeon",
-     "published": "2026-11-30T11:01:00+00:00",
-     "image": "https://images.aeonmedia.co/images/e023e0de-c5ec-4219-8149-7996ae890eb0/cricket_-grasshopper-and-beetle-jumps-landscape-1.jpg?width=1200&quality=75&format=auto",
-     "topic": "philosophy"
-    },
-    {
-     "title": "Paper trail",
-     "url": "https://psyche.co/videos/the-story-of-a-life-emerges-from-lines-on-paper-in-this-acclaimed-short",
-     "summary": "From a toddler’s first scribbles to love letters and paperwork, watch a life unfold one fleeting page at a time - Directed by Don Hertzfeldt Watch on Psyche",
-     "source": "Psyche",
-     "published": "2026-11-30T11:01:00+00:00",
-     "image": "https://images.aeonmedia.co/images/993b7f3b-4680-4e25-8962-af6550f3c5f9/paper-trail-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
-     "topic": "philosophy"
-    },
-    {
-     "title": "Striving blind and raw",
-     "url": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
-     "summary": "At the heart of all things, Arthur Schopenhauer saw a ceaseless will to exist. It took the world decades to see it too - by David Bather Woods Read on Aeon",
-     "source": "Aeon",
-     "published": "2026-11-30T11:00:00+00:00",
-     "image": "https://images.aeonmedia.co/images/f49d55d6-2c70-4c36-a3b4-ae4115c075a3/sz-essay-gettyimages-120384594.jpg?width=1200&quality=75&format=auto",
-     "topic": "philosophy"
     }
    ],
    "sources": [
@@ -644,6 +644,15 @@
    "icon": "💞",
    "color": "#e0457b",
    "articles": [
+    {
+     "title": "You be the judge: should my girlfriend stop peeing with the door open?",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/03/you-be-the-judge-should-my-girlfriend-stop-peeing-with-the-door-open",
+     "summary": "Drew likes to chat while she’s on the loo, but Rachel prefers privacy. Should she just go with the flow? You decide • Find out how to get a disagreement settled or become a juror I don’t think being in love with someone means having to witness their bodily functions I don’t want to feel I have to make myself smaller in my own home",
+     "source": "The Guardian",
+     "published": "2026-12-03T08:00:45+00:00",
+     "image": "https://i.guim.co.uk/img/media/d6c3878f8e3dd90e0bdcacf0d1810bab4a8b2663/0_0_1621_1296/master/1621.jpg?width=700&quality=85&auto=format&fit=max&s=30dae8ff17e1d78b22ea716c68fd1801",
+     "topic": "relationships"
+    },
     {
      "title": "More adults are now ‘ageing solo’. Here’s how three people are doing it",
      "url": "https://www.theguardian.com/wellness/2026/dec/02/aging-solo-adults",
@@ -732,15 +741,6 @@
      "source": "The Guardian",
      "published": "2026-11-28T19:00:48+00:00",
      "image": "https://i.guim.co.uk/img/media/1678236a88608b1fe083ee6756f94db6a930f4e0/367_0_2994_2395/master/2994.jpg?width=700&quality=85&auto=format&fit=max&s=02688afd32cb6dba4cbbff09c0f1bea2",
-     "topic": "relationships"
-    },
-    {
-     "title": "Why young people are having less sex, according to an ethicist, a matchmaker … and you",
-     "url": "https://www.theguardian.com/news/2026/nov/28/why-young-people-are-having-less-sex",
-     "summary": "As theories fly about the latest ‘sex slump’, the Guardian sought the views of people with their finger on the non-racing pulse How was it for you: is having sex good for your health? When it comes to sex, or the lack of it, everyone has a theory. Porn is to blame, say some. For others, it’s dating apps. Men fearing rejection, and women preferring pilates, may be factors too. The reasons for it may not be clear, but…",
-     "source": "The Guardian",
-     "published": "2026-11-28T06:00:34+00:00",
-     "image": "https://i.guim.co.uk/img/media/f0475626050407111ec20fb510bef09ace353917/0_1006_4000_3200/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=4ba3e2f8ca6d9b77d641e899db1fd813",
      "topic": "relationships"
     }
    ],
@@ -854,6 +854,42 @@
    "color": "#3aa655",
    "articles": [
     {
+     "title": "A nutrient found in red meat and fitness supplements may fuel inflammation",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130004239.htm",
+     "summary": "Yale researchers have discovered that L-carnitine, a nutrient abundant in red meat and popular fitness supplements, can unexpectedly amplify inflammation. In mice experiencing sepsis-like inflammation, the molecule activated an immune alarm system that worsened outcomes and increased mortality. The discovery could open new avenues for treating sepsis and understanding several chronic inflammatory diseases.",
+     "source": "ScienceDaily",
+     "published": "2026-12-03T10:50:49+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/bodybuilding-sports-supplements.webp",
+     "topic": "nutrition"
+    },
+    {
+     "title": "This popular fermented food could help flush nanoplastics from your body",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
+     "summary": "A beneficial bacterium isolated from kimchi may offer an unexpected way to help the body eliminate nanoplastics. The bacterium demonstrated a remarkable ability to capture tiny plastic particles, even under conditions resembling the human intestine. Mice given the probiotic excreted more than twice as many nanoplastics as untreated mice.",
+     "source": "ScienceDaily",
+     "published": "2026-12-03T10:34:09+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/microplastic-particles-on-fingers-hand.webp",
+     "topic": "nutrition"
+    },
+    {
+     "title": "Popular brain-boosting supplement ingredient linked to shorter lifespan in men",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130220504.htm",
+     "summary": "Higher levels of tyrosine, an amino acid found in protein-rich foods and popular brain-boosting supplements, may shorten men's lifespan by nearly one year. The surprising absence of a similar effect in women points to an overlooked biological difference in how men and women age.",
+     "source": "ScienceDaily",
+     "published": "2026-12-03T05:41:43+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/man-holding-supplement-capsule.webp",
+     "topic": "nutrition"
+    },
+    {
+     "title": "Low vitamin D levels may be costing you sleep every night",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
+     "summary": "New research suggests that vitamin D may play an important role in how well we sleep as we age. In a study of 460 adults, those with the highest vitamin D levels slept nearly 20 minutes longer each night and experienced shorter periods of nighttime wakefulness. Vitamin D deficiency, meanwhile, was associated with about 23 minutes less sleep.",
+     "source": "ScienceDaily",
+     "published": "2026-12-03T00:43:46+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/hand-holding-vitamin-d-pill-in-sunshine.webp",
+     "topic": "nutrition"
+    },
+    {
      "title": "Ultra-processed foods may change your brain in just two weeks",
      "url": "https://www.sciencedaily.com/releases/2026/11/261128193123.htm",
      "summary": "Just two weeks of eating ultraprocessed foods may alter how young adults’ brains respond to rewarding foods. Researchers found changes in a brain region involved in reward and self-control among participants aged 18 to 21, who also ate more even when they weren't hungry. These effects were not observed in slightly older adults, despite the brain continuing to mature well into the 20s.",
@@ -869,42 +905,6 @@
      "source": "ScienceDaily",
      "published": "2026-12-02T10:58:12+00:00",
      "image": "https://www.sciencedaily.com/images/1920/human-liver-organ-damage.webp",
-     "topic": "nutrition"
-    },
-    {
-     "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
-     "summary": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning effects on gut health and gene activity, raising fresh questions about the sweetener’s safety.",
-     "source": "ScienceDaily",
-     "published": "2026-12-02T09:02:11+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/dna-damage-genetic-mutation.webp",
-     "topic": "nutrition"
-    },
-    {
-     "title": "A hidden cost of weight-loss drugs may have a surprisingly simple solution",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261128193128.htm",
-     "summary": "Combining the popular weight-loss drug tirzepatide with resistance training can significantly reduce lean tissue loss while actually increasing muscle strength. The landmark study suggests that lifting weights could be key to unlocking healthier, more functional weight loss.",
-     "source": "ScienceDaily",
-     "published": "2026-12-02T00:31:53+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/newspaper-headlines-glp1-weight-loss-drugs-semaglutide.webp",
-     "topic": "nutrition"
-    },
-    {
-     "title": "New drug burns fat even on a diet packed with fat and sugar",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
-     "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more efficiently. The discovery could lead to new treatments for obesity, fatty liver disease, and related metabolic conditions.",
-     "source": "ScienceDaily",
-     "published": "2026-12-01T12:56:20+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/happy-skinny-woman-eating-cheesecake.webp",
-     "topic": "nutrition"
-    },
-    {
-     "title": "Turmeric supplements may not relieve arthritis pain after all",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261129014715.htm",
-     "summary": "Turmeric supplements may offer far less relief from knee osteoarthritis pain than previously believed, according to a new Cochrane review. Researchers also uncovered concerns about the trustworthiness of several clinical trials, raising questions about earlier claims of turmeric’s effectiveness.",
-     "source": "ScienceDaily",
-     "published": "2026-12-01T12:01:33+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/knee-joint-pain-woman.webp",
      "topic": "nutrition"
     }
    ],
