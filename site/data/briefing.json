@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-04T05:55:29.885562+00:00",
+ "generated_at": "2026-12-05T14:19:04.522021+00:00",
  "highlights": [
-  "https://www.psypost.org/psilocybin-s-antidepressant-effects-might-not-require-a-psychedelic-trip/",
-  "https://medicalxpress.com/news/2026-12-caffeine-comeback-teens-energy.html",
-  "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
-  "https://dailynous.com/2026/12/03/philosophers-win-grant-to-continue-philosophy-of-ai-summer-graduate-training-program/",
-  "https://www.theguardian.com/lifeandstyle/2026/dec/03/you-be-the-judge-should-my-girlfriend-stop-peeing-with-the-door-open",
-  "https://knowledge.wharton.upenn.edu/article/the-digital-divide-has-moved-beyond-access/",
-  "https://www.sciencedaily.com/releases/2026/11/261130004239.htm"
+  "https://www.psypost.org/large-new-study-finds-little-evidence-that-fathers-antidepressants-harm-childrens-metabolic-health/",
+  "https://medicalxpress.com/news/2026-12-access-opioid-treatment-hundreds.html",
+  "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
+  "https://dailynous.com/2026/12/04/a-modest-proposal-for-the-vindication-and-further-improvement-of-the-hand-finger-convention-guest-post/",
+  "https://www.theguardian.com/lifeandstyle/2026/dec/05/blind-date-neil-katrin",
+  "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/the-enduring-legacy-of-warren-buffett/",
+  "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
  ],
  "topics": [
   {
@@ -17,57 +17,75 @@
    "color": "#7c5cff",
    "articles": [
     {
-     "title": "Psilocybin’s antidepressant effects might not require a psychedelic trip",
-     "url": "https://www.psypost.org/psilocybin-s-antidepressant-effects-might-not-require-a-psychedelic-trip/",
-     "summary": "A new study in rats suggests that psilocybin’s antidepressant effects rely on a different brain receptor than the one responsible for its psychedelic trip. This discovery could pave the way for fast-acting depression treatments without hallucinogenic side effects.",
+     "title": "Large new study finds little evidence that fathers’ antidepressants harm children’s metabolic health",
+     "url": "https://www.psypost.org/large-new-study-finds-little-evidence-that-fathers-antidepressants-harm-childrens-metabolic-health/",
+     "summary": "A nationwide study of 1.3 million Danish children suggests fathers' antidepressant use before conception does not directly raise offspring metabolic risk. Instead, underlying paternal mental illness appears to account for the small link seen initially.",
      "source": "PsyPost",
-     "published": "2026-12-04T01:00:51+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2024/11/psychedelic-psilocybin-mushrooms-1.jpg",
+     "published": "2026-12-05T14:00:48+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/man-with-pill.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Neuroscience says sleep apnea isn’t only hurting you at night — it’s linked to weaker brain blood flow during simple daytime effort",
-     "url": "https://www.psypost.org/neuroscience-says-sleep-apnea-isnt-only-hurting-you-at-night-its-linked-to-weaker-brain-blood-flow-during-simple-daytime-effort/",
-     "summary": "Two UCLA studies from 2013 and 2014 show that obstructive sleep apnea does not only disrupt breathing at night. During simple waking physical tasks, people with the disorder showed weaker brain blood flow and slower heart-rate responses, with an even steeper lag in women who may appear healthy at rest.",
+     "title": "Postpartum sex struggles during breastfeeding are not just about hormones, new research suggests",
+     "url": "https://www.psypost.org/postpartum-sex-struggles-during-breastfeeding-are-not-just-about-hormones-new-research-suggests/",
+     "summary": "New research suggests nursing mothers can feel caught between caregiving and romance after childbirth. Beyond physical discomfort, changing body feelings and cultural expectations can lead women to avoid intimacy or treat it mainly as an obligation.",
      "source": "PsyPost",
-     "published": "2026-12-03T23:00:50+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/sleepap.jpg",
+     "published": "2026-12-05T13:00:46+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/mother-and-baby.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Cognitive processing speed training may have the potential to delay dementia",
-     "url": "https://www.psypost.org/cognitive-processing-speed-training-may-have-the-potential-to-delay-dementia/",
-     "summary": "A 20-year study found that older adults who completed processing speed training with booster sessions had a 25% lower risk of diagnosed dementia. Memory, reasoning, and speed training without boosters showed no statistically significant benefit.",
+     "title": "Psychology says your preschooler’s Disney princess phase isn’t trapping them in old stereotypes — it’s actually linked to rejecting rigid rules about hiding feelings",
+     "url": "https://www.psypost.org/psychology-says-your-preschoolers-disney-princess-phase-isnt-trapping-them-in-old-stereotypes-its-actually-linked-to-rejecting-rigid-rules-about-hiding-feelings/",
+     "summary": "Parents often worry a Disney princess phase will fuel body insecurity and rigid gender stereotypes. Two longitudinal psychology studies suggest active pretend play with realistic princesses and preschool princess engagement are linked to healthier body image and broader views of gender years later.",
      "source": "PsyPost",
-     "published": "2026-12-03T21:00:30+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2025/11/old-man-talking.jpg",
+     "published": "2026-12-05T12:00:44+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/princessplay.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Scientists create light-powered “BrainBots” that cross the blood-brain barrier",
-     "url": "https://www.psypost.org/scientists-create-light-powered-brainbots-that-cross-the-blood-brain-barrier/",
-     "summary": "Scientists have built light-activated nanorobots that cross the blood-brain barrier without breaking its seals. In mouse experiments, the tiny carriers delivered chemotherapy into brain tumors, slowing growth while causing fewer side effects.",
+     "title": "A bloody 1629 shipwreck mutiny may offer one of the earliest examples of corporate psychopathy, case study suggests",
+     "url": "https://www.psypost.org/a-bloody-1629-shipwreck-mutiny-may-offer-one-of-the-earliest-examples-of-corporate-psychopathy-case-study-suggests/",
+     "summary": "Did corporate psychopaths operate at the birth of multinational capitalism? A new paper examines Jeronimus Cornelisz, who seized control after the 1629 Batavia shipwreck, arguing his tactics mirror those of toxic executives today.",
      "source": "PsyPost",
-     "published": "2026-12-03T19:00:11+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/blood-cells.jpg",
+     "published": "2026-12-05T11:00:33+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/massacre.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Neuroscience says your coffee habit isn’t the sleep-wrecker you think — in heavy drinkers, the brain seems to make a trade-off after lights out",
-     "url": "https://www.psypost.org/neuroscience-says-your-coffee-habit-isnt-the-sleep-wrecker-you-think-in-heavy-drinkers-the-brain-seems-to-make-a-trade-off-after-lights-out/",
-     "summary": "Two genetic studies challenge the idea that a daily coffee habit quietly wrecks your nights. Habitual intake boosted daytime alertness without causing insomnia, and even when heavy drinkers lost roughly 11 to 13 minutes of sleep, their brains ramped up deeper restorative waves.",
+     "title": "What eye movements show about reading and memory limits",
+     "url": "https://www.psypost.org/strong-working-memory-helps-readers-skim-texts-more-efficiently/",
+     "summary": "When forced to read under strict time limits, people with stronger working memories are much better at skimming texts. Eye-tracking data reveals that these readers manage their time more efficiently, leading to better factual recall.",
      "source": "PsyPost",
-     "published": "2026-12-03T17:00:09+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/coffeesleep.jpg",
+     "published": "2026-12-05T01:00:05+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/03/eye.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Your fond memories of an ex aren’t always bad for your relationship — psychologists found the real warning sign is how they show up",
-     "url": "https://www.psypost.org/your-fond-memories-of-an-ex-arent-always-bad-for-your-relationship-psychologists-found-the-real-warning-sign-is-how-they-show-up/",
-     "summary": "A fond memory of an ex isn't automatically bad for your current relationship. Taken together, a 2026 experiment and a 2020 diary study suggest that while a brief, deliberate look back can leave you happier with your partner, chronic daily nostalgia for past sexual partners is tied to fading satisfaction months later.",
+     "title": "Your daily matcha isn’t a shortcut to sharper thinking — but scientists found it may actually change how well you sleep and read faces",
+     "url": "https://www.psypost.org/your-daily-matcha-isnt-a-shortcut-to-sharper-thinking-but-scientists-found-it-may-actually-change-how-well-you-sleep-and-read-faces/",
+     "summary": "In a yearlong trial of older adults with early cognitive decline, daily matcha capsules didn't improve general thinking or clear brain amyloid. Instead, participants slept better and became more accurate at reading emotions on other people's faces.",
      "source": "PsyPost",
-     "published": "2026-12-03T15:00:08+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/thinkingofex.jpg",
+     "published": "2026-12-05T00:00:02+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/img2.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "Why are we shy, and can we change? - video",
+     "url": "https://www.theguardian.com/science/video/2026/dec/04/why-are-we-shy-and-can-we-change-video",
+     "summary": "As Christmas party season approaches, the shy among us may be dreading the intense pressure to socialise at drinks, dinners and secret Santa swaps. It got the Science Weekly team thinking, what is shyness? And is it something you can overcome? Madeleine Finlay explains what she has discovered about shyness to co-host and science editor Ian Sample, with help from Louis A Schmidt, professor in the department of…",
+     "source": "The Guardian",
+     "published": "2026-12-04T09:56:01+00:00",
+     "image": "https://i.guim.co.uk/img/media/4bfe54b4406bb922e06af31bb2fa7dd2bd4c0dc3/643_0_3221_2576/master/3221.jpg?width=700&quality=85&auto=format&fit=max&s=02304332ee32a9ab49ea2f7415aa07bc",
+     "topic": "psychology"
+    },
+    {
+     "title": "Scientists discover a hidden brain circuit that makes exercise more effective",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
+     "summary": "New research suggests that the brain may be the hidden engine behind the body's ability to build endurance through exercise. Scientists discovered that activating a specific brain circuit enhanced the benefits of physical training, while silencing it prevented further endurance gains.",
+     "source": "ScienceDaily",
+     "published": "2026-12-04T03:19:50+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/neuroscience-brain-connections-signal-processing.webp",
      "topic": "psychology"
     },
     {
@@ -123,24 +141,6 @@
      "published": "2026-11-29T13:17:14+00:00",
      "image": "https://www.sciencedaily.com/images/1920/woman-degenerative-brain-disease.webp",
      "topic": "psychology"
-    },
-    {
-     "title": "Are we in the middle of a crisis of relational intelligence?",
-     "url": "https://www.theguardian.com/books/2026/nov/29/are-we-in-the-middle-of-a-crisis-of-relational-intelligence",
-     "summary": "Devices allow us to disconnect from everyday experience – and we’re paying the price in social skill A few weeks ago, I walked into my office building when the doorman, who’s been working at New York University for decades, came barrelling out of his security booth. He was irritated as hell. “MISS, I NEED TO SEE YOUR ID!” The student he began chasing should have known this, but she carried on walking, eyes forward.…",
-     "source": "The Guardian",
-     "published": "2026-11-29T12:00:08+00:00",
-     "image": "https://i.guim.co.uk/img/media/50de2a3b11684a1e8c6a0870d0da90050c03b8b8/37_49_1773_1418/master/1773.jpg?width=700&quality=85&auto=format&fit=max&s=128995c6131e78c5b1d45caa5f30d0a8",
-     "topic": "psychology"
-    },
-    {
-     "title": "A single psychedelic dose may relieve depression in just 48 hours",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261126063324.htm",
-     "summary": "A single dose of psilocybin, the psychedelic compound in magic mushrooms, significantly reduced depressive symptoms within days, with patients reporting benefits lasting more than three months. The findings suggest a promising fast-acting alternative to traditional antidepressants, although questions remain about its long-term effectiveness and safety.",
-     "source": "ScienceDaily",
-     "published": "2026-11-28T02:12:41+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/psychedelics-sync-neurons-consciousness-psychosis.webp",
-     "topic": "psychology"
     }
    ],
    "sources": [
@@ -171,128 +171,128 @@
    "color": "#0fa3b1",
    "articles": [
     {
-     "title": "Caffeine comeback: Teens turn again to energy drinks",
-     "url": "https://medicalxpress.com/news/2026-12-caffeine-comeback-teens-energy.html",
-     "summary": "Consumption of energy drinks by U.S. adolescents has increased after a decline in previous years, especially among teen athletes, a new University of Michigan study found.",
+     "title": "Expanding access to opioid treatment associated with hundreds of saved lives",
+     "url": "https://medicalxpress.com/news/2026-12-access-opioid-treatment-hundreds.html",
+     "summary": "Medications such as buprenorphine and methadone are known to substantially reduce the risk of overdose for people with opioid use disorder, but many people who could benefit don't receive them. A new study published in the International Journal of Drug Policy offers a look at what can happen at the population level when barriers to these treatments are broadly addressed.",
      "source": "Medical Xpress",
-     "published": "2026-12-04T04:20:04+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/caffeine-comeback-teen.jpg",
+     "published": "2026-12-05T13:00:08+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/expanding-access-to-op.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Health systems must stop evaluating clinical AI in silos to unlock shared learning, new editorial urges",
-     "url": "https://medicalxpress.com/news/2026-12-health-clinical-ai-silos-editorial.html",
-     "summary": "As clinical artificial intelligence (AI) rapidly enters routine medical care—exemplified by Canada's national AI Scribe Program, which scaled to over 12,000 primary care clinicians and 1.22 million monthly patient encounters by early 2026—individual hospitals and clinics are racing to evaluate whether these tools actually work. Yet because organizations measure different outcomes and rarely share negative or mixed…",
+     "title": "Whole‑body MRI scans are all over social media. Tempted? Maybe read this first",
+     "url": "https://medicalxpress.com/news/2026-12-wholebody-mri-scans-social-media.html",
+     "summary": "What do Kim Kardashian, Chris Hemsworth and Gwyneth Paltrow have in common? All three celebrities have promoted whole-body MRIs to healthy people.",
      "source": "Medical Xpress",
-     "published": "2026-12-04T03:20:01+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2020/healthrecords.jpg",
+     "published": "2026-12-05T13:00:04+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mri-1.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Mindfulness meditation may ease pain, cravings and stress",
-     "url": "https://medicalxpress.com/news/2026-12-mindfulness-meditation-ease-pain-cravings.html",
-     "summary": "Can mindfulness meditation be good medicine for both mental and physical ills? Yes, says one expert who explains the practice and what conditions it might help.",
+     "title": "Flu is surging across the US, fueled by shopping and holiday gatherings",
+     "url": "https://medicalxpress.com/news/2026-12-flu-surging-fueled-holiday.html",
+     "summary": "Flu season is intensifying, with more than half the states reporting high levels of viral activity.",
      "source": "Medical Xpress",
-     "published": "2026-12-04T02:00:04+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2022/meditation-2.jpg",
+     "published": "2026-12-05T10:30:57+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/flu-season-3.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Vaginal laser devices for menopause symptoms show no clear benefit",
-     "url": "https://medicalxpress.com/news/2026-12-vaginal-laser-devices-menopause-symptoms.html",
-     "summary": "Vaginal laser and other energy-based devices, widely marketed to women for menopause symptoms, do not appear to provide clinically important short-term benefit over sham treatment for most symptoms, according to new research in the Cochrane Database of Systematic Reviews .",
-     "source": "Medical Xpress",
-     "published": "2026-12-04T01:00:02+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2024/menopause-1.jpg",
+     "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+     "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+     "summary": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
+     "source": "BBC Health",
+     "published": "2026-12-05T08:53:14+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9107/live/27d32010-f000-11f1-8e99-17a57ee02872.png",
      "topic": "medicine"
     },
     {
-     "title": "Your go-to hangover foods could be making you feel worse - try these swaps instead",
+     "title": "I planned to travel and run a marathon - then bowel disease left me fighting for my life",
+     "url": "https://www.bbc.co.uk/news/articles/c6205g33g5w7o?at_medium=RSS&at_campaign=rss",
+     "summary": "Megan Turnpenney was left needing the toilet up to 30 times a day as she battled the condition.",
+     "source": "BBC Health",
+     "published": "2026-12-05T07:19:53+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7254/live/10c72e80-ef05-11f1-a0e3-7d7ceb399bab.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "These 4 superbugs are urgent threats to public health: Q&A with infectious disease expert",
+     "url": "https://medicalxpress.com/news/2026-12-superbugs-urgent-threats-health-qa.html",
+     "summary": "A recent report from the Centers for Disease Control and Prevention (CDC) flagged four superbugs—in this case, three bacteria resistant to antibiotics and a fungus resistant to antifungal drugs—as urgent threats to public health. It's the first Antimicrobial Resistance Threats Report published since before the COVID-19 pandemic, and it states the pathogens cause 9.7 million infections and more than 50,000 deaths in…",
+     "source": "Medical Xpress",
+     "published": "2026-12-05T04:20:02+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2021/escherichiac.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "New tools could improve breast cancer detection and help doctors tailor treatment",
+     "url": "https://medicalxpress.com/news/2026-12-tools-breast-cancer-doctors-tailor.html",
+     "summary": "Breast cancer remains one of the most devastating diseases worldwide. Approximately 1 in 8 women will be diagnosed with breast cancer during her lifetime, and the disease claims hundreds of thousands of lives each year.",
+     "source": "Medical Xpress",
+     "published": "2026-12-05T03:20:04+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/hope-on-the-horizon.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Lung cancer survival in NSW has nearly doubled in the last 25 years. Here's what's changed",
+     "url": "https://medicalxpress.com/news/2026-12-lung-cancer-survival-nsw-years.html",
+     "summary": "Lung cancer has long been one of Australia's deadliest cancers. But a new study reveals that more people are living longer after diagnosis than ever before, thanks to advancements such as earlier detection and progress in tobacco control.",
+     "source": "Medical Xpress",
+     "published": "2026-12-05T02:40:01+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2023/lung-cancer.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Welsh gender service review finds five patients unsuitable for surgery, with 21 to go ahead",
+     "url": "https://www.bbc.co.uk/news/articles/cq62pvplynedo?at_medium=RSS&at_campaign=rss",
+     "summary": "A total of 59 surgeries were cancelled this year when NHS officials paused referrals.",
+     "source": "BBC Health",
+     "published": "2026-12-04T19:24:07+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/33d8/live/b5a7a1f0-f009-11f1-a094-5fdc692f3e33.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+     "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
+     "source": "ScienceDaily",
+     "published": "2026-12-04T18:28:02+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/glucosamine-chondroitin-joint-pain-supplement.webp",
+     "topic": "medicine"
+    },
+    {
+     "title": "‘The doctor basically told me I was lying’: 11 women with autoimmune conditions on being misdiagnosed",
+     "url": "https://www.theguardian.com/wellness/2026/dec/04/women-autoimmune-conditions-misdiagnoses",
+     "summary": "Women are 74% more likely than men to be told their symptoms are psychosomatic – all in their heads Women with autoimmune conditions are far more likely than men to be misdiagnosed and face longer periods between the onset of symptoms and receiving a diagnosis and treatment, according to a study published earlier this year. Autoimmune conditions, in which the immune system attacks the body instead of defending it…",
+     "source": "The Guardian",
+     "published": "2026-12-04T17:00:02+00:00",
+     "image": "https://i.guim.co.uk/img/media/bb4e859eb787883d1a330e9c90b6aa6f5e2e7c7c/0_515_6000_4800/master/6000.jpg?width=700&quality=85&auto=format&fit=max&s=849631b9116e4e18e413f19e82ffc5a0",
+     "topic": "medicine"
+    },
+    {
+     "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
+     "summary": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a previously underappreciated connection between breathing and the mind that could have important medical implications.",
+     "source": "ScienceDaily",
+     "published": "2026-12-04T16:48:15+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/brain-waves-neural-activity-signals.webp",
+     "topic": "medicine"
+    },
+    {
+     "title": "What you eat could be making your hangovers worse - four meal swaps to try instead",
      "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
      "summary": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night",
      "source": "BBC Health",
-     "published": "2026-12-04T00:42:54+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1038/live/290a7390-ef7c-11f1-9a02-21b7fa3f7630.jpg",
+     "published": "2026-12-04T14:15:13+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/60da/live/e632b0b0-efca-11f1-a094-5fdc692f3e33.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Report details rare fatal case of alpha-gal syndrome in Missouri man who ate cheesesteak",
-     "url": "https://medicalxpress.com/news/2026-12-rare-fatal-case-alpha-gal.html",
-     "summary": "One evening, a Missouri man in his mid-30s enjoyed a cheesesteak sandwich for dinner and went to bed. About six hours after eating, stomach cramps and diarrhea jolted him from sleep, and he headed to the bathroom. In the morning, he was found dead on the bathroom floor.",
-     "source": "Medical Xpress",
-     "published": "2026-12-04T00:40:06+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cheesesteak-1.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "High-speed imaging reveals how monoclonal antibody binds to Aβ aggregates associated with Alzheimer's disease",
-     "url": "https://medicalxpress.com/news/2026-12-high-imaging-reveals-monoclonal-antibody.html",
-     "summary": "A research group led by professor Kenjiro Ono of the Department of Neurology, Faculty of Medicine, Institute of Medical, Pharmaceutical and Health Sciences, Kanazawa University, and associate professor Takahiro Watanabe-Nakayama of the Nano Life Science Institute (WPI-NanoLSI) used high-speed atomic force microscopy (HS-AFM) to successfully visualize, in real time and at the single-molecule level, how aducanumab, an…",
-     "source": "Medical Xpress",
-     "published": "2026-12-04T00:40:02+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/high-speed-afm-reveals.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "Christmas fears grow amid record flu hospitalisations in England for time of year",
-     "url": "https://www.theguardian.com/society/2026/dec/03/flu-hospital-england-record-number-nhs-vaccine",
-     "summary": "Festive socialising could put extra pressure on NHS, as experts cite low vaccine uptake Flu has left a record number of people in hospital in England for this time of year, prompting fears that Christmas socialising could overwhelm the NHS. Hospitals have more than double the number of people in beds because of flu than at the start of winter last year: 3,834 on average last week, compared with 1,718. That means…",
-     "source": "The Guardian",
-     "published": "2026-12-04T00:00:03+00:00",
-     "image": "https://i.guim.co.uk/img/media/fc33edb646961b235f6db467026a3025beb96a51/424_0_2652_2121/master/2652.jpg?width=700&quality=85&auto=format&fit=max&s=a24f1a67571662a4c22f38acad67b01b",
-     "topic": "medicine"
-    },
-    {
-     "title": "I had chemo in a room with a picture of me on the wall, says comedian Rhod Gilbert",
-     "url": "https://www.bbc.co.uk/news/articles/c6808154en8go?at_medium=RSS&at_campaign=rss",
-     "summary": "The comedian says there's nothing funny about cancer but the irony and humour inspired his new show.",
-     "source": "BBC Health",
-     "published": "2026-12-03T23:02:29+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/45ea/live/e5aac1d0-495f-11f1-8cde-350b393d70a2.png",
-     "topic": "medicine"
-    },
-    {
-     "title": "Maternity hospital whistleblowers to meet committee",
-     "url": "https://www.bbc.co.uk/news/articles/cmx2rxq3d0gro?at_medium=RSS&at_campaign=rss",
-     "summary": "The whistleblowers alleged trust bosses were advised not to accept the building because of ongoing issues.",
-     "source": "BBC Health",
-     "published": "2026-12-03T18:23:22+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6fb2/live/34816d80-4512-11ef-9bf6-a9736cd43191.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "Women don’t have to justify their decision to have an abortion | Letters",
-     "url": "https://www.theguardian.com/world/2026/dec/03/women-dont-have-to-justify-their-decision-to-have-an-abortion",
-     "summary": "Jayne Kavanagh and Samuel Yosef note that doctors can authorise an abortion without interrogating anyone’s motives Zoe Williams’ column on rising abortion rates ( I am staunchly pro-choice – but abortion statistics in the latest sexual attitudes survey shocked even me, 26 November ) says MSI Reproductive Choices “legally has to ask women why they want an abortion”. It is important to clarify that the law does not…",
-     "source": "The Guardian",
-     "published": "2026-12-03T17:32:09+00:00",
-     "image": "https://i.guim.co.uk/img/media/a38e25cfb26e8797bead4a6f85924f65d5a5acaf/959_0_7217_5773/master/7217.jpg?width=700&quality=85&auto=format&fit=max&s=05a1df234cc3f067f95257a24a37b607",
-     "topic": "medicine"
-    },
-    {
-     "title": "Nurses on action short of strike- but what does that mean?",
-     "url": "https://www.bbc.co.uk/news/videos/ckgj3w8qy819o?at_medium=RSS&at_campaign=rss",
-     "summary": "Nurses in Northern Ireland have begun continuous action short of strike, including working to rule, as part of a dispute about pay.",
-     "source": "BBC Health",
-     "published": "2026-12-03T17:15:29+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3bf7/live/24b77cb0-ef46-11f1-99b6-a35a62fa4264.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "Flu in five charts: How bad could it get this winter?",
-     "url": "https://www.bbc.co.uk/news/articles/cwyvd5epv77vo?at_medium=RSS&at_campaign=rss",
-     "summary": "Flu is hitting earlier and harder this year, with hospital cases in England already double last year's level. How bad might it get?",
-     "source": "BBC Health",
-     "published": "2026-12-03T17:04:54+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/aa15/live/9f63de30-ef15-11f1-ac3d-8f9cc99cd63e.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "Health board reintroduces mandatory face masks as flu cases rise",
+     "title": "Health boards reintroduce mandatory face masks as flu cases rise",
      "url": "https://www.bbc.co.uk/news/articles/crjeq1x99l8eo?at_medium=RSS&at_campaign=rss",
      "summary": "The measures come as flu numbers rose by nearly 40% in the last week of November, according to the latest data from Public Health Scotland.",
      "source": "BBC Health",
-     "published": "2026-12-03T16:48:05+00:00",
+     "published": "2026-12-04T12:15:27+00:00",
      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/21ea/live/c686c6c0-ef11-11f1-bd44-5519a705eaf5.jpg",
      "topic": "medicine"
     }
@@ -331,129 +331,129 @@
    "color": "#e4572e",
    "articles": [
     {
-     "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
-     "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
-     "summary": "The verdict comes nearly four years after the discovery of parts of her dismembered body in the city A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong influencer and socialite Abby Choi guilty of murder, nearly four years after the discovery of parts of her dismembered body at a house shocked the city. Choi’s ex-husband Alex Kwong, his father, Kwong Kau, and his brother Anthony Kwong were…",
+     "title": "Germany returns thousands of ‘lost’ prehistoric artefacts to Greece",
+     "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
+     "summary": "‘Crucial’ objects, missing for decades, were excavated from cave near Thebes during Nazi occupation The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes in 1941, Greek authorities have said. For decades the artefacts, which consist of 8,086 stone and three bone objects, 29 pottery shards and 677 bone fragments, were…",
      "source": "The Guardian",
-     "published": "2026-12-04T05:24:48+00:00",
-     "image": "https://i.guim.co.uk/img/media/962d506f4d063080e6b467704b3ebd5f23760cd7/0_29_816_653/master/816.jpg?width=700&quality=85&auto=format&fit=max&s=d36915731a73a7d77d532277a00c9076",
+     "published": "2026-12-05T14:07:48+00:00",
+     "image": "https://i.guim.co.uk/img/media/1a06f1d400eff4231e5ee5ca0fe97fc0a52fafe2/40_0_1200_960/master/1200.jpg?width=700&quality=85&auto=format&fit=max&s=c04724da2c9f97df4535c6facc13b44f",
      "topic": "world"
     },
     {
-     "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
-     "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-     "summary": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations. The prime minister said on Thursday that the previous climate plan, launched after his predecessor…",
+     "title": "Masked Manchester United protesters stop team bus, doubt over Coventry game",
+     "url": "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss",
+     "summary": "Man United fans have long protested against the ownership of the Premier League club, but have now taken direct action.",
+     "source": "Al Jazeera",
+     "published": "2026-12-05T14:00:29+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-05T124131Z_1227862218_UP1EMC50Z95WN_RTRMADP_3_SOCCER-ENGLAND-MUN-COV-1796478569.jpg?resize=1920%2C1440",
+     "topic": "world"
+    },
+    {
+     "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+     "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+     "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s foreign intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare. Blaise Metreweli said war was “spreading into new…",
      "source": "The Guardian",
-     "published": "2026-12-04T05:24:32+00:00",
-     "image": "https://i.guim.co.uk/img/media/4c88d1add099c6c3b3ded55639b8edc0d08fe00e/488_0_5807_4648/master/5807.jpg?width=700&quality=85&auto=format&fit=max&s=100de8942be6dfbf6b4680698f692fbe",
+     "published": "2026-12-05T13:49:14+00:00",
+     "image": "https://i.guim.co.uk/img/media/dddb780d086f8ced458540dae4da4ea28cda19bb/2113_142_5278_4224/master/5278.jpg?width=700&quality=85&auto=format&fit=max&s=625580b843d5fac74f5f57c6b153b62d",
      "topic": "world"
     },
     {
-     "title": "Why is the UK delaying a decision on Rosebank oil until 2027?",
-     "url": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss",
-     "summary": "UK pushes Rosebank oilfield decision to next year as Labour MPs split over climate, jobs and energy security.",
+     "title": "Why has Trump granted a posthumous pardon to Billie Holiday?",
+     "url": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss",
+     "summary": "Trump has issued a batch of more than 60 pardons, including posthumous ones for Billie Holiday and boxer Joe Louis.",
      "source": "Al Jazeera",
-     "published": "2026-12-04T05:24:06+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b11628772-1796301447.jpg?resize=1920%2C1440",
+     "published": "2026-12-05T13:24:16+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-73906516-1796475321.jpg?resize=1920%2C1440",
      "topic": "world"
     },
     {
-     "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
-     "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
-     "summary": "The maritime incidents have been confirmed in and around the Strait of Hormuz, disrupting oil flow.",
+     "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+     "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+     "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported. “A heavy duty semi-trailer truck caught fire, trapping vehicles and people” in the Jikeng tunnel on the Shenyang-Haikou expressway in the eastern province of…",
+     "source": "The Guardian",
+     "published": "2026-12-05T13:01:34+00:00",
+     "image": "https://i.guim.co.uk/img/media/851b45f3d8c484659d25bd1884590217b4e95dd1/787_77_2318_1856/master/2318.jpg?width=700&quality=85&auto=format&fit=max&s=5c5871e6d35af2aec00a4f24029fac1c",
+     "topic": "world"
+    },
+    {
+     "title": "Tottenham vs Arsenal: Premier League – teams, prediction, lineups, start",
+     "url": "https://www.aljazeera.com/sports/2026/12/5/tottenham-vs-arsenal-premier-league-teams-prediction-lineups-start?traffic_source=rss",
+     "summary": "Tottenham entertain Arsenal in the famed North London derby with both needing to prove points.",
      "source": "Al Jazeera",
-     "published": "2026-12-04T05:22:45+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Cover-3-1796302966.gif?resize=1920%2C1250",
+     "published": "2026-12-05T12:57:04+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-29T171222Z_1406089653_UP1EMBT1BSLMK_RTRMADP_3_SOCCER-ENGLAND-ARS-MCI-1796462182.jpg?resize=1920%2C1440",
      "topic": "world"
     },
     {
-     "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
-     "summary": "Venezuelan opposition leader Edmundo Gonzalez received a hero’s welcome after two years in exile.",
+     "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+     "summary": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike A fully laden Russia-linked oil tanker seized by Royal Marines is a threat to the stretch of British coast where it has been anchored for the last six months, ministers have been told. Nick Ireland, the leader of Dorset council, said he was concerned that a retaliatory attempt by Moscow to scuttle the…",
+     "source": "The Guardian",
+     "published": "2026-12-05T12:52:49+00:00",
+     "image": "https://i.guim.co.uk/img/media/2e683f8addecb061fdb8d27672c59de4613eec71/623_0_6228_4983/master/6228.jpg?width=700&quality=85&auto=format&fit=max&s=479b5fcc9b1cf832a1aa8748b01124ae",
+     "topic": "world"
+    },
+    {
+     "title": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
+     "url": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss",
+     "summary": "Shortage of vaccines and medication worsens Influenza outbreak.",
      "source": "Al Jazeera",
-     "published": "2026-12-04T05:12:21+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796361059.jpg?resize=1619%2C1080&quality=80",
+     "published": "2026-12-05T12:50:14+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1409d300631-1796475347.jpg?resize=1920%2C1440",
      "topic": "world"
     },
     {
-     "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-     "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-     "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+     "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
+     "summary": "Qatar’s prime minister has defended diplomacy as an act of courage, urging continued dialogue to resolve conflicts.",
+     "source": "Al Jazeera",
+     "published": "2026-12-05T12:44:30+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796474662.jpg?resize=1624%2C1080&quality=80",
+     "topic": "world"
+    },
+    {
+     "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+     "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+     "summary": "The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom.",
+     "source": "Al Jazeera",
+     "published": "2026-12-05T12:31:31+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13fcf1c4ad-1796472049.jpg?resize=1920%2C1440",
+     "topic": "world"
+    },
+    {
+     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+     "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
      "source": "BBC World",
-     "published": "2026-12-04T05:10:30+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg",
+     "published": "2026-12-05T12:28:39+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
      "topic": "world"
     },
     {
-     "title": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
-     "url": "https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash?traffic_source=rss",
-     "summary": "Isha Khan's resignation follows criticism by Canadian-Jewish groups over the controversial exhibit.",
-     "source": "Al Jazeera",
-     "published": "2026-12-04T05:07:15+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b124a75-1796360821.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "‘Setting the agenda’: Meloni to welcome Le Pen and Abascal at meeting of Europe’s aspiring far right",
-     "url": "https://www.theguardian.com/world/2026/dec/04/giorgia-meloni-welcomes-marine-le-pen-meeting-europe-aspiring-far-right",
-     "summary": "Gathering in Rome allows Italian PM to position herself as a unifying figure of various political factions ahead of series of key elections All roads lead to Rome for European far-right leaders – including France’s Marine Le Pen and Spain’s Santiago Abascal – as they gather in the Italian capital from Friday for Atreju, the annual political festival organised by Giorgia Meloni’s Brothers of Italy. Entitled Il futuro…",
-     "source": "The Guardian",
-     "published": "2026-12-04T05:00:37+00:00",
-     "image": "https://i.guim.co.uk/img/media/b500dde64d04449e69615e41f28f1d373bb9f820/114_0_3605_2884/master/3605.jpg?width=700&quality=85&auto=format&fit=max&s=7aa65dffe3a48adf5fbd2f39ea5ce5d2",
-     "topic": "world"
-    },
-    {
-     "title": "Irish trivia game Boreen goes global as players take a trip down memory lane",
-     "url": "https://www.theguardian.com/world/2026/dec/04/irish-trivia-game-boreen-global-quiz",
-     "summary": "Free daily quiz, originally designed for a group of friends, has spawned versions in England, Scotland and US It’s named after an Irish word for a small rural road. But the online game Boreen now stretches around the world, paved with nostalgia. Oisín McKnight created the trivia game in October for a handful of Irish friends and just over six weeks later it has hundreds of thousands of adherents and has spawned…",
-     "source": "The Guardian",
-     "published": "2026-12-04T05:00:37+00:00",
-     "image": "https://i.guim.co.uk/img/media/b259e67cb560e2229983a29e1b3058796d6827cd/170_0_5032_4028/master/5032.jpg?width=700&quality=85&auto=format&fit=max&s=8a1221182dacbfb66f06430332a57568",
-     "topic": "world"
-    },
-    {
-     "title": "The UK’s divided working class: the legacy of transatlantic slavery? – podcast",
-     "url": "https://www.theguardian.com/news/audio/2026/dec/04/uk-divided-working-class-legacy-transatlantic-slavery-podcast",
-     "summary": "Cotton Capital: The Long Shadow is a six-part podcast series that explores whether we can trace some of today’s major crises back to transatlantic enslavement. Courtney Yusuf travels around the Atlantic to answer that question. In episode one, he examines racialised division in the British working class Guardian reporter Courtney Yusuf asks whether racialised division in the UK’s working class is the legacy of…",
-     "source": "The Guardian",
-     "published": "2026-12-04T05:00:37+00:00",
-     "image": "https://i.guim.co.uk/img/media/7e643982340ef55e256a828674f896f87720a418/1_0_2999_2400/master/2999.jpg?width=700&quality=85&auto=format&fit=max&s=a9136bc97837592d3ec8edb8aad892d8",
-     "topic": "world"
-    },
-    {
-     "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
-     "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-     "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+     "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+     "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+     "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
      "source": "BBC World",
-     "published": "2026-12-04T04:38:48+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg",
+     "published": "2026-12-05T12:07:15+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg",
      "topic": "world"
     },
     {
-     "title": "Man shot dead at suburban Sydney pub",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/04/sydney-pub-shooting-canley-heights-man-shot-dead-ntwnfb",
-     "summary": "Paramedics pronounce man found with gunshot wounds at Canley hotel in Sydney’s south-west dead at the scene Get our breaking news email , free app or daily news podcast A man has been shot dead at a suburban Sydney pub at lunchtime. Emergency services received reports of gunshots in south-west Sydney’s Canley hotel about noon on Friday. A man was discovered with gunshot wounds before paramedics pronounced him dead…",
+     "title": "Welsh TV drama keeps alive story of one of UK’s longest-running strikes",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/05/welsh-tv-drama-y-streic-fawr-great-strike",
+     "summary": "Makers of S4C drama Y Streic Fawr worked with surviving workers involved in near 1,000-day strike to try to tell their story accurately A quarter of a century ago, 86 sacked workers took part in what turned out to be one of the longest industrial disputes in UK history, a tough battle with effects still being felt today. The experiences of the men and women who picketed a car parts factory near the north Wales town…",
      "source": "The Guardian",
-     "published": "2026-12-04T04:36:55+00:00",
-     "image": "https://i.guim.co.uk/img/media/b8762dae5231e2d59dc808bf0e1fb66f3fc8ec77/531_0_7857_6286/master/7857.jpg?width=700&quality=85&auto=format&fit=max&s=49404066f7d01be3c540d73f8178e350",
+     "published": "2026-12-05T12:00:25+00:00",
+     "image": "https://i.guim.co.uk/img/media/991f9c746d5636f679a449b508cc78d4803b20d7/582_102_4722_3778/master/4722.jpg?width=700&quality=85&auto=format&fit=max&s=5a8ab24cea72d46c4b31ef3340558159",
      "topic": "world"
     },
     {
-     "title": "Taybeh lights Christmas tree days after Israeli settlers torch church",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-days-after-israeli-settlers-torch-church?traffic_source=rss",
-     "summary": "Taybeh, the only entirely Christian village in the occupied West Bank, put on a Christmas tree-lighting event.",
-     "source": "Al Jazeera",
-     "published": "2026-12-04T04:36:06+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796358944.jpg?resize=1620%2C1080&quality=80",
-     "topic": "world"
-    },
-    {
-     "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-     "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-     "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+     "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+     "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
      "source": "BBC World",
-     "published": "2026-12-04T04:22:31+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg",
+     "published": "2026-12-05T11:46:11+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
      "topic": "world"
     }
    ],
@@ -484,6 +484,42 @@
    "icon": "🏛️",
    "color": "#b8860b",
    "articles": [
+    {
+     "title": "A Modest Proposal for the Vindication and Further Improvement of the Hand-Finger Convention (guest post)",
+     "url": "https://dailynous.com/2026/12/04/a-modest-proposal-for-the-vindication-and-further-improvement-of-the-hand-finger-convention-guest-post/",
+     "summary": "Most readers of Daily Nous will be familiar with the “hand/finger” method of discussion management at talks: you can raise your hand to be put […]",
+     "source": "Daily Nous",
+     "published": "2026-12-04T15:23:07+00:00",
+     "image": "https://dailynous.com/wp-content/uploads/2026/12/da-vinci-hands-detail-2-1024x745.jpg",
+     "topic": "philosophy"
+    },
+    {
+     "title": "Sanders Foundation Adds New Prize for 2027",
+     "url": "https://dailynous.com/2026/12/04/sanders-foundation-adds-new-prize-for-2027/",
+     "summary": "The Marc Sanders Foundation, which many readers will know from their various philosophy prize offerings and public philosophy initiatives, is experimenting with something new in […]",
+     "source": "Daily Nous",
+     "published": "2026-12-04T13:43:08+00:00",
+     "image": "https://dailynous.com/wp-content/uploads/2026/12/Brabant-Delphine-Suspension-Platre-2-1024x646.jpg",
+     "topic": "philosophy"
+    },
+    {
+     "title": "When I vanished",
+     "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+     "summary": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on Aeon",
+     "source": "Aeon",
+     "published": "2026-12-04T11:00:00+00:00",
+     "image": "https://images.aeonmedia.co/images/cd03847d-2315-482e-878e-94207b1e5bf7/essay-nn11525145.jpg?width=1200&quality=75&format=auto",
+     "topic": "philosophy"
+    },
+    {
+     "title": "How the ‘surreal’ was drained of its radical potential",
+     "url": "https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential",
+     "summary": "A century after Surrealism’s revolutionary origins, the word has come to mean nearly the opposite of what it used to - by Brittany Rosemary Jones Read on Psyche",
+     "source": "Psyche",
+     "published": "2026-12-04T11:00:00+00:00",
+     "image": "https://images.aeonmedia.co/images/82c6ead4-4121-401b-9826-c42967f268ac/sz-parade-gettyimages-1136637479.jpg?top=131&left=0&cropWidth=2512&cropHeight=1413&width=1200&quality=75&format=auto",
+     "topic": "philosophy"
+    },
     {
      "title": "Philosophers Win Grant to Continue Philosophy of AI Summer Graduate Training Program",
      "url": "https://dailynous.com/2026/12/03/philosophers-win-grant-to-continue-philosophy-of-ai-summer-graduate-training-program/",
@@ -573,42 +609,6 @@
      "published": "2026-12-02T11:00:00+00:00",
      "image": "https://images.aeonmedia.co/images/814eca32-5e04-4cc0-be6e-42dc9cf1c514/sz-this-gettyimages-2255807396.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
      "topic": "philosophy"
-    },
-    {
-     "title": "Dynamic Visualizations of the Most-Cited Philosophers and Writings in the SEP",
-     "url": "https://dailynous.com/2026/12/01/dynamic-visualizations-of-the-most-cited-philosophers-and-writings-in-the-sep/",
-     "summary": "Victor Li, a computer science student at the University of Illinois Urbana-Champaign, has created an impressive set of interactive visualizations and dynamic lists of philosophers […]",
-     "source": "Daily Nous",
-     "published": "2026-12-01T14:24:55+00:00",
-     "image": "https://dailynous.com/wp-content/uploads/2026/12/SEP-citations-timeline.png",
-     "topic": "philosophy"
-    },
-    {
-     "title": "Philosophy Department Charity Fundraising Competition",
-     "url": "https://dailynous.com/2026/12/01/philosophy-department-charity-fundraising-competition/",
-     "summary": "“Is your department better than MIT? This question is surely on all of our minds, as departments vie for the do-gooder throne to unseat the […]",
-     "source": "Daily Nous",
-     "published": "2026-12-01T13:32:52+00:00",
-     "image": "https://dailynous.com/wp-content/uploads/2026/12/image.png",
-     "topic": "philosophy"
-    },
-    {
-     "title": "What was coding?",
-     "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too",
-     "summary": "AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming - by Samuel Arbesman Read on Aeon",
-     "source": "Aeon",
-     "published": "2026-12-01T11:00:00+00:00",
-     "image": "https://images.aeonmedia.co/images/fb62b09a-2550-435a-8aba-bdf8d3eba274/essay-2026-11-17-at-14_31_27.jpg?width=1200&quality=75&format=auto",
-     "topic": "philosophy"
-    },
-    {
-     "title": "How to appreciate the night sky",
-     "url": "https://psyche.co/guides/how-to-appreciate-the-night-sky",
-     "summary": "Don’t overlook this ageless source of wonder: wherever you live, an astronomer’s tips can help you soak it all in - by Peter Allan Read on Psyche",
-     "source": "Psyche",
-     "published": "2026-12-01T11:00:00+00:00",
-     "image": "https://images.aeonmedia.co/images/6c96d9e4-85c2-48c6-b280-70e3c58ffb27/nathan-jennings-cgrnilod0eu-unsplash.jpg?top=100&left=0&cropWidth=1920&cropHeight=1080&width=1200&quality=75&format=auto",
-     "topic": "philosophy"
     }
    ],
    "sources": [
@@ -644,6 +644,24 @@
    "icon": "💞",
    "color": "#e0457b",
    "articles": [
+    {
+     "title": "Blind date: ‘We went to the pub across the road and would’ve stayed longer if it hadn’t closed’",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/05/blind-date-neil-katrin",
+     "summary": "Neil, 60, an author and social historian, meets Katrin, 58, a cycling instructor What were you hoping for? Good company, engaging conversation, humour and, if I was lucky, that little spark that makes the train fare home more than worth the journey.",
+     "source": "The Guardian",
+     "published": "2026-12-05T06:46:17+00:00",
+     "image": "https://i.guim.co.uk/img/media/d3612f3c99831c7f181f7e12a4895bfd30abaeb4/0_0_5000_4001/master/5000.png?width=700&quality=85&auto=format&fit=max&s=b69aff18183ae55b83da4f1a3a3d5169",
+     "topic": "relationships"
+    },
+    {
+     "title": "There’s More to Resilience Than Bouncing Back From Hardship",
+     "url": "https://greatergood.berkeley.edu/article/item/theres_more_to_resilience_than_bouncing_back_from_hardship",
+     "summary": "Resilience can sound empowering. Yet it can also become a responsibility, a socially imposed burden that people are expected to demonstrate when they are ill, aging, or struggling. We are often told to be resilient. Mental health guidance, the media, and even governments encourage us to become more resilient, as though resilience is something that we can build up and draw upon when life becomes difficult. But…",
+     "source": "Greater Good",
+     "published": "2026-12-04T12:48:00+00:00",
+     "image": "https://ggsc.s3.us-west-2.amazonaws.com/assets/images/what_factors_shape_your_ability_to_be_resilient__-_abcdef_-_0a21b39134b316e51cdc0dd96c5e6bca3c0093e9-fb_-_abcdef_-_94b15742ccdfc3b16fb1fe35872167fe8d42c35d.webp",
+     "topic": "relationships"
+    },
     {
      "title": "You be the judge: should my girlfriend stop peeing with the door open?",
      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/03/you-be-the-judge-should-my-girlfriend-stop-peeing-with-the-door-open",
@@ -733,15 +751,6 @@
      "published": "2026-11-29T05:00:05+00:00",
      "image": "https://i.guim.co.uk/img/media/eee960b611b4a8c346f803e5dd4ba88d7bf6c781/9_791_1331_1064/master/1331.jpg?width=700&quality=85&auto=format&fit=max&s=a5dad15baff1baa6d3e09bfa66306255",
      "topic": "relationships"
-    },
-    {
-     "title": "The moment I knew: Hearing her cackle with my grandma on a three-way call, I realised I had to put a ring on it",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/nov/29/the-moment-i-knew-hearing-her-with-my-grandma-i-had-to-put-a-ring-on-it",
-     "summary": "High school sweethearts Trent Foo and Georgia were dating long distance after university. Then a chance phone call made him realise she was already part of his family Find more stories from the moment I knew series I met Georgia on the first day of high school in 2013. We moved in the same circles and I definitely considered her a friend, but it wasn’t until year 10 that I started to develop a big crush on her. She…",
-     "source": "The Guardian",
-     "published": "2026-11-28T19:00:48+00:00",
-     "image": "https://i.guim.co.uk/img/media/1678236a88608b1fe083ee6756f94db6a930f4e0/367_0_2994_2395/master/2994.jpg?width=700&quality=85&auto=format&fit=max&s=02688afd32cb6dba4cbbff09c0f1bea2",
-     "topic": "relationships"
     }
    ],
    "sources": [
@@ -772,6 +781,51 @@
    "color": "#2e86de",
    "articles": [
     {
+     "title": "The Enduring Legacy of Warren Buffett",
+     "url": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/the-enduring-legacy-of-warren-buffett/",
+     "summary": "David Musto, professor of finance at the Wharton School, reflects on Warren Buffett’s investing philosophy, philanthropy, and legacy at Berkshire Hathaway. …",
+     "source": "Knowledge at Wharton",
+     "published": "2026-12-04T17:28:13+00:00",
+     "image": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2026/12/TWIB-Episode-K@W-11-600x500.png",
+     "topic": "career"
+    },
+    {
+     "title": "Faculty Prediction Series: AI, Layoffs, and the Future of Management in 2027",
+     "url": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/faculty-prediction-series-ai-layoffs-and-the-future-of-management-in-2027/",
+     "summary": "Peter Cappelli, professor of management at the Wharton School, shares his outlook for layoffs, AI, hybrid work, and leadership in 2027. …",
+     "source": "Knowledge at Wharton",
+     "published": "2026-12-04T17:24:59+00:00",
+     "image": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2026/12/Faculty-Predictions-2027-Banner-Peter-Cappelli-K@W-600x500.png",
+     "topic": "career"
+    },
+    {
+     "title": "Building Brand Loyalty Through Product and Community",
+     "url": "https://knowledge.wharton.upenn.edu/podcast/marketing-matters/building-brand-loyalty-through-product-and-community/",
+     "summary": "Shawn LaRowe, chief product and marketing officer at Pelican Products, discusses product innovation, customer communities, and reaching new audiences. …",
+     "source": "Knowledge at Wharton",
+     "published": "2026-12-03T15:16:17+00:00",
+     "image": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2026/02/Marketing-Matters_Episode-Artwork_1300x884-600x500.png",
+     "topic": "career"
+    },
+    {
+     "title": "Faculty Prediction Series: Residential and Commercial Real Estate Trends for 2027",
+     "url": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/faculty-prediction-series-residential-and-commercial-real-estate-trends-for-2027/",
+     "summary": "Susan Wachter, professor of real estate at the Wharton School, shares her 2027 outlook for housing and commercial real estate. …",
+     "source": "Knowledge at Wharton",
+     "published": "2026-12-02T17:21:31+00:00",
+     "image": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2026/12/Faculty-Predictions-2027-Banner-Susan-Wachter-600x500.png",
+     "topic": "career"
+    },
+    {
+     "title": "Can the Numbers Predict College Volleyball’s Champion?",
+     "url": "https://knowledge.wharton.upenn.edu/podcast/moneyball/can-the-numbers-predict-college-volleyballs-champion/",
+     "summary": "Michael Beuoy, co-creator of the volleyball analytics site Evollve, breaks down the NCAA women’s tournament, team rankings, and player performance. …",
+     "source": "Knowledge at Wharton",
+     "published": "2026-12-02T17:18:53+00:00",
+     "image": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2025/08/MoneyBall_Episode-Art_K@W-Art-1300x884-1-600x500.png",
+     "topic": "career"
+    },
+    {
      "title": "The Digital Divide Has Moved Beyond Access",
      "url": "https://knowledge.wharton.upenn.edu/article/the-digital-divide-has-moved-beyond-access/",
      "summary": "Fresh Wharton research with unique data from 40 million devices finds stark gaps in how Americans use technology. …",
@@ -781,48 +835,12 @@
      "topic": "career"
     },
     {
-     "title": "AI Workslop: When Productivity Becomes Someone Else’s Problem",
-     "url": "https://knowledge.wharton.upenn.edu/article/ai-workslop-when-productivity-becomes-someone-elses-problem/",
-     "summary": "Wharton visiting scholar Cornelia Walther explains why AI-generated “workslop” is just the visible symptom of a larger problem and what we can do to address it. …",
-     "source": "Knowledge at Wharton",
-     "published": "2026-12-01T17:57:52+00:00",
-     "image": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2026/11/12.2.26-walther-AI-workslop-GettyImages-2233257780-600x500.jpg",
-     "topic": "career"
-    },
-    {
-     "title": "The True Cost of Scrapping Vehicle Emissions Standards",
-     "url": "https://knowledge.wharton.upenn.edu/article/the-true-cost-of-scrapping-vehicle-emissions-standards/",
-     "summary": "An analysis of the EPA’s case for scrapping vehicle emissions standards finds that correcting its assumptions and accounting errors turns the agency’s projected net benefits into a $670 billion net loss. …",
-     "source": "Knowledge at Wharton",
-     "published": "2026-12-01T14:21:23+00:00",
-     "image": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2026/11/12.2.26-van-benthem-2026-U.S.-vehicle-emissions-standard-rollback-cars-traffic-GettyImages-173253528-600x500.jpg",
-     "topic": "career"
-    },
-    {
      "title": "‘I watch YouTube for six hours then go home’: the ‘quiet quitters’ skiving off work – but still getting paid",
      "url": "https://www.theguardian.com/lifeandstyle/2026/nov/29/i-watch-youtube-for-six-hours-then-go-home-the-quiet-quitters-skiving-off-work-but-still-getting-paid",
      "summary": "Some do it to punish their bosses, others because their jobs are no longer rewarding. A few just want more time for household chores. But how do the growing number of slackers get away with it? And what about the poor mugs left working even harder? ‘Tomorrow’s going to be a great day,” my friend Nina announced, scrolling through her Google calendar app. We were having an after-work drink and the statement almost…",
      "source": "The Guardian",
      "published": "2026-11-29T14:00:10+00:00",
      "image": "https://i.guim.co.uk/img/media/9b16853ba18a050964751a4a5bfc27bf4dd1b995/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=1a69adbf0d1543bcfb2768bbdfa159be",
-     "topic": "career"
-    },
-    {
-     "title": "How to restore dignity to the world of work | Letters",
-     "url": "https://www.theguardian.com/money/2026/nov/27/how-to-restore-dignity-to-the-world-of-work",
-     "summary": "Colin Montgomery suggests that expectations should be properly managed. Plus letters from Paul Hartley , Hartley Dean and Peter Thornton John Harris’s jeremiad about what the world of work has become ( A truism for our political leaders: until work again involves respect and decent levels of pay, this crisis will continue, 22 November ) put me in mind of the old joke: “How do I get to Dublin?” “Well, I wouldn’t…",
-     "source": "The Guardian",
-     "published": "2026-11-27T17:25:33+00:00",
-     "image": "https://i.guim.co.uk/img/media/e85700701a676e02824d1ae3ffcaf60079287ccf/780_0_4320_3456/master/4320.jpg?width=700&quality=85&auto=format&fit=max&s=ac3623b37ea1514b94f7404c43294bfe",
-     "topic": "career"
-    },
-    {
-     "title": "Up to 1.4m UK workers risk missing out on zero-hours shake-up, say unions",
-     "url": "https://www.theguardian.com/uk-news/2026/nov/27/up-to-1point4-million-uk-workers-risk-missing-out-zero-hours-shake-up",
-     "summary": "Andy Burnham is warned against calls from bosses to water down employment rights legislation Andy Burnham is being warned that 1.4 million workers will be at risk of being stuck in insecure jobs if a forthcoming ban on zero-hours contracts is watered down. The prime minister is under pressure from business leaders to scale back last year’s Employment Rights Act, which is being introduced in stages over 2026 and 2027.",
-     "source": "The Guardian",
-     "published": "2026-11-27T06:00:55+00:00",
-     "image": "https://i.guim.co.uk/img/media/9d8fe4e1e133840150c64308612a6fd47bd62fb1/683_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=91ce86e5008e3f7a3dbc9e5ae5153769",
      "topic": "career"
     }
    ],
@@ -854,6 +872,42 @@
    "color": "#3aa655",
    "articles": [
     {
+     "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+     "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
+     "source": "ScienceDaily",
+     "published": "2026-12-04T18:28:02+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/glucosamine-chondroitin-joint-pain-supplement.webp",
+     "topic": "nutrition"
+    },
+    {
+     "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+     "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle strength.",
+     "source": "ScienceDaily",
+     "published": "2026-12-04T07:36:17+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/osteoporosis-stages-hip-bone-strength.webp",
+     "topic": "nutrition"
+    },
+    {
+     "title": "This ancient herbal remedy could make it easier to drink less alcohol",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130004228.htm",
+     "summary": "An herbal remedy used for centuries in traditional East Asian medicine could offer a surprisingly effective way to help people cut back on binge drinking. In a study of 120 adults with alcohol use disorder, UC San Francisco researchers found that taking a standardized kudzu extract before anticipated heavy drinking significantly reduced the frequency of binge drinking compared with a placebo.",
+     "source": "ScienceDaily",
+     "published": "2026-12-04T07:33:12+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/young-woman-whiskey-shot-thinking-deep.webp",
+     "topic": "nutrition"
+    },
+    {
+     "title": "Scientists discover an overlooked protein that may play a key role in Alzheimer’s",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128193135.htm",
+     "summary": "Scientists have uncovered a potentially important new player in Alzheimer’s disease, a protein called meprin-β that may be linked to the buildup of harmful beta-amyloid in the brain. Researchers found elevated levels of the protein’s active form in the brains and cerebrospinal fluid of people with Alzheimer’s, with brain levels rising during the more advanced stages of the disease.",
+     "source": "ScienceDaily",
+     "published": "2026-12-04T07:07:52+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/tau-tangles-amyloid-beta-neuron-cells-in-brain-alzheimers-dementia.webp",
+     "topic": "nutrition"
+    },
+    {
      "title": "A nutrient found in red meat and fitness supplements may fuel inflammation",
      "url": "https://www.sciencedaily.com/releases/2026/11/261130004239.htm",
      "summary": "Yale researchers have discovered that L-carnitine, a nutrient abundant in red meat and popular fitness supplements, can unexpectedly amplify inflammation. In mice experiencing sepsis-like inflammation, the molecule activated an immune alarm system that worsened outcomes and increased mortality. The discovery could open new avenues for treating sepsis and understanding several chronic inflammatory diseases.",
@@ -869,42 +923,6 @@
      "source": "ScienceDaily",
      "published": "2026-12-03T10:34:09+00:00",
      "image": "https://www.sciencedaily.com/images/1920/microplastic-particles-on-fingers-hand.webp",
-     "topic": "nutrition"
-    },
-    {
-     "title": "Popular brain-boosting supplement ingredient linked to shorter lifespan in men",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261130220504.htm",
-     "summary": "Higher levels of tyrosine, an amino acid found in protein-rich foods and popular brain-boosting supplements, may shorten men's lifespan by nearly one year. The surprising absence of a similar effect in women points to an overlooked biological difference in how men and women age.",
-     "source": "ScienceDaily",
-     "published": "2026-12-03T05:41:43+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/man-holding-supplement-capsule.webp",
-     "topic": "nutrition"
-    },
-    {
-     "title": "Low vitamin D levels may be costing you sleep every night",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
-     "summary": "New research suggests that vitamin D may play an important role in how well we sleep as we age. In a study of 460 adults, those with the highest vitamin D levels slept nearly 20 minutes longer each night and experienced shorter periods of nighttime wakefulness. Vitamin D deficiency, meanwhile, was associated with about 23 minutes less sleep.",
-     "source": "ScienceDaily",
-     "published": "2026-12-03T00:43:46+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/hand-holding-vitamin-d-pill-in-sunshine.webp",
-     "topic": "nutrition"
-    },
-    {
-     "title": "Ultra-processed foods may change your brain in just two weeks",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261128193123.htm",
-     "summary": "Just two weeks of eating ultraprocessed foods may alter how young adults’ brains respond to rewarding foods. Researchers found changes in a brain region involved in reward and self-control among participants aged 18 to 21, who also ate more even when they weren't hungry. These effects were not observed in slightly older adults, despite the brain continuing to mature well into the 20s.",
-     "source": "ScienceDaily",
-     "published": "2026-12-02T12:13:08+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/junk-food-table.webp",
-     "topic": "nutrition"
-    },
-    {
-     "title": "A common vitamin could help fight fatty liver disease at its roots",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
-     "summary": "Researchers have identified a hidden genetic driver of fatty liver disease and discovered that a familiar vitamin may help counteract it. A small RNA molecule called miR-93 disrupts healthy liver metabolism, triggering fat accumulation, inflammation, and scarring. After screening 150 FDA-approved drugs, scientists found that niacin (vitamin B3) was the most effective at suppressing this molecule.",
-     "source": "ScienceDaily",
-     "published": "2026-12-02T10:58:12+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/human-liver-organ-damage.webp",
      "topic": "nutrition"
     }
    ],
