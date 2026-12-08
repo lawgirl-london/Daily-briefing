@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-07T16:56:43.981540+00:00",
+ "generated_at": "2026-12-08T16:39:52.605103+00:00",
  "highlights": [
-  "https://www.psypost.org/jane-fonda-88-started-therapy-to-face-her-parenting-regrets-science-backs-her-up/",
-  "https://medicalxpress.com/news/2026-12-pangenome-population-vaccination.html",
-  "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-  "https://dailynous.com/2026/12/07/applying-to-graduate-programs-in-continental-philosophy/",
-  "https://www.theguardian.com/lifeandstyle/2026/dec/07/the-one-change-that-worked-row-night",
-  "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
-  "https://theconversation.com/lung-cancer-stigma-reveals-the-dangers-of-blaming-people-for-their-illness-297573"
+  "https://www.psypost.org/two-unhealthy-habits-stand-out-among-middle-aged-and-older-adults-with-adhd/",
+  "https://medicalxpress.com/news/2026-12-undergraduate-students-rose.html",
+  "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+  "https://dailynous.com/2026/12/08/apa-issues-letter-defending-philosophy-at-the-new-school-against-possible-cuts/",
+  "https://www.theguardian.com/wellness/2026/dec/08/pickleball-ruined-my-marriage",
+  "https://www.theguardian.com/us-news/2026/dec/08/colorado-nicu-law-dad-parental-leave",
+  "https://www.sciencedaily.com/releases/2026/12/261202040707.htm"
  ],
  "topics": [
   {
@@ -17,57 +17,66 @@
    "color": "#7c5cff",
    "articles": [
     {
-     "title": "Jane Fonda, 88, started therapy to face her parenting regrets. Science backs her up.",
-     "url": "https://www.psypost.org/jane-fonda-88-started-therapy-to-face-her-parenting-regrets-science-backs-her-up/",
-     "summary": "Jane Fonda says she started therapy at 87 to confront painful regrets about her parenting. Psychology research suggests older adults often respond surprisingly well to talk therapy and explains why maternal regret remains so difficult to voice.",
+     "title": "Two unhealthy habits stand out among middle-aged and older adults with ADHD",
+     "url": "https://www.psypost.org/two-unhealthy-habits-stand-out-among-middle-aged-and-older-adults-with-adhd/",
+     "summary": "Middle-aged and older adults who reported an ADHD diagnosis had roughly twice the odds of having smoked and of drinking almost every day. The smoking link appeared only in men, while women with ADHD showed no such association.",
      "source": "PsyPost",
-     "published": "2026-12-07T15:00:01+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/jane-fonda-scaled.jpg",
+     "published": "2026-12-08T15:00:28+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/sad-middled-aged-man.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Neuroscientists spot a brain inefficiency in heavy short-video users that regular exercisers seem to sidestep",
-     "url": "https://www.psypost.org/neuroscientists-spot-a-brain-inefficiency-in-heavy-short-video-users-that-regular-exercisers-seem-to-sidestep/",
-     "summary": "A new brain imaging study of heavy short-video viewers found that more activity in the prefrontal cortex may signal less efficient processing. Students who exercised regularly showed the opposite pattern.",
+     "title": "Your dog’s reaction to the smell of fear may trace back to a time before domestication",
+     "url": "https://www.psypost.org/your-dogs-reaction-to-the-smell-of-fear-may-trace-back-to-a-time-before-domestication/",
+     "summary": "Dogs may not be the only canines sensitive to human fear odor. New research in Animal Cognition indicates that human-socialized wolves react much like similarly raised dogs, suggesting this ability may predate domestication.",
      "source": "PsyPost",
-     "published": "2026-12-07T14:00:58+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/06/brainimg4.jpg",
+     "published": "2026-12-08T14:00:25+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/dog-smelling-hand.jpg",
      "topic": "psychology"
     },
     {
-     "title": "New VR research finds a surprising link between arm movement and visual learning",
-     "url": "https://www.psypost.org/new-vr-research-finds-a-surprising-link-between-arm-movement-and-visual-learning/",
-     "summary": "New research in Science Advances indicates that large arm movements, like swinging a virtual lightsaber or punching, can speed up visual learning. The gains only appeared when people had to blend multiple subtle cues.",
-     "source": "PsyPost",
-     "published": "2026-12-07T13:00:57+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2024/07/man-virtual-reality-vr-headset.jpg",
+     "title": "Your brain has a hidden filter that helps decide which memories to keep",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+     "summary": "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget. The breakthrough challenges long-standing assumptions about how memories form and reveals a potential new target for treating memory disorders.",
+     "source": "ScienceDaily",
+     "published": "2026-12-08T13:25:08+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/human-brain-anatomy-amygdala.webp",
      "topic": "psychology"
     },
     {
-     "title": "According to psychology, it’s not outgoing people whose happiness is most tied to close friends — it’s the group everyone assumes is happiest on their own",
-     "url": "https://www.psypost.org/according-to-psychology-its-not-outgoing-people-whose-happiness-is-most-tied-to-close-friends-its-the-group-everyone-assumes-is-happiest-on-their-own/",
-     "summary": "We often assume introverts are fine on their own while outgoing people naturally win everyone over, but two separate psychology studies challenge both halves of that stereotype. From how hard disconnection hits introverts to why germ-wary people favor quieter faces, personality plays a subtler role in social life than pop psychology suggests.",
+     "title": "Why you watch porn might matter more than how often, according to a year-long study of 309 couples",
+     "url": "https://www.psypost.org/why-you-watch-porn-might-matter-more-than-how-often-according-to-a-year-long-study-of-309-couples/",
+     "summary": "How often partners watched pornography did not predict how often couples had sex a year later. New research suggests a partner's reasons for watching, and whether use feels out of control, relate more closely to sexual function.",
      "source": "PsyPost",
-     "published": "2026-12-07T12:00:57+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/img2-2.jpg",
+     "published": "2026-12-08T13:00:24+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2024/03/couple-watching-laptop-screen-together-in-bed.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Who Americans filter out on dating sites is tied to an overlooked piece of state history, new study finds",
-     "url": "https://www.psypost.org/who-americans-filter-out-on-dating-sites-is-tied-to-an-overlooked-piece-of-state-history-new-study-finds/",
-     "summary": "Could local disease environments relate to whom people date and marry? New research finds that U.S. states with historically higher pathogen rates have fewer interracial marriages and more same-race dating preferences.",
+     "title": "In 2012, Mel Brooks said laughing gets people through bad times. 14 years later, psychologists have pinned down the mental shift behind it",
+     "url": "https://www.psypost.org/in-2012-mel-brooks-said-laughing-gets-people-through-bad-times-14-years-later-psychologists-have-pinned-down-the-mental-shift-behind-it/",
+     "summary": "Mel Brooks says laughing helps people get through tough times. Psychology research suggests humor can cushion emotional distress, but only certain good-natured styles reliably protect resilience, and clinical comedy studies remain limited.",
      "source": "PsyPost",
-     "published": "2026-12-07T11:00:54+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2025/04/dating-app.jpg",
+     "published": "2026-12-08T12:00:22+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/Mel-Brooks-scaled.jpg",
      "topic": "psychology"
     },
     {
-     "title": "New research in rats strengthens the biological case for a THC-to-opioid gateway effect, with one major qualifier",
-     "url": "https://www.psypost.org/new-research-in-rats-strengthens-the-biological-case-for-a-thc-to-opioid-gateway-effect-with-one-major-qualifier/",
-     "summary": "Daily exposure to THC for two weeks in early adolescence increased adult opioid-seeking behaviors in rats, with the strongest behavioral effects appearing in females. Brain activity after heroin also shifted differently in males and females.",
+     "title": "Researchers put sexual fantasies about others to the test and uncovered an unexpected real-world effect",
+     "url": "https://www.psypost.org/researchers-put-sexual-fantasies-about-others-to-the-test-and-uncovered-an-unexpected-real-world-effect/",
+     "summary": "Do sexual fantasies about others stay safely in the imagination, or do they alter real-world behavior? Across three studies, researchers investigated whether extradyadic fantasies prime people in monogamous relationships for flirting, pursuit, and potential infidelity.",
      "source": "PsyPost",
-     "published": "2026-12-06T21:00:50+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2024/06/lab-rat.jpg",
+     "published": "2026-12-08T11:30:36+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/sexy-woman-thinking.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "Your brain not only consolidates memories when you sleep, but also during wakeful rest",
+     "url": "https://www.psypost.org/your-brain-not-only-consolidates-memories-when-you-sleep-but-also-during-wakeful-rest/",
+     "summary": "By tracking thousands of mouse brain cells across running, rest, and sleep, a 2024 Science study found that brief waking pauses appear to tag chosen moments for repeated neural replay during later sleep.",
+     "source": "PsyPost",
+     "published": "2026-12-08T11:00:03+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/brainimg.jpg",
      "topic": "psychology"
     },
     {
@@ -105,24 +114,6 @@
      "published": "2026-12-02T11:57:59+00:00",
      "image": "https://www.sciencedaily.com/images/1920/brain-computer-interface-neural-headset-computer-controller.webp",
      "topic": "psychology"
-    },
-    {
-     "title": "Why are we shy, and can we change? – podcast",
-     "url": "https://www.theguardian.com/science/audio/2026/dec/01/why-are-we-shy-and-can-we-change-podcast",
-     "summary": "As Christmas party season approaches, the shy among us may be dreading the intense pressure to socialise at drinks, dinners and secret Santa swaps. It got the Science Weekly team thinking, what is shyness? And is it something you can overcome? Madeleine Finlay explains what she has discovered about shyness to co-host and science editor Ian Sample, with help from Louis A Schmidt, professor in the department of…",
-     "source": "The Guardian",
-     "published": "2026-12-01T05:00:15+00:00",
-     "image": "https://i.guim.co.uk/img/media/4bfe54b4406bb922e06af31bb2fa7dd2bd4c0dc3/644_0_3220_2576/master/3220.jpg?width=700&quality=85&auto=format&fit=max&s=1876265ef216918c28583a80c4c97d1f",
-     "topic": "psychology"
-    },
-    {
-     "title": "Ancient skulls challenge decades of thinking about human evolution",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
-     "summary": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural breakthroughs may have played a much greater role in shaping humanity.",
-     "source": "ScienceDaily",
-     "published": "2026-12-01T01:32:12+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/homo-habilis-and-early-homo-sapiens-skulls.webp",
-     "topic": "psychology"
     }
    ],
    "sources": [
@@ -153,129 +144,129 @@
    "color": "#0fa3b1",
    "articles": [
     {
-     "title": "Pangenome selection informs population monitoring after vaccination",
-     "url": "https://medicalxpress.com/news/2026-12-pangenome-population-vaccination.html",
-     "summary": "Vaccines have reduced rates of pneumonia and meningitis caused by the Streptococcus pneumoniae bacterium. At the same time, types of Streptococcus pneumoniae that are not covered by vaccines have become more common after vaccination.",
+     "title": "Non-drinking among undergraduate students rose from 13% to 34%",
+     "url": "https://medicalxpress.com/news/2026-12-undergraduate-students-rose.html",
+     "summary": "Alcohol consumption among university students is influenced by their social environments, such as friendships and participation in extracurricular activities. During the COVID-19 pandemic, many of these social opportunities were restricted. However, how students' drinking patterns changed after social activities resumed remained unclear. Understanding students' drinking histories and the factors associated with…",
      "source": "Medical Xpress",
-     "published": "2026-12-07T16:40:06+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/pangenome-selection-in.jpg",
+     "published": "2026-12-08T16:30:01+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/college-students-1.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Rethinking brain stimulation to address Parkinson's-related tremors",
-     "url": "https://medicalxpress.com/news/2026-12-rethinking-brain-parkinson-tremors.html",
-     "summary": "Researchers at the University of Ottawa, in collaboration with the University of Colorado Denver, have developed a computer model that recreates brain activity and tested a stimulation technique called coordinated reset with rapidly varying sequences (RVS CR) with the hope of creating a less invasive treatment for motor symptoms of Parkinson's disease, a neurodegenerative disorder that can cause tremors, motor…",
+     "title": "Magnesium supplements promise better sleep and less anxiety, but the evidence doesn't match the hype",
+     "url": "https://medicalxpress.com/news/2026-12-magnesium-supplements-anxiety-evidence-doesnt.html",
+     "summary": "If you believe some wellness content creators, magnesium supplements are the latest sleep hack for an anxious world.",
      "source": "Medical Xpress",
-     "published": "2026-12-07T16:40:03+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2024/parkinsons-1.jpg",
+     "published": "2026-12-08T16:00:12+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/be-well-magnesium.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Q&A: Public health authorities struggle to keep up with fast-paced changes in illicit drug supply",
-     "url": "https://medicalxpress.com/news/2026-12-qa-health-authorities-struggle-fast.html",
-     "summary": "A new and extremely potent psychoactive substance, cychlorphine, is making its way through the illicit drug supply in the U.S. and Europe, with dozens of cychlorphine-related deaths reported so far this year in the U.S. alone. Andrew Yockey, a professor of health and kinesiology at the University of Illinois Urbana-Champaign and an expert on substance use and mental health, spoke with News Bureau life sciences…",
+     "title": "Researchers evaluate the carcinogenicity of cannabis smoking",
+     "url": "https://medicalxpress.com/news/2026-12-carcinogenicity-cannabis.html",
+     "summary": "The International Agency for Research on Cancer (IARC), the cancer research agency of the World Health Organization (WHO), has evaluated the carcinogenicity of cannabis smoking. A working group of 20 international experts from 10 countries, including one invited specialist, was convened by the IARC Monographs program for a meeting that took place Nov. 3–10, 2026, in Lyon, France. After thoroughly reviewing the…",
      "source": "Medical Xpress",
-     "published": "2026-12-07T16:20:10+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/pill.jpg",
+     "published": "2026-12-08T15:40:04+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cannabis-smoking.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Scientists uncover how the brain turns signals coming from the gut into decisions",
-     "url": "https://medicalxpress.com/news/2026-12-scientists-uncover-brain-gut-decisions.html",
-     "summary": "The human mind is an endless trove of fascinating abilities; not only does it enable us to sense the outside world through carefully orchestrated chemical pathways, but it also provides us with the power of interoception. Interoception is how the brain senses and responds to internal signals like hunger, thirst, a full bladder or a racing heartbeat.",
+     "title": "Study shows how animal- and plant-based proteins affect the body differently",
+     "url": "https://medicalxpress.com/news/2026-12-animal-based-proteins-affect-body.html",
+     "summary": "As protein finds its way into more of our everyday foods, a University of Missouri team is working to separate nutrition fact from fiction. But they're finding that the science isn't quite so simple. In a new study, Mizzou scientists discovered that animal- and plant-based proteins produced different levels of certain amino acids in the bloodstream. Despite those differences, both sources of protein had similar…",
      "source": "Medical Xpress",
-     "published": "2026-12-07T16:20:06+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-uncover-how-10.jpg",
+     "published": "2026-12-08T15:40:02+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/protein-1.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Cesarean delivery shows some association with childhood overweight at age 6",
-     "url": "https://medicalxpress.com/news/2026-12-cesarean-delivery-association-childhood-overweight.html",
-     "summary": "Childhood overweight and obesity are growing global public health concerns, with important implications for health later in life. In Japan, childhood obesity has also increased over the past decade. Rather than being a temporary condition, excess weight during childhood can influence health and obesity risk into adulthood. Cesarean delivery (CD) has been associated with a higher risk of childhood overweight in some…",
+     "title": "Extended NHS waits carry higher risks for heart patients than for joint replacement patients",
+     "url": "https://medicalxpress.com/news/2026-12-nhs-higher-heart-patients-joint.html",
+     "summary": "Long waiting times for NHS surgery do not significantly worsen outcomes for hip and knee replacement patients, but extended delays for heart bypass surgery caused by the COVID-19 pandemic increased mortality rates, two major new studies show. Researchers from the University of York's Center for Health Economics (CHE), who examined pre- and post-pandemic data from public and private providers, found that while long…",
      "source": "Medical Xpress",
-     "published": "2026-12-07T16:00:11+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cesarean-delivery-and.jpg",
+     "published": "2026-12-08T15:20:09+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/surgery-9.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Two diabetes drug classes linked to lower Parkinson's risk",
-     "url": "https://medicalxpress.com/news/2026-12-diabetes-drug-classes-linked-parkinson.html",
-     "summary": "People with a sleep disorder that causes them to physically act out their dreams have extremely high odds of later developing neurodegenerative diseases like Parkinson's. A new University of Florida study finds that two classes of medicines commonly used to treat type 2 diabetes may lower that risk. The findings, published in the Journal of Sleep Research, add to growing interest in whether some diabetes medications…",
+     "title": "AI-powered 3D imaging identifies more expanding aortic aneurysms—and flags growth earlier than 2D",
+     "url": "https://medicalxpress.com/news/2026-12-ai-powered-3d-imaging-aortic.html",
+     "summary": "An artificial intelligence–based method that measures an aortic aneurysm in three dimensions identified 66.5% more expanding aneurysm sacs than conventional two-dimensional diameter measurements. Investigators in vascular surgery and research at Sutter's California Pacific Medical Center (CPMC) in San Francisco and the Sutter Health Research Institute led the study, which was presented from the podium on Dec. 7…",
      "source": "Medical Xpress",
-     "published": "2026-12-07T16:00:08+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-pill-bottles.jpg",
+     "published": "2026-12-08T15:10:01+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/aortic-aneurysm.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Nigeria declared free of Ebola after 42-day monitoring period",
-     "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
-     "summary": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
-     "source": "BBC Health",
-     "published": "2026-12-07T11:52:50+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/84de/live/6af66280-f230-11f1-9783-c7064e7ae82a.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "Death threats, disinformation and denial: the global attack on sex education",
-     "url": "https://www.theguardian.com/global-development/2026/dec/07/anti-sex-education-rights-attack-comprehensive-sexuality-education",
-     "summary": "Sexual health education in schools around the world is under threat, as religious groups and rightwing politicians intensify efforts to shut down programmes It was meant to be a relaxed week for schoolchildren in the Netherlands to learn about relationships, feelings and bodies. Instead, it became a hate-filled disinformation campaign propagated by rightwing figures and organisations. In early 2023, Rutgers – a…",
+     "title": "What counts as a measles death? US group says state officials should make the call",
+     "url": "https://www.theguardian.com/us-news/2026/dec/08/what-counts-as-a-measles-death-us-group-says-state-officials-should-make-the-call",
+     "summary": "Some experts have wondered if CDC has kept lower tally at the behest of Trump’s health secretary, Robert F Kennedy Jr An organization of US disease trackers weighed in on Monday on the controversy over what counts as a measles death, providing a definition and saying state health officials should make the call. The Council of State and Territorial Epidemiologists (CSTE)’s definition may finally settle the question…",
      "source": "The Guardian",
-     "published": "2026-12-07T11:00:22+00:00",
-     "image": "https://i.guim.co.uk/img/media/889d9b900131001ed25d73936110b6f9f81ffdbc/610_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=dbae8869ef2c29d648a2b235be002304",
+     "published": "2026-12-08T13:04:57+00:00",
+     "image": "https://i.guim.co.uk/img/media/23028e40bb2593a4c47c03a19727e41c7f0f0627/618_0_6183_4946/master/6183.jpg?width=700&quality=85&auto=format&fit=max&s=d1c8c3938dade5a5be88f6068e67793d",
      "topic": "medicine"
     },
     {
-     "title": "Scientists discover a surprising source of protein we’ve been throwing away",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261201200740.htm",
-     "summary": "Common marigold flowers could hold the key to a surprising new source of sustainable plant-based protein. Their remarkable heat resistance, flavor-enhancing potential, and ability to improve food texture could turn discarded flowers into valuable ingredients.",
+     "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+     "summary": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment. By manipulating key molecular switches, researchers were able to make these aggressive cancer cells less dangerous, revealing a promising new direction for brain cancer therapy.",
      "source": "ScienceDaily",
-     "published": "2026-12-07T09:47:47+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/marigold-flowers-blooming.webp",
+     "published": "2026-12-08T12:30:59+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/brain-cancer-tumor-blood-vessels.webp",
      "topic": "medicine"
     },
     {
-     "title": "A natural antibiotic disarms a deadly fungus without killing it",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
-     "summary": "Researchers have discovered that a naturally occurring bacterial antibiotic called gladiolin can effectively switch off the aggressive behavior of a potentially deadly fungus. It tricks Candida albicans into rapidly exhausting its glucose supply, forcing it to return to a less harmful form. Gladiolin also boosts the power of an existing antifungal drug, potentially reducing the need for toxic doses.",
+     "title": "Scientists discover the body’s hidden “off switch” for inflammation",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm",
+     "summary": "Scientists at University College London have uncovered a natural mechanism that helps the body switch off inflammation, potentially opening the door to safer treatments for arthritis, heart disease, and other chronic conditions. The researchers discovered that tiny fat-derived molecules called epoxy-oxylipins act as natural brakes on the immune system, preventing the excessive buildup of immune cells that can drive…",
      "source": "ScienceDaily",
-     "published": "2026-12-07T09:35:53+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/candida-albicans-fungus-pathogen.webp",
+     "published": "2026-12-08T11:16:57+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/painful-joints.webp",
      "topic": "medicine"
     },
     {
-     "title": "Hospitals given two years to eradicate corridor care",
-     "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
-     "summary": "Health secretary brings forward deadline to end practice of treating patients in makeshift areas.",
+     "title": "Farmer developed gangrene and died after 'unacceptable' treatment delay",
+     "url": "https://www.bbc.co.uk/news/articles/c699e5j19k55o?at_medium=RSS&at_campaign=rss",
+     "summary": "\"Unacceptable\" delays meant it took days for Richard Japheth to be transferred to a specialist centre.",
      "source": "BBC Health",
-     "published": "2026-12-07T09:20:26+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/da4f/live/ffc6d670-f207-11f1-99b6-a35a62fa4264.jpg",
+     "published": "2026-12-08T10:56:09+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b65d/live/2935f4e0-f2f4-11f1-9540-23dedee026a3.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
-     "summary": "A pioneering mRNA vaccine reduced the size of neuroblastoma tumors by 70% and delayed their development in preclinical experiments. The innovative technology could open the door to more effective and personalized treatments for some of the hardest-to-treat cancers.",
+     "title": "People with dementia who carry extra weight may live longer",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080925.htm",
+     "summary": "People who are overweight or obese when diagnosed with dementia may live longer than those of normal weight, with researchers finding up to a 27% lower risk of death. Extra energy reserves and muscle mass could help explain this surprising survival advantage.",
      "source": "ScienceDaily",
-     "published": "2026-12-07T09:20:21+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/cancer-vaccine-fight.webp",
+     "published": "2026-12-08T10:33:33+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/overweight-senior-woman-thumbs-up.webp",
      "topic": "medicine"
     },
     {
-     "title": "Diabetes study reveals the hidden cost of keeping blood sugar too steady",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
-     "summary": "People with diabetes may enjoy a better quality of life when they allow for some natural blood sugar fluctuations while maintaining healthy glucose levels. Researchers suggest that the pressure to achieve perfectly stable blood sugar could create unnecessary stress and limit everyday enjoyment.",
+     "title": "“Zombie cells” reveal a hidden weakness that could help fight aging",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261207182508.htm",
+     "summary": "Scientists have identified an enzyme that makes aging “zombie” cells more vulnerable to death and allows them to spread that vulnerability to surrounding cells. Targeting this enzyme could offer a powerful new strategy for protecting healthy tissues and combating age-related diseases.",
      "source": "ScienceDaily",
-     "published": "2026-12-07T08:48:28+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/woman-hands-checking-diabetes-and-hyperglycemia-blood-sugar.webp",
+     "published": "2026-12-08T08:47:02+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/human-biological-cells-with-nucleus-and-membrane-structures.webp",
      "topic": "medicine"
     },
     {
-     "title": "I found out I had incurable bowel cancer at 21 - you're never 'too young'",
-     "url": "https://www.bbc.co.uk/news/articles/cqgklr4zzvklo?at_medium=RSS&at_campaign=rss",
-     "summary": "Sophie is one of a rising number of younger people being diagnosed with bowel cancer.",
-     "source": "BBC Health",
-     "published": "2026-12-07T06:03:35+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/29b6/live/48a157b0-f21e-11f1-99b6-a35a62fa4264.jpg",
+     "title": "Tax the rich, fund schools and invest in clean energy – what Guardian readers want from Andy Burnham’s 10-year plan",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/08/tax-rich-fund-schools-invest-clean-energy-guardian-readers-andy-burnham-10-year-plan",
+     "summary": "Ditching first past the post, rejoining the EU and confronting the threat of AI are just some of your suggestions for the PM Andy Burnham is expected to unveil his much-anticipated 10-year plan this month. The prime minister has promised it will “lay a path for this country to go forward”. We asked people in the UK to tell us what they want to see in the plan and the issues they would like Burnham to address. About…",
+     "source": "The Guardian",
+     "published": "2026-12-08T08:00:54+00:00",
+     "image": "https://i.guim.co.uk/img/media/b72743bfb79ef488419a70280021aadc81d5d986/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=1e93ec0c36623969207f322c1c75c1de",
+     "topic": "medicine"
+    },
+    {
+     "title": "Popular sweeteners may have hidden effects that last for generations",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
+     "summary": "Scientists discovered that sucralose and stevia can disrupt gut bacteria and alter metabolic health markers in mice, with some effects persisting for two generations. Sucralose produced particularly lasting changes linked to inflammation and impaired blood sugar regulation, raising questions about its long-term safety in humans.",
+     "source": "ScienceDaily",
+     "published": "2026-12-08T04:37:14+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/sugar-spoon-sweetener-swirl.webp",
      "topic": "medicine"
     }
    ],
@@ -313,129 +304,129 @@
    "color": "#e4572e",
    "articles": [
     {
-     "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-     "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-     "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+     "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – Europe live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+     "summary": "German chancellor insists ‘liberal democracy is strong’ as AfD’s Ulrich Siegmund elected state premier in Saxony-Anhalt Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a…",
+     "source": "The Guardian",
+     "published": "2026-12-08T16:18:53+00:00",
+     "image": "https://i.guim.co.uk/img/media/b46491def341c03fdb170c998d02b4c6989e39dc/522_0_5648_4520/master/5648.jpg?width=700&quality=85&auto=format&fit=max&s=d508a377d2be9ec4afa14300ff936bcc",
+     "topic": "world"
+    },
+    {
+     "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+     "summary": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England and Wales. Caroline Davies has the story. At her press conference, Kemi Badenoch also claimed that Andy Burnham had “something to hide” because he had not yet released full…",
+     "source": "The Guardian",
+     "published": "2026-12-08T16:15:06+00:00",
+     "image": "https://i.guim.co.uk/img/media/3c566cdd7b880eb65434f6c8c5ca13a13835d5b3/220_0_2565_2052/master/2565.jpg?width=700&quality=85&auto=format&fit=max&s=59fdacaf3e11468976e1d15117667aca",
+     "topic": "world"
+    },
+    {
+     "title": "Thousands of people using online networks to organise sexual crimes, UK operation finds",
+     "url": "https://www.theguardian.com/society/2026/dec/08/thousands-of-people-using-online-networks-to-organise-sexual-crimes-uk-operation-finds",
+     "summary": "Perpetrators swapping ‘tips’ on obtaining drugs and rendering victims unconscious, then sharing imagery of abuse, National Crime Agency finds Thousands of people are conspiring online to commit rape and sexual assault, or share imagery from those crimes, according to detectives investigating the networks for the National Crime Agency. Fifty-five arrests have been made in the UK and overseas since October 2025, when…",
+     "source": "The Guardian",
+     "published": "2026-12-08T16:13:50+00:00",
+     "image": "https://i.guim.co.uk/img/media/52acf8b065bfa156099caa1c67b002be116e2356/500_0_5000_4004/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=1d99e4b61b9dd4d440fc8f4acecb2c45",
+     "topic": "world"
+    },
+    {
+     "title": "‘Drowning in debt’: Two British sisters see little hope after university",
+     "url": "https://www.aljazeera.com/news/2026/12/8/drowning-in-debt-two-british-sisters-see-little-hope-after-university?traffic_source=rss",
+     "summary": "Many recent graduates leave university with high repayments and are struggling to find sustainable work.",
+     "source": "Al Jazeera",
+     "published": "2026-12-08T16:12:51+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Holli-Glasson-2-1796057420.jpeg?resize=1920%2C1126",
+     "topic": "world"
+    },
+    {
+     "title": "France’s Macron announces major nuclear energy expansion",
+     "url": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion?traffic_source=rss",
+     "summary": "The plans to build up to 20 new nuclear reactors are a \"real revolution\" in France's energy system, Macron said.",
+     "source": "Al Jazeera",
+     "published": "2026-12-08T16:08:45+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1823d690a6-1796744150.jpg?resize=1920%2C1440",
+     "topic": "world"
+    },
+    {
+     "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+     "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+     "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
      "source": "BBC World",
-     "published": "2026-12-07T16:46:39+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
+     "published": "2026-12-08T15:59:24+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a97e/live/860b8f00-f325-11f1-99b6-a35a62fa4264.jpg",
      "topic": "world"
     },
     {
-     "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – UK politics live",
-     "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-     "summary": "Ukrainian president warned Russia wants to ‘destroy’ Britain’s financial markets ahead of his meeting at No 10 Zelenskyy said Ukraine has not let its moral standards slip in the way Russia had during the war. He said: We have not become the dragon in our fight against the dragon. Our drones do not hunt children. It is very important that Britain has taken up the issue of using Russia’s frozen assets to help Ukraine…",
-     "source": "The Guardian",
-     "published": "2026-12-07T16:37:41+00:00",
-     "image": "https://i.guim.co.uk/img/media/16d65aa70f102bad7ab7ab900e7f34dddd454d1f/999_0_6729_5384/master/6729.jpg?width=700&quality=85&auto=format&fit=max&s=68b615e82f00ceab160ea8b56b2b953b",
-     "topic": "world"
-    },
-    {
-     "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – live",
-     "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-     "summary": "Speaker Matan Kahana formally notified Knesset on Monday that Gadi Eisenkot was ready to form government Israel’s Eisenkot announces he can form government and oust Netanyahu Over in Tehran, Iran’s foreign minister has given his weekly briefing where he commented on Israel’s coalition-building. “Their internal disputes and which of them ultimately becomes the leader of this regime make no difference to us,” foreign…",
-     "source": "The Guardian",
-     "published": "2026-12-07T16:36:37+00:00",
-     "image": "https://i.guim.co.uk/img/media/3fe596f228dd31c620c353de960e5ee320d60061/1797_368_3116_2494/master/3116.jpg?width=700&quality=85&auto=format&fit=max&s=7517a230e2fa79d5c47c21adbe7c3702",
-     "topic": "world"
-    },
-    {
-     "title": "Pochettino blames Premier League over Yoro injury",
-     "url": "https://www.aljazeera.com/sports/2026/12/7/pochettino-blames-premier-league-for-yoro-injury?traffic_source=rss",
-     "summary": "French defender injured after shortened warm-up before Manchester United game against Coventry caused by fan protests.",
+     "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
+     "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss",
+     "summary": "Experts warn that lifting sanctions could benefit oil-exporting countries without significantly reducing energy prices.",
      "source": "Al Jazeera",
-     "published": "2026-12-07T16:34:03+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2307349028-1796242451.jpg?resize=1200%2C675",
+     "published": "2026-12-08T15:51:59+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-24T114809Z_325563367_RC2L3LAZPF22_RTRMADP_3_IRAN-CRISIS-TANKERS-CMBTECH-1795731128.jpg?resize=1920%2C1440",
      "topic": "world"
     },
     {
-     "title": "What we know about New York subway killing of chef Liang Jie Cai",
-     "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-     "summary": "Two teenagers and a 12-year-old have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+     "title": "Far-right politician elected as German state premier for first time since 1945",
+     "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+     "summary": "Chancellor Friedrich Merz calls election of AfD’s Ulrich Siegmund in Saxony-Anhalt a ‘profound turning point’ Europe live – latest updates The far right is to head a German state for the first time since the second world war, after MPs in the eastern state of Saxony-Anhalt voted for the Alternative für Deutschland’s candidate as the state’s leader in what the chancellor, Friedrich Merz, called “profound turning…",
+     "source": "The Guardian",
+     "published": "2026-12-08T15:45:55+00:00",
+     "image": "https://i.guim.co.uk/img/media/4560ad61ecb1a66ad572770c3cc3bf5fad1d0677/405_0_4048_3238/master/4048.jpg?width=700&quality=85&auto=format&fit=max&s=b69401ff01bfbfa3737af49188bf58a8",
+     "topic": "world"
+    },
+    {
+     "title": "FTSE 100 hits new all-time high; US trade deficit widens – as it happened",
+     "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+     "summary": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the pan-European Stoxx 600 up 0.45%. Dan Coatsworth, head of markets at AJ Bell , says European and Asian markets have a spring in their step: “This suggests investors are embracing the festive spirit and not…",
+     "source": "The Guardian",
+     "published": "2026-12-08T15:45:53+00:00",
+     "image": "https://i.guim.co.uk/img/media/d94b469c1981cebf947e7879da7b35be43372d0b/0_0_4873_3899/master/4873.jpg?width=700&quality=85&auto=format&fit=max&s=528286cc726906b6337591ed8857cccd",
+     "topic": "world"
+    },
+    {
+     "title": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
+     "url": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss",
+     "summary": "Democratic lawmaker Jerry Nadler made the remarks in an exit interview as he prepares to leave the US Congress.",
+     "source": "Al Jazeera",
+     "published": "2026-12-08T15:39:31+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b18168bb2e79-1796740747.jpg?resize=1920%2C1440",
+     "topic": "world"
+    },
+    {
+     "title": "37-year-old man dies after stabbing on Bronx subway",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/37-year-old-man-dies-after-stabbing-on-bronx-subway?traffic_source=rss",
+     "summary": "A 37-year-old man was fatally stabbed at a train station in New York on Friday",
+     "source": "Al Jazeera",
+     "published": "2026-12-08T15:38:22+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796744014.jpg?resize=1711%2C1080&quality=80",
+     "topic": "world"
+    },
+    {
+     "title": "Badenoch refuses to apologise for apparent sexual consent joke",
+     "url": "https://www.theguardian.com/politics/2026/dec/08/badenoch-refuses-to-apologise-tories-sexual-consent-joke",
+     "summary": "Tory leader faces backlash for ‘when a woman says no’ comment to Labour MPs in debate over Europe UK politics live – latest updates Kemi Badenoch has refused to apologise for remarks that have been widely interpreted as a joke around sexual consent, despite facing a cross-party backlash. The Conservative party leader said Labour MPs “struggle to understand when a woman says no” as she refused to take interventions…",
+     "source": "The Guardian",
+     "published": "2026-12-08T15:38:03+00:00",
+     "image": "https://i.guim.co.uk/img/media/08ce8e35fa487a1c57c16b68b165fac382df3254/474_0_4612_3690/master/4612.jpg?width=700&quality=85&auto=format&fit=max&s=d835f4ada895d08b06ba684fcff56d05",
+     "topic": "world"
+    },
+    {
+     "title": "Could China hold the key to ending the Russia-Ukraine war?",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/could-china-hold-the-key-to-ending-the-russia-ukraine-war?traffic_source=rss",
+     "summary": "Could China hold the key to ending the Russia-Ukraine war?",
+     "source": "Al Jazeera",
+     "published": "2026-12-08T15:25:05+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/katrina-horizontal-thumb-1796743415.jpg?resize=1920%2C1080&quality=80",
+     "topic": "world"
+    },
+    {
+     "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+     "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+     "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
      "source": "BBC World",
-     "published": "2026-12-07T16:30:23+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg",
-     "topic": "world"
-    },
-    {
-     "title": "Far-right AfD on verge of governing first German state as vote for premier looms",
-     "url": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote",
-     "summary": "Mainstream parties scrambling to find candidate at last minute to stop Ulrich Siegmund winning Saxony-Anhalt ballot The far-right Alternative für Deutschland is on the brink of taking power in a German state for the first time as mainstream parties scramble to find a last-minute candidate capable of attracting enough support to block the anti-immigrant force from taking office. After its victory in Saxony-Anhalt’s…",
-     "source": "The Guardian",
-     "published": "2026-12-07T16:30:23+00:00",
-     "image": "https://i.guim.co.uk/img/media/44b114bde734b20727672a86ac8d28919d2cdad9/530_0_5304_4243/master/5304.jpg?width=700&quality=85&auto=format&fit=max&s=1cb364d4548d339c868f1aa2d94659b9",
-     "topic": "world"
-    },
-    {
-     "title": "Government declares Nigeria Ebola-free after 42 days without infection",
-     "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
-     "summary": "Nigeria recorded its only case of the virus, which continues to rage in DR Congo, in October.",
-     "source": "Al Jazeera",
-     "published": "2026-12-07T16:22:49+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b16bf3646cf9-1796652854.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "Qatari political analyst hits back at Doha Forum critics",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/qatari-political-analyst-hits-back-at-doha-forum-critics?traffic_source=rss",
-     "summary": "Qatari political analyst Sheikha Alanoud Hamad Saud Al Thani has hit back at online critics of the Doha Forum.",
-     "source": "Al Jazeera",
-     "published": "2026-12-07T16:19:02+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796660313.jpg?resize=1920%2C1080&quality=80",
-     "topic": "world"
-    },
-    {
-     "title": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
-     "url": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel",
-     "summary": "Israeli opposition leader’s coalition will face confidence vote in Knesset next week, and it could go down to the wire Israel coalition government – latest updates When Gadi Eisenkot announced he had formed a new Israeli government , he admitted he did not know exactly who would be in it. It was an unprecedented gamble, which Eisenkot defended as a response to an unprecedented threat from the outgoing government of…",
-     "source": "The Guardian",
-     "published": "2026-12-07T16:17:37+00:00",
-     "image": "https://i.guim.co.uk/img/media/006559f62a8bbc7c550df4f87c9eba3788c9883f/0_54_5433_4346/master/5433.jpg?width=700&quality=85&auto=format&fit=max&s=5608f2c1ea0d85379c61157040775fcc",
-     "topic": "world"
-    },
-    {
-     "title": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power?traffic_source=rss",
-     "summary": "Israeli opposition leader Gadi Eisenkot says he has formed an ‘emergency government’.",
-     "source": "Al Jazeera",
-     "published": "2026-12-07T16:12:57+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796659813.jpg?resize=1920%2C1080&quality=80",
-     "topic": "world"
-    },
-    {
-     "title": "Elon Musk’s Tesla and SpaceX end merger talks",
-     "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-     "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world’s biggest companies. In a filing to the US stock exchange on Monday, Tesla said both companies had been “unable to reach agreement” on the terms of a…",
-     "source": "The Guardian",
-     "published": "2026-12-07T15:55:11+00:00",
-     "image": "https://i.guim.co.uk/img/media/5ab2cb0916af2221f2996062a3e1b0ff434e3958/917_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=8a875345bf7ce0ad5ef4d47040c329ca",
-     "topic": "world"
-    },
-    {
-     "title": "England chosen to host UEFA Nations League finals",
-     "url": "https://www.aljazeera.com/sports/2026/12/7/england-chosen-to-host-uefa-nations-league-finals?traffic_source=rss",
-     "summary": "Manchester United and Everton to host matches, if England qualify for final four in 2027",
-     "source": "Al Jazeera",
-     "published": "2026-12-07T15:30:29+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-06T175340Z_368182413_UP1EMB61DPEAP_RTRMADP_3_SOCCER-ENGLAND-EVE-COV-1796655503.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-     "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-     "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-     "source": "BBC World",
-     "published": "2026-12-07T15:21:07+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
-     "topic": "world"
-    },
-    {
-     "title": "English football regulator opens suitability probe into Man City officials",
-     "url": "https://www.aljazeera.com/sports/2026/12/7/english-football-regulator-opens-suitability-probe-into-man-city-officials?traffic_source=rss",
-     "summary": "IFR to investigate people named in independent commission's verdict ⁠finding City guilty ⁠of financial rule breaches.",
-     "source": "Al Jazeera",
-     "published": "2026-12-07T15:19:54+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b16c8e082-1796655328_52c2c6-1796655604.jpg?resize=1200%2C630&quality=80",
+     "published": "2026-12-08T15:16:32+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cf13/live/c06ea4b0-f317-11f1-88b9-059a8c8889e3.jpg",
      "topic": "world"
     }
    ],
@@ -466,6 +457,51 @@
    "icon": "🏛️",
    "color": "#b8860b",
    "articles": [
+    {
+     "title": "APA Issues Letter Defending Philosophy at The New School against Possible Cuts",
+     "url": "https://dailynous.com/2026/12/08/apa-issues-letter-defending-philosophy-at-the-new-school-against-possible-cuts/",
+     "summary": "A restructuring of The New School will lead to the institution’s liberal-arts and doctoral-education offerings being “very different” than they are now, and “will both […]",
+     "source": "Daily Nous",
+     "published": "2026-12-08T14:24:49+00:00",
+     "image": "https://dailynous.com/wp-content/uploads/2026/12/The-New-School.png",
+     "topic": "philosophy"
+    },
+    {
+     "title": "James Lesher (1940-2026)",
+     "url": "https://dailynous.com/2026/12/08/james-lesher-1940-2026/",
+     "summary": "James Lesher, professor emeritus of philosophy at the University of North Carolina, Chapel Hill, has died. Professor Lesher was known for his work on ancient […]",
+     "source": "Daily Nous",
+     "published": "2026-12-08T12:47:17+00:00",
+     "image": "https://dailynous.com/wp-content/uploads/2026/12/Lesher-James.jpg",
+     "topic": "philosophy"
+    },
+    {
+     "title": "The whole of capitalism",
+     "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+     "summary": "The economic order that made the modern world is as much Asian as European. Only its full history can explain the present - by Sven Beckert Read on Aeon",
+     "source": "Aeon",
+     "published": "2026-12-08T11:00:00+00:00",
+     "image": "https://images.aeonmedia.co/images/ef0f8bc9-4b1a-4698-9b67-6bd5a379ed73/essay-al-hariri-traders-v2.jpg?width=1200&quality=75&format=auto",
+     "topic": "philosophy"
+    },
+    {
+     "title": "Someone else’s war",
+     "url": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
+     "summary": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche",
+     "source": "Psyche",
+     "published": "2026-12-08T11:00:00+00:00",
+     "image": "https://images.aeonmedia.co/images/331a7662-94d1-4866-9e7c-71a0606892a4/bloodied-sneaker.jpg?top=231&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+     "topic": "philosophy"
+    },
+    {
+     "title": "Your daydreams are stranger than you think",
+     "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
+     "summary": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche",
+     "source": "Psyche",
+     "published": "2026-12-08T11:00:00+00:00",
+     "image": "https://images.aeonmedia.co/images/7916a720-c30c-4221-a2e9-5b09cc0fb7c0/sz-2012-10-14t120000z_1695068494_gm1e8ae0urd01_rtrmadp_3_space-shuttle.jpg?top=133&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+     "topic": "philosophy"
+    },
     {
      "title": "Applying to Graduate Programs in Continental Philosophy",
      "url": "https://dailynous.com/2026/12/07/applying-to-graduate-programs-in-continental-philosophy/",
@@ -546,51 +582,6 @@
      "published": "2026-12-04T11:00:00+00:00",
      "image": "https://images.aeonmedia.co/images/82c6ead4-4121-401b-9826-c42967f268ac/sz-parade-gettyimages-1136637479.jpg?top=131&left=0&cropWidth=2512&cropHeight=1413&width=1200&quality=75&format=auto",
      "topic": "philosophy"
-    },
-    {
-     "title": "Philosophers Win Grant to Continue Philosophy of AI Summer Graduate Training Program",
-     "url": "https://dailynous.com/2026/12/03/philosophers-win-grant-to-continue-philosophy-of-ai-summer-graduate-training-program/",
-     "summary": "The Alfred P. Sloan Foundation has awarded philosophers Katie Creel (Michigan) and John Basl (Northeastern) $580,000 in continued support of their AI + Data Ethics and Philosophy of Science of […]",
-     "source": "Daily Nous",
-     "published": "2026-12-03T23:09:24+00:00",
-     "image": "https://dailynous.com/wp-content/uploads/2026/12/AIDE-summer-program-1024x576.jpg",
-     "topic": "philosophy"
-    },
-    {
-     "title": "A people’s history of cement",
-     "url": "https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown",
-     "summary": "Magic dust? Cement bones? Archive footage mixes with local legend in this history of the cement boomtown of Davenport, CA - by Aeon Video Watch on Aeon",
-     "source": "Aeon",
-     "published": "2026-12-03T11:01:00+00:00",
-     "image": "https://images.aeonmedia.co/images/a724da12-a40b-4a6a-a78d-ab30188b1288/a-people_s-history-of-cement-landscape-1.jpg?width=1200&quality=75&format=auto",
-     "topic": "philosophy"
-    },
-    {
-     "title": "Should women be kings?",
-     "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
-     "summary": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises - by Zachary H Garfield Read on Aeon",
-     "source": "Aeon",
-     "published": "2026-12-03T11:00:00+00:00",
-     "image": "https://images.aeonmedia.co/images/03309417-8c7f-4a76-b482-4ab454c65c98/essay-panos_00147920.jpg?width=1200&quality=75&format=auto",
-     "topic": "philosophy"
-    },
-    {
-     "title": "Anatomy of a fall",
-     "url": "https://psyche.co/turning-points/after-his-fall-i-struggled-to-help-my-father-face-a-new-reality",
-     "summary": "My ageing father loved to quote Rilke: ‘You must change your life.’ He resisted accepting that himself - by Vicky Grut Read on Psyche",
-     "source": "Psyche",
-     "published": "2026-12-03T11:00:00+00:00",
-     "image": "https://images.aeonmedia.co/images/28174f44-bcd8-4543-8b1c-15732302f0a7/sz-par183703.jpg?top=133&left=0&cropWidth=2544&cropHeight=1431&width=1200&quality=75&format=auto",
-     "topic": "philosophy"
-    },
-    {
-     "title": "Mini-Heap",
-     "url": "https://dailynous.com/2026/12/03/mini-heap-741/",
-     "summary": "The new set of links… Mini-Heap posts usually appear when several new items accumulate in the Heap of Links, a collection of items from around the […]",
-     "source": "Daily Nous",
-     "published": "2026-12-03T09:00:00+00:00",
-     "image": "https://dailynous.com/wp-content/uploads/2022/01/miniheap-7-darkmode-compatible-1024x622.png",
-     "topic": "philosophy"
     }
    ],
    "sources": [
@@ -626,6 +617,51 @@
    "icon": "💞",
    "color": "#e0457b",
    "articles": [
+    {
+     "title": "‘This is divorce court’: how pickleball is ruining marriages",
+     "url": "https://www.theguardian.com/wellness/2026/dec/08/pickleball-ruined-my-marriage",
+     "summary": "Couples who take up the sport are realizing a painful truth: playing with your partner sucks Amanda Newman and her husband Caleb were looking for a way to spend more quality time together. So the fitness buffs from British Columbia decided to give something new a try: pickleball. They were hardly alone. The competitive sport that combines tennis, badminton and ping pong is the fastest growing in the US, with…",
+     "source": "The Guardian",
+     "published": "2026-12-08T15:00:41+00:00",
+     "image": "https://i.guim.co.uk/img/media/1225b01d61274984265ff36e9fedcb60a96f247d/0_0_2399_1920/master/2399.jpg?width=700&quality=85&auto=format&fit=max&s=7f4c61be49e98a2580c2e2d093799462",
+     "topic": "relationships"
+    },
+    {
+     "title": "How to Cultivate Hope in Schools When Society Is in Crisis",
+     "url": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_hope_in_schools_when_society_is_in_crisis",
+     "summary": "We tend to treat hope as a feeling: something we have in abundance on good days and struggle to find on bad ones. Yet our research highlights that in environments of crisis, hope can no longer be just a feeling; it must be action. It is critical social and emotional infrastructure for survival. We learned this from Ukrainian university educators who have been living and teaching within war for over four years. For…",
+     "source": "Greater Good",
+     "published": "2026-12-08T12:15:00+00:00",
+     "image": "https://ggsc.s3.us-west-2.amazonaws.com/assets/images/teaching_in_ukraine_-_abcdef_-_0a21b39134b316e51cdc0dd96c5e6bca3c0093e9-fb_-_abcdef_-_94b15742ccdfc3b16fb1fe35872167fe8d42c35d.webp",
+     "topic": "relationships"
+    },
+    {
+     "title": "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice",
+     "summary": "As people increasingly ask chatbots for relationship advice, LLMs are also becoming the impetus for couples rupturing The breakup text Nik Salah received from a woman he had been casually seeing was straightforward enough, if a little cold. She had been thinking a lot about the relationship, the text said, and while nothing was wrong, her feelings toward Salah had changed. She did not wish to stay friends, and…",
+     "source": "The Guardian",
+     "published": "2026-12-08T12:00:38+00:00",
+     "image": "https://i.guim.co.uk/img/media/a1a875dc0e78fac4505f6c01d622d9bc9a183201/0_0_4028_3221/master/4028.jpg?width=700&quality=85&auto=format&fit=max&s=3815068c82631e22512a6ee7937fa994",
+     "topic": "relationships"
+    },
+    {
+     "title": "Why Financial Infidelity Goes Unnoticed in Therapy",
+     "url": "https://www.gottman.com/blog/why-financial-infidelity-goes-unnoticed-in-therapy/",
+     "summary": "Learn why financial infidelity often goes unnoticed in couples therapy, how it impacts relationships, and what therapists can do to identify and address it.",
+     "source": "The Gottman Institute",
+     "published": "2026-12-07T19:30:00+00:00",
+     "image": "https://www.gottman.com/wp-content/uploads/2026/12/GettyImages-1388115353.webp",
+     "topic": "relationships"
+    },
+    {
+     "title": "How to Cultivate Self-Worth and Secure-ish Attachment",
+     "url": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_self_work_and_secureish_attachment",
+     "summary": "Why do some people feel unworthy of their successes in life and in love? It may surprise you, but even the most accomplished among us can walk around with low self-esteem, feeling like imposters and questioning our sense of worth. This is what Marisa Franco—psychology professor at the University of Maryland and author of the bestselling book Platonic—explores in her new book, Worth: The New Science of Self-Esteem…",
+     "source": "Greater Good",
+     "published": "2026-12-07T16:18:00+00:00",
+     "image": "https://ggsc.s3.us-west-2.amazonaws.com/assets/images/self-worth_and_secure_attachment_-_abcdef_-_0a21b39134b316e51cdc0dd96c5e6bca3c0093e9-fb_-_abcdef_-_94b15742ccdfc3b16fb1fe35872167fe8d42c35d.webp",
+     "topic": "relationships"
+    },
     {
      "title": "The one change that worked: I was sick of ugly arguments with my husband. So we scheduled our first ‘row night’",
      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/07/the-one-change-that-worked-row-night",
@@ -672,24 +708,6 @@
      "topic": "relationships"
     },
     {
-     "title": "You be the judge: should my girlfriend stop peeing with the door open?",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/03/you-be-the-judge-should-my-girlfriend-stop-peeing-with-the-door-open",
-     "summary": "Drew likes to chat while she’s on the loo, but Rachel prefers privacy. Should she just go with the flow? You decide • Find out how to get a disagreement settled or become a juror I don’t think being in love with someone means having to witness their bodily functions I don’t want to feel I have to make myself smaller in my own home",
-     "source": "The Guardian",
-     "published": "2026-12-03T08:00:45+00:00",
-     "image": "https://i.guim.co.uk/img/media/d6c3878f8e3dd90e0bdcacf0d1810bab4a8b2663/0_0_1621_1296/master/1621.jpg?width=700&quality=85&auto=format&fit=max&s=30dae8ff17e1d78b22ea716c68fd1801",
-     "topic": "relationships"
-    },
-    {
-     "title": "More adults are now ‘ageing solo’. Here’s how three people are doing it",
-     "url": "https://www.theguardian.com/wellness/2026/dec/02/aging-solo-adults",
-     "summary": "Whether by choice or chance, 24 million older adults in the US live without partners or kids. But ‘on your own’ doesn’t have to mean lonely Jill Kovalich lives alone. She used to host Christmas Eve dinner every year, but when she was 61, she sold her condo, moved to an apartment and passed the hosting torch to her two nieces. “I’m like, no more dinner parties, it’s up to the next generation to deal with,” said…",
-     "source": "The Guardian",
-     "published": "2026-12-02T17:00:27+00:00",
-     "image": "https://i.guim.co.uk/img/media/5b67467c18a51dd8a511ee7b838dba6a4dbfadbf/1376_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=9939a6de7f97350e04ec4fdd9fcf716e",
-     "topic": "relationships"
-    },
-    {
      "title": "Want to Flourish? Show More Love and Care",
      "url": "https://greatergood.berkeley.edu/article/item/want_to_flourish_show_more_love_and_care",
      "summary": "Throughout human history, people keep asking a fundamental question: What does a worthwhile life look like? In recent years, flourishing has been proposed as a “north star” to guide our human endeavors toward an aspirational vision for human well-being. One framework for flourishing takes a broad view by considering happiness, health, relationships, meaning, character, and material security as central domains, along…",
@@ -714,15 +732,6 @@
      "source": "Greater Good",
      "published": "2026-12-01T18:10:00+00:00",
      "image": "https://ggsc.s3.us-west-2.amazonaws.com/assets/images/47cc5a36-c7cf-4a76-bec0-fa6ea7a44188_-_abcdef_-_0a21b39134b316e51cdc0dd96c5e6bca3c0093e9-fb_-_abcdef_-_94b15742ccdfc3b16fb1fe35872167fe8d42c35d.webp",
-     "topic": "relationships"
-    },
-    {
-     "title": "Your Happiness Calendar for December 2026",
-     "url": "https://greatergood.berkeley.edu/article/item/your_happiness_calendar_for_december_2026",
-     "summary": "Our monthly Happiness Calendar is a day-by-day guide to well-being. This month, we hope it helps you contribute to your community. To open the clickable calendar, click on the image below. (Please note: If you are having trouble clicking on calendar links with the Chrome browser, try these tips to fix the issue or try a different browser.) {embed=\"happiness_calendar/subscribe\"} View the latest calendar here.",
-     "source": "Greater Good",
-     "published": "2026-12-01T13:33:00+00:00",
-     "image": "https://greatergood.berkeley.edu/images/uploads/December_2026_Happiness_Calendar.jpeg",
      "topic": "relationships"
     }
    ],
@@ -754,6 +763,42 @@
    "color": "#2e86de",
    "articles": [
     {
+     "title": "This state law is normalizing dads taking parental leave: ‘You need that time’",
+     "url": "https://www.theguardian.com/us-news/2026/dec/08/colorado-nicu-law-dad-parental-leave",
+     "summary": "Advocates say Colorado’s NICU leave policy could foster men’s involvement in caregiving and build support for nationwide paid leave Congressman Morgan McGarvey’s twins were born at just 26 weeks, weighing less than two pounds each. They needed oxygen, feeding tubes and constant monitoring. Neither he nor his wife could hold them. The next Sunday was Father’s Day. Someone dropped off cookies that said “Dad”, but…",
+     "source": "The Guardian",
+     "published": "2026-12-08T12:00:37+00:00",
+     "image": "https://i.guim.co.uk/img/media/1321746ae99bf2cda2beefa30650c8a1947b8017/1379_1082_2551_2040/master/2551.jpg?width=700&quality=85&auto=format&fit=max&s=da5d0cf7322a4d88417bc69a68654d31",
+     "topic": "career"
+    },
+    {
+     "title": "Tax the rich, fund schools and invest in clean energy – what Guardian readers want from Andy Burnham’s 10-year plan",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/08/tax-rich-fund-schools-invest-clean-energy-guardian-readers-andy-burnham-10-year-plan",
+     "summary": "Ditching first past the post, rejoining the EU and confronting the threat of AI are just some of your suggestions for the PM Andy Burnham is expected to unveil his much-anticipated 10-year plan this month. The prime minister has promised it will “lay a path for this country to go forward”. We asked people in the UK to tell us what they want to see in the plan and the issues they would like Burnham to address. About…",
+     "source": "The Guardian",
+     "published": "2026-12-08T08:00:54+00:00",
+     "image": "https://i.guim.co.uk/img/media/b72743bfb79ef488419a70280021aadc81d5d986/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=1e93ec0c36623969207f322c1c75c1de",
+     "topic": "career"
+    },
+    {
+     "title": "An office Christmas party without booze and scandals? Maybe it’s not such a bad idea | Elle Hunt",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/08/office-christmas-party-without-booze-scandals",
+     "summary": "New guidance for workplace events has led to fears about a ‘banter ban’. Here’s my advice on how to let off steam without embarrassment (or a call from HR) Here’s a sobering tale I heard from a friend, to focus your mind ahead of your office Christmas party. A large London organisation put on a lavish end-of-year do: open bar, free cocktails, only canapes to stem the flow. Staff got stuck in, eager to let off steam…",
+     "source": "The Guardian",
+     "published": "2026-12-08T07:00:54+00:00",
+     "image": "https://i.guim.co.uk/img/media/50bb9ee3fc5c8b20e2ad98f7050cf1e0c24266bd/692_0_4584_3670/master/4584.jpg?width=700&quality=85&auto=format&fit=max&s=731a55296436b92ed692fa1a73be2fcf",
+     "topic": "career"
+    },
+    {
+     "title": "What an Indian EV Lender’s Data Reveals About Scaling Microfinance",
+     "url": "https://knowledge.wharton.upenn.edu/article/what-an-indian-ev-lenders-data-reveals-about-scaling-microfinance/",
+     "summary": "A study of microfinance loans to low-income borrowers in India shows how data analytics can help lenders decide when to recover an asset and when to give a borrower more time to repay. …",
+     "source": "Knowledge at Wharton",
+     "published": "2026-12-07T21:31:33+00:00",
+     "image": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2026/12/12.9.26-neha-sharma-expanding-EV-access-India-rickshaw-GettyImages-2259845728-600x500.jpg",
+     "topic": "career"
+    },
+    {
      "title": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
      "url": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
      "summary": "Temporary recruitment fell at steepest rate in over a year last month, alongside a modest drop in permanent hiring Britain’s largest employers are warning of a slowdown in the jobs market amid growing concerns over the economy. Against a volatile backdrop amid fears over AI and the Iran war, the Recruitment and Employment Confederation (REC) and the accountancy firm KPMG said hiring activity fell in November and…",
@@ -778,15 +823,6 @@
      "source": "The Guardian",
      "published": "2026-12-06T14:00:59+00:00",
      "image": "https://i.guim.co.uk/img/media/b5adff393f0aba14d72f47609e973eea47f6d721/198_0_2971_2378/master/2971.jpg?width=700&quality=85&auto=format&fit=max&s=a1dcf6a4184bc8315b3eb19ecee2df68",
-     "topic": "career"
-    },
-    {
-     "title": "Fortnum & Mason boss vows to double down on ‘absolutely critical’ diversity initiatives",
-     "url": "https://www.theguardian.com/business/2026/dec/06/fortnum-mason-boss-diversity-initiatives-equality-act-taskforce",
-     "summary": "Tom Athron says Fortnum’s is committed to efforts to protect Equality Act as taskforce launches to support inclusive policies The chief executive of Fortnum & Mason has said he was shocked when businesses responded to Donald Trump’s election by scrapping their diversity initiatives, as he vowed to double down on inclusive policies. Tom Athron has had the top job at the royals’ grocer since 2020, and has held senior…",
-     "source": "The Guardian",
-     "published": "2026-12-06T06:00:48+00:00",
-     "image": "https://i.guim.co.uk/img/media/1610e27115b29eab39e6dd508b5f51d371f9c394/724_1216_1704_1363/master/1704.jpg?width=700&quality=85&auto=format&fit=max&s=da8ce363eee3c65a45435ffa9850f672",
      "topic": "career"
     },
     {
@@ -833,15 +869,6 @@
      "published": "2026-12-02T17:18:53+00:00",
      "image": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2025/08/MoneyBall_Episode-Art_K@W-Art-1300x884-1-600x500.png",
      "topic": "career"
-    },
-    {
-     "title": "The Digital Divide Has Moved Beyond Access",
-     "url": "https://knowledge.wharton.upenn.edu/article/the-digital-divide-has-moved-beyond-access/",
-     "summary": "Fresh Wharton research with unique data from 40 million devices finds stark gaps in how Americans use technology. …",
-     "source": "Knowledge at Wharton",
-     "published": "2026-12-01T18:50:25+00:00",
-     "image": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2026/11/12.2.26-tambe-digital-divide-tech-literacy-GettyImages-2269185793-600x500.jpg",
-     "topic": "career"
     }
    ],
    "sources": [
@@ -872,6 +899,51 @@
    "color": "#3aa655",
    "articles": [
     {
+     "title": "Scientists discover the body’s hidden “off switch” for inflammation",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm",
+     "summary": "Scientists at University College London have uncovered a natural mechanism that helps the body switch off inflammation, potentially opening the door to safer treatments for arthritis, heart disease, and other chronic conditions. The researchers discovered that tiny fat-derived molecules called epoxy-oxylipins act as natural brakes on the immune system, preventing the excessive buildup of immune cells that can drive…",
+     "source": "ScienceDaily",
+     "published": "2026-12-08T11:16:57+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/painful-joints.webp",
+     "topic": "nutrition"
+    },
+    {
+     "title": "People with dementia who carry extra weight may live longer",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080925.htm",
+     "summary": "People who are overweight or obese when diagnosed with dementia may live longer than those of normal weight, with researchers finding up to a 27% lower risk of death. Extra energy reserves and muscle mass could help explain this surprising survival advantage.",
+     "source": "ScienceDaily",
+     "published": "2026-12-08T10:33:33+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/overweight-senior-woman-thumbs-up.webp",
+     "topic": "nutrition"
+    },
+    {
+     "title": "Popular sweeteners may have hidden effects that last for generations",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
+     "summary": "Scientists discovered that sucralose and stevia can disrupt gut bacteria and alter metabolic health markers in mice, with some effects persisting for two generations. Sucralose produced particularly lasting changes linked to inflammation and impaired blood sugar regulation, raising questions about its long-term safety in humans.",
+     "source": "ScienceDaily",
+     "published": "2026-12-08T04:37:14+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/sugar-spoon-sweetener-swirl.webp",
+     "topic": "nutrition"
+    },
+    {
+     "title": "Ancient grain packed with iron reveals surprising gut health benefits",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201200735.htm",
+     "summary": "An ancient grain enriched with nearly three times more iron appears to strengthen the gut's natural defenses without the harmful microbial disruptions associated with iron supplements. The findings suggest that naturally nutrient-rich crops could offer a promising way to combat iron deficiency while supporting gut health.",
+     "source": "ScienceDaily",
+     "published": "2026-12-07T22:39:31+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/organic-yellow-millet-grain-in-wooden-bowl.webp",
+     "topic": "nutrition"
+    },
+    {
+     "title": "This little-known green fruit could help lower blood pressure",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201200729.htm",
+     "summary": "A six-month clinical trial has revealed an unexpected potential health benefit of feijoa, a fruit packed with biologically active compounds. Although researchers found no meaningful improvements in weight loss or blood sugar control, participants consuming feijoa powder experienced greater reductions in systolic blood pressure.",
+     "source": "ScienceDaily",
+     "published": "2026-12-07T21:42:49+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/feijoa-fruit.webp",
+     "topic": "nutrition"
+    },
+    {
      "title": "Lung cancer stigma reveals the dangers of blaming people for their illness",
      "url": "https://theconversation.com/lung-cancer-stigma-reveals-the-dangers-of-blaming-people-for-their-illness-297573",
      "summary": "More than one in four people in Ireland think non-smokers should get priority for lung cancer treatment. Research reveals the damaging effects of stigma.",
@@ -887,51 +959,6 @@
      "source": "ScienceDaily",
      "published": "2026-12-07T09:47:47+00:00",
      "image": "https://www.sciencedaily.com/images/1920/marigold-flowers-blooming.webp",
-     "topic": "nutrition"
-    },
-    {
-     "title": "Diabetes study reveals the hidden cost of keeping blood sugar too steady",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
-     "summary": "People with diabetes may enjoy a better quality of life when they allow for some natural blood sugar fluctuations while maintaining healthy glucose levels. Researchers suggest that the pressure to achieve perfectly stable blood sugar could create unnecessary stress and limit everyday enjoyment.",
-     "source": "ScienceDaily",
-     "published": "2026-12-07T08:48:28+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/woman-hands-checking-diabetes-and-hyperglycemia-blood-sugar.webp",
-     "topic": "nutrition"
-    },
-    {
-     "title": "Keto diets may trigger weight loss for all the wrong reasons",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261201200718.htm",
-     "summary": "The weight-loss effects of ketogenic diets may depend on two overlooked factors: protein intake and genetics. Researchers discovered that an extremely low-protein keto diet triggered liver stress and inflammation in genetically susceptible mice, suppressing their appetite and causing weight loss. Surprisingly, a modest increase in protein content produced dramatically different results.",
-     "source": "ScienceDaily",
-     "published": "2026-12-07T04:49:30+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/fit-woman-checking-her-flat-belly.webp",
-     "topic": "nutrition"
-    },
-    {
-     "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
-     "summary": "Long-term melatonin use has been linked to a substantially higher risk of heart failure, hospitalization, and death in a large preliminary study of adults with chronic insomnia. The surprising findings raise concerns about the long-term safety of one of the world's most popular sleep supplements, although a direct causal link remains unproven.",
-     "source": "ScienceDaily",
-     "published": "2026-12-06T17:27:17+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/hands-pouring-white-round-pills-from-plastic-bottle-medicine-vitamins-melatonin-supplements.webp",
-     "topic": "nutrition"
-    },
-    {
-     "title": "Scientists discover a hidden way to control blood sugar without insulin",
-     "url": "https://www.sciencedaily.com/releases/2026/11/261130075007.htm",
-     "summary": "Researchers have uncovered a previously unknown pathway that allows muscles to absorb glucose from the bloodstream without insulin, shedding new light on a decades-old mystery. The discovery is particularly promising because skeletal muscles have an enormous capacity to regulate blood sugar.",
-     "source": "ScienceDaily",
-     "published": "2026-12-06T16:54:56+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/hyperglycemia-red-blood-cells-glucose-sugar.webp",
-     "topic": "nutrition"
-    },
-    {
-     "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
-     "summary": "Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative wearable device could help doctors detect these abnormalities earlier, potentially preventing heart attacks, strokes, and other serious health problems.",
-     "source": "ScienceDaily",
-     "published": "2026-12-05T23:50:41+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/blood-pressure-gauge-heart.webp",
      "topic": "nutrition"
     }
    ],
