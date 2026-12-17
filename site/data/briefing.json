@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-16T15:57:06.022298+00:00",
+ "generated_at": "2026-12-17T11:39:02.754354+00:00",
  "highlights": [
-  "https://www.psypost.org/saffron-supplements-reduce-self-reported-symptoms-of-depression-and-anxiety-anal/",
-  "https://medicalxpress.com/news/2026-12-wastewater-exposes-hidden-toll-adhd.html",
-  "https://www.theguardian.com/uk-news/2026/dec/16/terrorist-plot-behead-soldier-attack-royal-family-sentence",
-  "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
-  "https://greatergood.berkeley.edu/article/item/our_favorite_parenting_books_of_2026",
-  "https://knowledge.wharton.upenn.edu/article/why-ai-shopping-agents-are-problematic/",
+  "https://www.psypost.org/childhood-sadness-isnt-always-a-phase-kids-simply-outgrow-its-linked-to-less-satisfying-adult-romance-psychologists-find/",
+  "https://medicalxpress.com/news/2026-12-teens-online-victimization.html",
+  "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+  "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
+  "https://www.theguardian.com/society/2026/dec/17/medical-assistance-dying-love-story",
+  "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
   "https://www.sciencedaily.com/releases/2026/12/261214013837.htm"
  ],
  "topics": [
@@ -17,57 +17,57 @@
    "color": "#7c5cff",
    "articles": [
     {
-     "title": "Saffron supplements might reduce self-reported symptoms of depression and anxiety, analysis finds",
-     "url": "https://www.psypost.org/saffron-supplements-reduce-self-reported-symptoms-of-depression-and-anxiety-anal/",
-     "summary": "A new review of 34 clinical trials reveals that saffron supplements may help alleviate self-reported symptoms of depression and anxiety. However, the spice did not show a statistically significant effect when evaluated by healthcare professionals.",
+     "title": "Childhood sadness isn’t always a phase kids simply outgrow—it’s linked to less satisfying adult romance, psychologists find",
+     "url": "https://www.psypost.org/childhood-sadness-isnt-always-a-phase-kids-simply-outgrow-its-linked-to-less-satisfying-adult-romance-psychologists-find/",
+     "summary": "In a survey of 217 young adults, recalled childhood sadness was tied to lower romantic satisfaction largely through poorer adult well-being. Surprisingly, trouble managing emotions showed no direct link on its own.",
      "source": "PsyPost",
-     "published": "2026-12-16T15:00:05+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/saffron.jpg",
+     "published": "2026-12-17T11:00:58+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/sad-boy-1.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Higher estrogen over the menstrual cycle is linked to sharper working memory, though one genetic group breaks the pattern, neuroscientists find",
-     "url": "https://www.psypost.org/higher-estrogen-over-the-menstrual-cycle-is-linked-to-sharper-working-memory-though-one-genetic-group-breaks-the-pattern-neuroscientists-find/",
-     "summary": "Natural estrogen fluctuations over the menstrual cycle are linked to shifts in working memory, new research suggests. However, those changes depend on dopamine-related genes, indicating hormonal swings do not affect every woman alike.",
+     "title": "Researchers test the psychological effects of consumer-level CBD doses",
+     "url": "https://www.psypost.org/a-200-milligram-dose-of-cbd-produces-mild-pleasant-effects-in-healthy-adults/",
+     "summary": "Cannabidiol (CBD) is often marketed as a calming, non-intoxicating supplement. A new clinical trial finds that while a 200-milligram dose produces a mild pleasant feeling, the lower amounts found in most consumer products have no measurable psychological effects.",
      "source": "PsyPost",
-     "published": "2026-12-16T14:00:02+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/estrogen-molecule.jpg",
+     "published": "2026-12-17T01:00:58+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2025/10/CBD-1.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Fascinating psychology research shows rapidly skipping through videos to escape boredom often leaves you even more bored",
-     "url": "https://www.psypost.org/fascinating-psychology-research-shows-rapidly-skipping-through-videos-to-escape-boredom-often-leaves-you-even-more-bored/",
-     "summary": "Tapping past slow parts of a video feels like an easy way to stay entertained, yet psychology research shows rapidly skipping between clips actually intensifies boredom. Combined with newer findings on daytime exhaustion and rising stimulation demands, the habit helps fuel a loop that is surprisingly hard to shake.",
+     "title": "Intriguing psychology research shows you probably underestimate how often things fail, even when the math is obvious",
+     "url": "https://www.psypost.org/intriguing-psychology-research-shows-you-probably-underestimate-how-often-things-fail-even-when-the-math-is-obvious/",
+     "summary": "People routinely underestimate how often failures happen, even in competitive sports where wins and losses must balance. Research links that blind spot to how rarely setbacks appear in news coverage, social media, and online reviews.",
      "source": "PsyPost",
-     "published": "2026-12-16T13:00:56+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/img-5.jpg",
+     "published": "2026-12-17T00:00:36+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/Untitled-2-2.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Finishing an intelligence test first is not a sign of higher IQ, new psychology research suggests",
-     "url": "https://www.psypost.org/finishing-an-intelligence-test-first-is-not-a-sign-of-higher-iq-new-psychology-research-suggests/",
-     "summary": "People who miss complex intelligence questions usually answer faster than those who get them right. Analyzing 1,467 Americans across nine cognitive tasks, new psychology research suggests working speed and reasoning ability are largely separate traits.",
+     "title": "One type of evening workout may interfere with the deep sleep tied to brain waste removal",
+     "url": "https://www.psypost.org/one-type-of-evening-workout-may-interfere-with-the-deep-sleep-tied-to-brain-waste-removal/",
+     "summary": "A new review of existing human and animal studies examines how exercise timing relates to Alzheimer's and Parkinson's biology. Researchers outline why workout intensity near bedtime may matter for sleep-linked brain cleanup.",
      "source": "PsyPost",
-     "published": "2026-12-16T12:00:44+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/iq-brain.jpg",
+     "published": "2026-12-16T23:00:59+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/jogging-on-treadmills.jpg",
      "topic": "psychology"
     },
     {
-     "title": "A hidden bias could be making psychedelic therapies look more effective than they are, Stanford study suggests",
-     "url": "https://www.psypost.org/a-hidden-bias-could-be-making-psychedelic-therapies-look-more-effective-than-they-are-stanford-study-suggests/",
-     "summary": "People worried about harmful effects from psychedelics may be far less willing to join clinical trials testing them, new Stanford research suggests. That hesitation could skew trial samples, potentially making these therapies seem more effective than they are.",
+     "title": "Newer blood thinners linked to slightly slower cognitive decline in people with Alzheimer’s and atrial fibrillation",
+     "url": "https://www.psypost.org/newer-blood-thinners-linked-to-slightly-slower-cognitive-decline-in-people-with-alzheimers-and-atrial-fibrillation/",
+     "summary": "Newer blood thinners were tied to slower memory and thinking decline in people with Alzheimer's and an irregular heartbeat. The difference was comparable in size to that reported for a common Alzheimer's medication.",
      "source": "PsyPost",
-     "published": "2026-12-16T11:00:44+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/psychedelic-brain.jpg",
+     "published": "2026-12-16T21:00:58+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/elderly-couple.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Teens using educational AI trail peers by nearly 9 cognitive points, and two specific thinking skills stand out, researchers find",
-     "url": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/",
-     "summary": "Teenagers who use educational artificial intelligence apps tend to score lower on standardized tests of language, memory, and overall thinking skills than nonusers. General-purpose and companion chatbots showed no statistically significant connection to lower scores.",
+     "title": "Two common viruses that lie dormant near the face or spine are tied to double the dementia risk after 65, new research suggests",
+     "url": "https://www.psypost.org/two-common-viruses-that-lie-dormant-near-the-face-or-spine-are-tied-to-double-the-dementia-risk-after-65-new-research-suggests/",
+     "summary": "Using electronic health records from over 32,000 matched older Americans, researchers linked dormant herpes simplex viruses to a 3.15% dementia rate versus 1.49% in peers. People carrying both types faced an even larger jump.",
      "source": "PsyPost",
-     "published": "2026-12-16T01:00:48+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/teen-using-laptop-for-homework.jpg",
+     "published": "2026-12-16T20:00:57+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/virus-brain.jpg",
      "topic": "psychology"
     },
     {
@@ -126,39 +126,111 @@
    "color": "#0fa3b1",
    "articles": [
     {
-     "title": "Wastewater exposes hidden toll of ADHD medicine shortages",
-     "url": "https://medicalxpress.com/news/2026-12-wastewater-exposes-hidden-toll-adhd.html",
-     "summary": "As demand for attention deficit hyperactivity disorder (ADHD) medications surges, new Adelaide University research suggests that patients may be rationing or skipping doses in response to supply shortages.",
+     "title": "Teens who experience online victimization are 4 times as likely to have self-harmed, new study finds",
+     "url": "https://medicalxpress.com/news/2026-12-teens-online-victimization.html",
+     "summary": "Four in 10 teenagers face online victimization, according to new research led by City St George's, University of London. The study is published in the journal European Child & Adolescent Psychiatry.",
      "source": "Medical Xpress",
-     "published": "2026-12-16T15:40:12+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2022/toilet.jpg",
+     "published": "2026-12-17T11:20:01+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2023/cyberbully.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Study links hospital diagnostic changes to higher costs",
-     "url": "https://medicalxpress.com/news/2026-12-links-hospital-diagnostic-higher.html",
-     "summary": "Differences between patients' admitting diagnoses and the conditions ultimately identified as chiefly responsible for their hospitalizations are common. New research from the University of Nebraska–Lincoln suggests those differences may help hospital leaders identify stays involving greater resource use and select cases for closer review.",
+     "title": "Four-drug treatment reduces risk of myeloma progression or death, clinical trial finds",
+     "url": "https://medicalxpress.com/news/2026-12-drug-treatment-myeloma-death-clinical.html",
+     "summary": "For patients with multiple myeloma, getting cancer under control is only part of the challenge. Keeping it from returning is just as important. Now, researchers at Sylvester Comprehensive Cancer Center, part of the University of Miami Miller School of Medicine, have found that adding a fourth drug to an established treatment combination can help patients achieve deeper responses and remain free of disease…",
      "source": "Medical Xpress",
-     "published": "2026-12-16T15:40:05+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2021/hospital.jpg",
+     "published": "2026-12-17T11:00:01+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/multiple-myeloma-1.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Researchers develop new needle-free eye gene therapy delivery technique",
-     "url": "https://medicalxpress.com/news/2026-12-needle-free-eye-gene-therapy.html",
-     "summary": "Delivering genetic medicine to the back of the eye typically requires doctors to insert a needle directly into the eyeball. Now, researchers at Rice University, in collaboration with Baylor College of Medicine, have tested a needle-free alternative in mice, using focused sound waves and harmless delivery vehicles to move genes from the bloodstream into specific eye nerve cells without surgery.",
+     "title": "What nearly 50,000 women reveal about the limits of exercise advice",
+     "url": "https://medicalxpress.com/news/2026-12-women-reveal-limits-advice.html",
+     "summary": "In the spring and summer of 2015, thousands of older women across the United States began receiving materials in the mail. There were newsletters with suggestions for becoming more active, guides to exercising at home, resistance bands and pedometers. Monthly automated phone calls offered encouragement. The women were urged to walk a little more, spend less time sitting and build strength where they could.",
      "source": "Medical Xpress",
-     "published": "2026-12-16T15:20:10+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-develop-ne-20.jpg",
+     "published": "2026-12-17T10:40:01+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/older-women-exercise.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Beating treatment-resistant ovarian cancer with targeted chemotherapy",
-     "url": "https://medicalxpress.com/news/2026-12-treatment-resistant-ovarian-cancer-chemotherapy.html",
-     "summary": "Ovarian cancer is the deadliest gynecologic cancer in the United States, causing more than 12,000 deaths each year. Due to a lack of effective screening tools and the late emergence of symptoms, most ovarian cancers aren't diagnosed until stage III or IV. Once diagnosed, patients usually respond well to a treatment regimen of surgery and chemotherapy—at least at first.",
+     "title": "With measles spreading, do you need a booster shot?",
+     "url": "https://medicalxpress.com/news/2026-12-measles-booster-shot.html",
+     "summary": "Now that measles is officially back in the U.S., some Americans are asking: Do adults need a booster shot?",
      "source": "Medical Xpress",
-     "published": "2026-12-16T15:20:08+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/chemotherapy-4.jpg",
+     "published": "2026-12-17T10:20:01+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/measles-amish-country-8.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Neuroimaging study suggests children's brains become more individualized as they age",
+     "url": "https://medicalxpress.com/news/2026-12-neuroimaging-children-brains-individualized-age.html",
+     "summary": "A study led by the University of California San Diego offers a new way to understand how the brain develops in children and reports a surprising finding: Children's functional brain networks were more similar to one another than adults' networks were. The research suggests that brains develop more on an individual basis as people get older.",
+     "source": "Medical Xpress",
+     "published": "2026-12-17T10:00:05+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-suggests-childre.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "New stroke guideline calls for faster diagnosis, coordinated treatment of bleeding strokes",
+     "url": "https://medicalxpress.com/news/2026-12-guideline-faster-diagnosis-treatment.html",
+     "summary": "When bleeding occurs in brain tissue, rapid diagnosis and coordinated care can be critical to limiting further damage and improving the chance of recovery. A new guideline from the American Stroke Association, a division of the American Heart Association, recommends standardized hospital protocols, targeted blood pressure treatment and other updated approaches for treating adults with intracerebral hemorrhage, a…",
+     "source": "Medical Xpress",
+     "published": "2026-12-17T10:00:03+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-stroke-guideline-c.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "'Am I going to die?' boy, 9, asks mum after leukaemia diagnosis",
+     "url": "https://www.bbc.co.uk/news/articles/c69w9zgpkq18o?at_medium=RSS&at_campaign=rss",
+     "summary": "Ifan Williams came home from school with bruises before his leukaemia diagnosis.",
+     "source": "BBC Health",
+     "published": "2026-12-17T07:25:12+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6696/live/fa4500d0-fa06-11f1-857b-116d6e26972c.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "'We're essentially still kids': The young Scots facing homelessness",
+     "url": "https://www.bbc.co.uk/news/articles/cmzx9npn0l52o?at_medium=RSS&at_campaign=rss",
+     "summary": "Youth homelessness in Scotland continues to rise. Two young people who experienced homelessness as teenagers shared how it affected their lives, relationships and futures.",
+     "source": "BBC Health",
+     "published": "2026-12-17T05:58:29+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/018e/live/fd3f9610-ed77-11f1-85fa-2f5ea19ff05f.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
+     "url": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss",
+     "summary": "O negative, B negative and Ro blood types are in short supply with officials urging donors to book appointments.",
+     "source": "BBC Health",
+     "published": "2026-12-17T03:09:13+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cc34/live/cff97c50-f9ef-11f1-b288-a78119424d82.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "'I panic at parties': How to cope with social anxiety at Christmas",
+     "url": "https://www.bbc.co.uk/news/articles/c6d71p8139wwo?at_medium=RSS&at_campaign=rss",
+     "summary": "While Christmas is often an exciting time, for those with social anxiety it can be stressful to navigate.",
+     "source": "BBC Health",
+     "published": "2026-12-17T01:20:21+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e0d9/live/94dbcb20-f358-11f1-87c6-37b8b8efec97.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Popular anti-flu drug does not improve survival of critically ill patients, study finds",
+     "url": "https://www.theguardian.com/science/2026/dec/16/tamiflu-influenza-flu-critically-ill-patients-study",
+     "summary": "Clinical trial to assess efficacy of Tamiflu in sickest patients finds it may cause harm A common antiviral treatment for the flu does not improve survival in critically ill patients and may even cause harm, according to a clinical trial that assessed the drug’s effectiveness in intensive care units. Tamiflu, or oseltamivir, has been prescribed for influenza for more than two decades, with studies showing it can…",
+     "source": "The Guardian",
+     "published": "2026-12-16T23:30:57+00:00",
+     "image": "https://i.guim.co.uk/img/media/c4f63495f1ed8d07471d48d9ab8a238c470a76fd/0_0_2142_1713/master/2142.jpg?width=700&quality=85&auto=format&fit=max&s=1a303fe726206cbe5abc8f79adb9ca4a",
+     "topic": "medicine"
+    },
+    {
+     "title": "Calls for public inquiry over new maternity hospital delays",
+     "url": "https://www.bbc.co.uk/news/articles/c6808zzn4n7xo?at_medium=RSS&at_campaign=rss",
+     "summary": "The project is now more than a decade overdue and will cost more than £100m.",
+     "source": "BBC Health",
+     "published": "2026-12-16T17:22:41+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2ab3/live/1ba13520-4b97-11f0-8efc-193ffd471116.jpg",
      "topic": "medicine"
     },
     {
@@ -171,84 +243,12 @@
      "topic": "medicine"
     },
     {
-     "title": "Baseball umpiring reveals how human brains process information under uncertainty",
-     "url": "https://medicalxpress.com/news/2026-12-baseball-umpiring-reveals-human-brains.html",
-     "summary": "Count-dependent bias in Major League Baseball, a well-known phenomenon in which umpires' ball-strike calls vary depending on the count, may be explained by how the human brain processes information—combining limited sensory information with learned expectations to reach conclusions—rather than by umpire error, according to a study by Hiroshima University graduate student Mitsuto Tomomura and Associate Professor…",
-     "source": "Medical Xpress",
-     "published": "2026-12-16T15:06:53+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2022/baseball-umpire.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "Licensed psychologists embrace technology in mental health care, remain wary of AI chatbots",
-     "url": "https://medicalxpress.com/news/2026-12-psychologists-embrace-technology-mental-health.html",
-     "summary": "While 70% of licensed psychologists recommend digital mental health tools, only 4% chose AI-powered chatbots when asked which tools they had recommended to clients in the past 12 months, according to the American Psychological Association's 2026 Licensed Practitioner Pulse Survey. They were much more likely to recommend wellness applications that support mindfulness or meditation (57%), behavior tracking (39%), mood…",
-     "source": "Medical Xpress",
-     "published": "2026-12-16T15:00:03+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/psychologist-2.jpg",
-     "topic": "medicine"
-    },
-    {
      "title": "Scientists make healthier bread using an ingredient we usually throw away",
      "url": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
      "summary": "A research team led by Professor Zhou Weibiao from the Department of Food Science and Technology at the NUS Faculty of Science has shown that compounds extracted from red dragon fruit peel can be incorporated into bread to increase antioxidant activity and slow starch digestion, offering a potential pathway to healthier staple foods and reduced food waste.",
      "source": "ScienceDaily",
      "published": "2026-12-16T12:50:50+00:00",
      "image": "https://www.sciencedaily.com/images/1920/dragon-fruit-and-artisanal-bread.webp",
-     "topic": "medicine"
-    },
-    {
-     "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
-     "summary": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising ingredient in their ink: lead. The Herculaneum scrolls were transformed into brittle, carbonized objects by the intense volcanic heat, making many impossible to physically open without destroying them.",
-     "source": "ScienceDaily",
-     "published": "2026-12-16T12:15:43+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/carbonized-papyrus-scroll.webp",
-     "topic": "medicine"
-    },
-    {
-     "title": "COVID-19 vaccines generated a stunning $809 in value for every dollar spent",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261213035437.htm",
-     "summary": "COVID-19 vaccines proved to be an extraordinary economic investment, generating up to $809 in value for every dollar spent during their first year of use. An analysis of 173 countries estimated that vaccination delivered trillions of dollars in benefits by saving lives, preventing hospitalizations, and preserving productivity.",
-     "source": "ScienceDaily",
-     "published": "2026-12-16T11:50:03+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/covid-19-vaccine-stacks-of-cash-money.webp",
-     "topic": "medicine"
-    },
-    {
-     "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
-     "summary": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help scientists turn bacteria’s own need to feed against them.",
-     "source": "ScienceDaily",
-     "published": "2026-12-16T11:12:40+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/bacteria-self-destruct-antibiotic.webp",
-     "topic": "medicine"
-    },
-    {
-     "title": "The secret to a longer life may involve less protein, not fewer calories",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
-     "summary": "Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival response involving the brain, hormones, metabolism, and even food preferences. Central to this process is a hormone called FGF21, which signals the brain when protein is scarce and helps orchestrate…",
-     "source": "ScienceDaily",
-     "published": "2026-12-16T10:42:12+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/woman-holding-birthday-cake-for-100-year-old.webp",
-     "topic": "medicine"
-    },
-    {
-     "title": "This Is What Happens When Women Read by Julianna Glasse review – the evangelical who swapped the Bible for De Beauvoir",
-     "url": "https://www.theguardian.com/books/2026/dec/16/this-is-what-happens-when-women-read-by-julianna-glasse-review-the-evangelical-who-swapped-the-bible-for-de-beauvoir",
-     "summary": "A Christian pop star finds liberation through books, but something about her journey of awakening jars In the dying days of Julianna Glasse’s marriage, her husband, the American baseball star Ben Zobrist, called her upstairs to their bedroom. On the floor was a pile of books belonging to Glasse, which he had found secreted around the house. Among them was Plato’s Republic, Simone de Beauvoir’s The Second Sex and The…",
-     "source": "The Guardian",
-     "published": "2026-12-16T09:00:33+00:00",
-     "image": "https://i.guim.co.uk/img/media/79c609ae6af34ab218c7a75825a0317cacfdafcd/1064_3_1927_1543/master/1927.jpg?width=700&quality=85&auto=format&fit=max&s=5f58429391d762e0e8c45996507c9fb6",
-     "topic": "medicine"
-    },
-    {
-     "title": "Woman fears contraceptive jab she had for 20 years could have caused her brain tumours",
-     "url": "https://www.bbc.co.uk/news/articles/cw7v2pe0yyrpo?at_medium=RSS&at_campaign=rss",
-     "summary": "Michelle is one of hundreds of women joining legal action against Pfizer, which makes Depo-Provera.",
-     "source": "BBC Health",
-     "published": "2026-12-16T06:14:06+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6e97/live/6878ae70-f869-11f1-9530-a1ac7bb3bb16.jpg",
      "topic": "medicine"
     }
    ],
@@ -286,129 +286,129 @@
    "color": "#e4572e",
    "articles": [
     {
-     "title": "Terrorist who plotted to behead soldier and attack royals jailed for 20 years",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/16/terrorist-plot-behead-soldier-attack-royal-family-sentence",
-     "summary": "Ilyas Akhtar, 22, told police he travelled to Windsor in 2025 to ‘carry out a stabbing attack and a soldier beheading’ A self-styled “lone wolf” terrorist who plotted to behead a soldier in Windsor and wrote about his wish to behead members of the royal family has been jailed for 20 years Ilyas Akhtar, 22, who lived with his mother and younger brother in Slough, Berkshire, was described by Mrs Justice Cheema-Grubb…",
-     "source": "The Guardian",
-     "published": "2026-12-16T15:39:52+00:00",
-     "image": "https://i.guim.co.uk/img/media/6d0eedd31491df96e21643350d6951f1db103b38/0_183_1125_900/master/1125.jpg?width=700&quality=85&auto=format&fit=max&s=2591740a74a28094d0a23880355d9802",
-     "topic": "world"
-    },
-    {
-     "title": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
-     "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
-     "summary": "The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its board Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City grandee who previously advised the government on the airport’s expansion. Richard Partington has the…",
-     "source": "The Guardian",
-     "published": "2026-12-16T15:36:39+00:00",
-     "image": "https://i.guim.co.uk/img/media/a0fd76d99354071a2608c1b4eff13550d86946c6/817_635_3556_2844/master/3556.jpg?width=700&quality=85&auto=format&fit=max&s=77ed4663bb4e4ec9080bd1a01d6656fb",
-     "topic": "world"
-    },
-    {
-     "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
-     "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-     "summary": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several fighter jets ⁠to ​monitor two objects. The ministry had earlier said F-16 fighter jet pilots reported the two aerial targets looked ⁠like…",
-     "source": "The Guardian",
-     "published": "2026-12-16T15:33:18+00:00",
-     "image": "https://i.guim.co.uk/img/media/684aa950f8b453d219ed34dbc60c58c8455ba2a4/467_0_3975_3180/master/3975.jpg?width=700&quality=85&auto=format&fit=max&s=ec3107be2152bd59aecc0f253bf37ff2",
-     "topic": "world"
-    },
-    {
-     "title": "Gaza families struggle to survive winter as rain floods displacement tents",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
-     "summary": "Gaza families struggle to survive winter as rain floods displacement tents",
-     "source": "Al Jazeera",
-     "published": "2026-12-16T15:29:24+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797434957.jpg?resize=1920%2C1080&quality=80",
-     "topic": "world"
-    },
-    {
-     "title": "​The environmental impact of the proposed datacentre boom is fuelling a fierce backlash",
-     "url": "https://www.theguardian.com/world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash",
-     "summary": "​Governments and tech companies are pushing for record expansion but people are demanding to have a say when the social and environmental costs are so high • Don’t get This Is Europe delivered to your inbox? Sign up here Few things have tested my patience this year quite like Marie. For days, I had rung a building management company to fix the broken heater in my bedroom but failed to get past “Marie, the…",
-     "source": "The Guardian",
-     "published": "2026-12-16T15:25:41+00:00",
-     "image": "https://i.guim.co.uk/img/media/2e6cebbdc93edfcd04f7445de550e1e428c6cb16/511_0_4893_3913/master/4893.jpg?width=700&quality=85&auto=format&fit=max&s=4c2c816fdd9e49214107cf417924e5ea",
-     "topic": "world"
-    },
-    {
-     "title": "Khelif empowering a new generation of female boxers",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/khelif-empowering-a-new-generation-of-female-boxers?traffic_source=rss",
-     "summary": "Khelif empowering a new generation of female boxers",
-     "source": "Al Jazeera",
-     "published": "2026-12-16T15:25:20+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/boxers-horizontal-thumb-1797434655.jpg?resize=1920%2C1080&quality=80",
-     "topic": "world"
-    },
-    {
-     "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-     "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-     "summary": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
+     "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+     "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+     "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
      "source": "BBC World",
-     "published": "2026-12-16T15:24:44+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+     "published": "2026-12-17T11:38:23+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg",
      "topic": "world"
     },
     {
-     "title": "Welsh health board criticised over ‘serious failings’ that contributed to two deaths",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/16/welsh-health-board-criticised-over-serious-failings-contributed-to-two-deaths",
-     "summary": "Public services ombudsman report raises concerns over patient care at Betsi Cadwaladr University health board A Welsh health board, one of the most troubled in the UK, has been criticised for “serious failings” that contributed to two recent patient deaths. New public services ombudsman findings, published on Wednesday, identified “serious failings in patient care” at Betsi Cadwaladr University health board, which…",
+     "title": "Conman who murdered and dismembered friend jailed for at least 35 years",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/17/george-gordon-murder-sentence-delia-mcinerney-merseyside",
+     "summary": "George Gordon, 65, murdered artist Delia McInerney, 62, and kept her body in freezer for almost three years A conman who murdered his friend and hid her dismembered body in a freezer for three years has been jailed for life. George Gordon, 65, was told by a judge at Liverpool crown court that he will serve at least 35 years in prison.",
      "source": "The Guardian",
-     "published": "2026-12-16T15:10:02+00:00",
-     "image": "https://i.guim.co.uk/img/media/34d8d37fdb32e4283b85e9c4337c34706d35681a/13_0_1255_1004/master/1255.jpg?width=700&quality=85&auto=format&fit=max&s=d1b6023f676af889df5cac975ca794f1",
+     "published": "2026-12-17T11:28:24+00:00",
+     "image": "https://i.guim.co.uk/img/media/f80edf18fae93a834f23ba7fcd8b095b3a1985dd/0_387_1273_1017/master/1273.jpg?width=700&quality=85&auto=format&fit=max&s=47901e11d57e050db2dcdf56d609a32a",
      "topic": "world"
     },
     {
-     "title": "‘When you move, I’ll find you’: Tommy Robinson’s intimidation playbook",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-far-right-intimidation-playbook",
-     "summary": "Far-right figure, whose real name is Stephen Yaxley-Lennon, has forced innocent people to change their name, go into hiding and even flee the country Tommy Robinson given suspended sentence for campaign of harassment against journalists It started as an ordinary Saturday in the peak of summer when Quroum Beg took his young children to their local park in the Gorbals, in the Southside of Glasgow. As usual, they…",
+     "title": "Zelenskyy says peace is his wish for 2027 as he meets EU leaders in Brussels – Europe live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+     "summary": "Ukrainian president to sign memo on ‘strategic industrial partnership’ as he looks for support as relationship with US falters Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning. On his Telegram , he welcomed the “important” decision to open the remaining negotiation clusters.",
      "source": "The Guardian",
-     "published": "2026-12-16T15:06:39+00:00",
-     "image": "https://i.guim.co.uk/img/media/4a962ef5a8cd7c0b7547e715ea877479d5f3e8d2/246_0_2809_2248/master/2809.jpg?width=700&quality=85&auto=format&fit=max&s=73c03b5ae07563efca952512da041c58",
+     "published": "2026-12-17T11:25:52+00:00",
+     "image": "https://i.guim.co.uk/img/media/812358bceb9c7d3da137ef9b770cdda82b48d45d/429_0_3601_2882/master/3601.jpg?width=700&quality=85&auto=format&fit=max&s=8a0c6be89fc1964cc14fc1a5b51bc857",
      "topic": "world"
     },
     {
-     "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
-     "url": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
-     "summary": "A British court sentenced Robinson, whose real name is Stephen Yaxley-Lennon, for harassing two journalists.",
-     "source": "Al Jazeera",
-     "published": "2026-12-16T14:58:11+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2296cfaf64-1797428943.jpg?resize=1920%2C1440",
+     "title": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
+     "url": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
+     "summary": "Search comes as Vox seeks to form ruling coalition after successful election campaign focused on state corruption Europe live – latest updates EU anti-corruption prosecutors are searching the Madrid headquarters of Spain’s far-right Vox party as part of an investigation into possible fraud, forgery and misappropriation of public funds. The search, which was announced by the European Public Prosecutor’s Office (EPPO)…",
+     "source": "The Guardian",
+     "published": "2026-12-17T11:23:09+00:00",
+     "image": "https://i.guim.co.uk/img/media/6abb9e1488219b8059dedcf00bd421b9f3e49934/458_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=57fa8713d026087c757f41469f57e7f9",
      "topic": "world"
     },
     {
-     "title": "Papuan protesters clash with Indonesian police after deadly riots",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss",
-     "summary": "Papuan protesters clashed with Indonesian police during a week-long demonstration to demand independence.",
-     "source": "Al Jazeera",
-     "published": "2026-12-16T14:55:08+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797432896.jpg?resize=1920%2C1080&quality=80",
-     "topic": "world"
-    },
-    {
-     "title": "Israel ‘inadvertently’ fires on UN post in Syria, UN sources say 2 killed",
-     "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
-     "summary": "UN sources says two people killed and others injured after UNDOF site was targeted.",
-     "source": "Al Jazeera",
-     "published": "2026-12-16T14:53:16+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2020/09/breaking-news%402x.png?resize=1200%2C630",
-     "topic": "world"
-    },
-    {
-     "title": "Cuba announces pardons for 709 prisoners ahead of Christmas",
-     "url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
-     "summary": "Cuba announces pardons for 709 prisoners, citing health, behaviour and offence types ahead of Christmas celebrations.",
-     "source": "Al Jazeera",
-     "published": "2026-12-16T14:50:41+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/06/getty_6a227e2740-1780645415.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-     "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-     "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+     "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+     "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+     "summary": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
      "source": "BBC World",
-     "published": "2026-12-16T14:22:58+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+     "published": "2026-12-17T11:22:57+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7882/live/15c92730-fa09-11f1-b462-6bbda1ac84cb.jpg",
+     "topic": "world"
+    },
+    {
+     "title": "Burnham says ‘we are backing you as a country’ to young people in speech launching 10-year plan – UK politics live",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+     "summary": "Prime minister lays out policies including free bus travel for 16- and 17-year-olds, train fare caps and council housing investment Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She has been a care worker for a decade, she says. For me, social care is so much more than a job. It’s about compassion, dignity, making sure everyone has a…",
+     "source": "The Guardian",
+     "published": "2026-12-17T11:22:57+00:00",
+     "image": "https://i.guim.co.uk/img/media/ddb27c4898075b3ca6e06bd8dab232b1bbd29da3/160_50_2884_2307/master/2884.jpg?width=700&quality=85&auto=format&fit=max&s=eff65cf3278790bcf6bc903759a80cf4",
+     "topic": "world"
+    },
+    {
+     "title": "Sara Duterte ousted as Philippines Vice-President and banned from politics",
+     "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+     "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+     "source": "BBC World",
+     "published": "2026-12-17T11:20:14+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/597d/live/1d2b82c0-fa04-11f1-8fa1-a54610e984de.jpg",
+     "topic": "world"
+    },
+    {
+     "title": "Burnham promises to ‘build a more hopeful Britain’ by investing in young people",
+     "url": "https://www.theguardian.com/politics/2026/dec/17/burnham-promises-to-build-a-more-hopeful-britain-by-investing-in-young-people",
+     "summary": "Prime minister says his 10-year plan aims to ‘take back control’ of country after decades of privatisation left people to struggle • UK politics live – latest updates Andy Burnham has promised young people “we are backing you as a country” as he set out his stall for an overhaul of the state which he has billed as a turning point in British politics. In a speech in east London before the publication of his 10-year…",
+     "source": "The Guardian",
+     "published": "2026-12-17T11:17:07+00:00",
+     "image": "https://i.guim.co.uk/img/media/e16bab092fd52e20a52d38c20c16d8aeaaa8665c/267_0_3344_2675/master/3344.jpg?width=700&quality=85&auto=format&fit=max&s=91819b994673de142a6dd11f9e66676d",
+     "topic": "world"
+    },
+    {
+     "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
+     "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+     "summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday retreat. Yet for the desperate people who arrive here, hoping to be delivered from what they believe to be demonic…",
+     "source": "The Guardian",
+     "published": "2026-12-17T11:00:40+00:00",
+     "image": "https://i.guim.co.uk/img/media/b88e2831b2f292773e136fbee85a4675dd921a1b/1362_0_6829_5463/master/6829.jpg?width=700&quality=85&auto=format&fit=max&s=00ba24492c79fdb239ced17055a03b71",
+     "topic": "world"
+    },
+    {
+     "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+     "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+     "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+     "source": "BBC World",
+     "published": "2026-12-17T10:59:20+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/053f/live/9edc31c0-fa04-11f1-b462-6bbda1ac84cb.jpg",
+     "topic": "world"
+    },
+    {
+     "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+     "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+     "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+     "source": "BBC World",
+     "published": "2026-12-17T10:58:14+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
+     "topic": "world"
+    },
+    {
+     "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
+     "url": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
+     "summary": "The far-right party is being investigated for alleged misappropriation of public funds and forgery.",
+     "source": "Al Jazeera",
+     "published": "2026-12-17T10:58:02+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b23b8005d0e-1797502976.jpg?resize=1920%2C1440",
+     "topic": "world"
+    },
+    {
+     "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+     "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+     "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
+     "source": "BBC World",
+     "published": "2026-12-17T10:55:00+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/186d/live/67bae720-f9f2-11f1-a051-a35bc9f6d60d.jpg",
+     "topic": "world"
+    },
+    {
+     "title": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
+     "url": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
+     "summary": "Kinshasa also suspends French broadcaster TV5Monde for 78 days over its reporting on the investigation.",
+     "source": "Al Jazeera",
+     "published": "2026-12-17T10:49:08+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2021/09/2021-05-18T202102Z_1197973976_RC2JIN9J0K3S_RTRMADP_3_FRANCE-AFRICA-SUMMIT.jpg?resize=1920%2C1440",
      "topic": "world"
     }
    ],
@@ -440,6 +440,42 @@
    "color": "#b8860b",
    "articles": [
     {
+     "title": "The search for dark matter",
+     "url": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
+     "summary": "Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is - by Aeon Video Watch on Aeon",
+     "source": "Aeon",
+     "published": "2026-12-17T11:01:00+00:00",
+     "image": "https://images.aeonmedia.co/images/450cde4a-6981-4990-90e4-75438a0a19aa/the-search-for-dark-matter-landscape-1.jpg?width=1200&quality=75&format=auto",
+     "topic": "philosophy"
+    },
+    {
+     "title": "The afterlife of certainty",
+     "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+     "summary": "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft. Two ex-members still believe they made it. Why? - by Henrick Karoliszyn Read on Aeon",
+     "source": "Aeon",
+     "published": "2026-12-17T11:00:00+00:00",
+     "image": "https://images.aeonmedia.co/images/cbf6e515-7a64-4f56-9979-28e1c3687d92/essay-gettyimages-1321525076.jpg?width=1200&quality=75&format=auto",
+     "topic": "philosophy"
+    },
+    {
+     "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
+     "url": "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
+     "summary": "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled - by Ben Lovett Read on Psyche",
+     "source": "Psyche",
+     "published": "2026-12-17T11:00:00+00:00",
+     "image": "https://images.aeonmedia.co/images/2c9d531f-354b-4887-9155-3914e12ae8d8/sz-this-marc-andre-paradis-obmzkzeza5c-unsplash.jpg?top=131&left=0&cropWidth=2512&cropHeight=1413&width=1200&quality=75&format=auto",
+     "topic": "philosophy"
+    },
+    {
+     "title": "John Wallace (1938-2026)",
+     "url": "https://dailynous.com/2026/12/16/john-wallace-1938-2026/",
+     "summary": "John Wallace, professor emeritus in the Department of Philosophy at the University of Minnesota, has died. Professor Wallace worked in philosophy of language and philosophy of […]",
+     "source": "Daily Nous",
+     "published": "2026-12-16T17:35:58+00:00",
+     "image": "https://dailynous.com/wp-content/uploads/2026/12/Wallace-John-philosophy-minnesota.jpg",
+     "topic": "philosophy"
+    },
+    {
      "title": "Plato’s ship of state",
      "url": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
      "summary": "For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar? - by Aeon Video Watch on Aeon",
@@ -449,21 +485,21 @@
      "topic": "philosophy"
     },
     {
-     "title": "How to become dirtbag rich",
-     "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
-     "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche",
-     "source": "Psyche",
-     "published": "2026-12-16T11:00:00+00:00",
-     "image": "https://images.aeonmedia.co/images/a5ff7bd7-9007-4ff1-b494-18fc8a05c32a/img_5864-2.jpg?top=425&left=0&cropWidth=3328&cropHeight=1872&width=1200&quality=75&format=auto",
-     "topic": "philosophy"
-    },
-    {
      "title": "Why catharsis isn’t the answer to anger",
      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
      "summary": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche",
      "source": "Psyche",
      "published": "2026-12-16T11:00:00+00:00",
      "image": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+     "topic": "philosophy"
+    },
+    {
+     "title": "How to become dirtbag rich",
+     "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
+     "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche",
+     "source": "Psyche",
+     "published": "2026-12-16T11:00:00+00:00",
+     "image": "https://images.aeonmedia.co/images/a5ff7bd7-9007-4ff1-b494-18fc8a05c32a/img_5864-2.jpg?top=425&left=0&cropWidth=3328&cropHeight=1872&width=1200&quality=75&format=auto",
      "topic": "philosophy"
     },
     {
@@ -528,42 +564,6 @@
      "published": "2026-12-14T13:06:21+00:00",
      "image": "https://dailynous.com/wp-content/uploads/2026/09/weekly-update-logo-2023.png",
      "topic": "philosophy"
-    },
-    {
-     "title": "Do forests feel?",
-     "url": "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious",
-     "summary": "From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science - by Aeon Video Watch on Aeon",
-     "source": "Aeon",
-     "published": "2026-12-14T11:01:00+00:00",
-     "image": "https://images.aeonmedia.co/images/f5c28046-1ff7-4907-ae9c-ec1897f976b4/do-forests-feel-landscape-1.jpg?width=1200&quality=75&format=auto",
-     "topic": "philosophy"
-    },
-    {
-     "title": "Liberal absolutism",
-     "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
-     "summary": "The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent - by Harvey Neptune Read on Aeon",
-     "source": "Aeon",
-     "published": "2026-12-14T11:00:00+00:00",
-     "image": "https://images.aeonmedia.co/images/e1f68967-2b8b-4849-8a1c-c867b8b966b1/essay-hup_hartz_louis_no_2.jpg?width=1200&quality=75&format=auto",
-     "topic": "philosophy"
-    },
-    {
-     "title": "Are bedtime sounds actually helpful for getting to sleep?",
-     "url": "https://psyche.co/ideas/are-bedtime-sounds-actually-helpful-for-getting-to-sleep",
-     "summary": "From white-noise machines to a sonic ‘pacemaker’, scientists are putting sounds to the test as sleep aids - by Sophia La Banca Read on Psyche",
-     "source": "Psyche",
-     "published": "2026-12-14T11:00:00+00:00",
-     "image": "https://images.aeonmedia.co/images/0a45820a-f98a-4952-8a41-88f1214fe034/sz-iwin-b_s9am2o4mm-unsplash.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-     "topic": "philosophy"
-    },
-    {
-     "title": "A Tenured Trans Philosopher Resigns",
-     "url": "https://dailynous.com/2026/12/11/a-tenured-trans-philosopher-resigns/",
-     "summary": "Gwendolyn Marshall yesterday submitted her letter of resignation from her position as associate professor of philosophy (with tenure) at Florida International University. Marshall specializes in […]",
-     "source": "Daily Nous",
-     "published": "2026-12-11T22:41:53+00:00",
-     "image": "https://dailynous.com/wp-content/uploads/2026/12/florida-flag-anti-trans-1024x683.png",
-     "topic": "philosophy"
     }
    ],
    "sources": [
@@ -599,6 +599,33 @@
    "icon": "💞",
    "color": "#e0457b",
    "articles": [
+    {
+     "title": "She had already decided to die. Then she fell in love",
+     "url": "https://www.theguardian.com/society/2026/dec/17/medical-assistance-dying-love-story",
+     "summary": "April Hubbard had been planning her assisted death for months when she met Jeff. They discussed their final moments together … but what would happen if she lived? Seven weeks before April Hubbard planned to die, she fell in love. She had already received permission from Canadian authorities to end her life and had even held her own “living funeral”.",
+     "source": "The Guardian",
+     "published": "2026-12-17T11:00:40+00:00",
+     "image": "https://i.guim.co.uk/img/media/3f4ccc198d794bdd88aae2a94578fad55d1206e1/652_0_6520_5218/master/6520.jpg?width=700&quality=85&auto=format&fit=max&s=625b3dc607cb47fc5c288f1e843f110b",
+     "topic": "relationships"
+    },
+    {
+     "title": "How Holiday Memories Evolve Over Time",
+     "url": "https://greatergood.berkeley.edu/article/item/how_holiday_memories_evolve_over_time",
+     "summary": "The roast is carved, the green beans are making their way around the table, and your brother, with a mouthful of mashed potatoes, says, “Remember the year the yams caught fire?” Of course you remember. Everybody does. The fire alarm wailing. Mom shouting in one breath, “Don’t open the door!” and “My good pan!” Grandma shooing away the smoke with a dish towel. Dad rushing over with the fire blanket and tripping over…",
+     "source": "Greater Good",
+     "published": "2026-12-16T21:28:00+00:00",
+     "image": "https://ggsc.s3.us-west-2.amazonaws.com/assets/images/holiday_memories_-_abcdef_-_0a21b39134b316e51cdc0dd96c5e6bca3c0093e9-fb_-_abcdef_-_94b15742ccdfc3b16fb1fe35872167fe8d42c35d.jpg",
+     "topic": "relationships"
+    },
+    {
+     "title": "The Weekly State of the Union, in Real Life",
+     "url": "https://www.gottman.com/blog/the-weekly-state-of-the-union-in-real-life/",
+     "summary": "Discover how to make a weekly State of the Union meeting work for your relationship with practical tips for appreciation, better communication, resolving conflict, and staying connected during busy seasons.",
+     "source": "The Gottman Institute",
+     "published": "2026-12-16T18:00:00+00:00",
+     "image": "https://www.gottman.com/wp-content/uploads/2026/12/GettyImages-2282833276.webp",
+     "topic": "relationships"
+    },
     {
      "title": "Our Favorite Parenting Books of 2026",
      "url": "https://greatergood.berkeley.edu/article/item/our_favorite_parenting_books_of_2026",
@@ -650,7 +677,7 @@
      "summary": "Explore the benefits and risks of AI in therapy and learn how clinicians can use AI ethically, protect client confidentiality, and preserve clinical judgment.",
      "source": "The Gottman Institute",
      "published": "2026-12-11T18:00:00+00:00",
-     "image": "https://www.gottman.com/wp-content/uploads/2026/12/GettyImages-2048443535.webp",
+     "image": null,
      "topic": "relationships"
     },
     {
@@ -669,15 +696,6 @@
      "source": "The Guardian",
      "published": "2026-12-10T14:00:29+00:00",
      "image": "https://i.guim.co.uk/img/media/10930fda14fea02ced37f51b1eb01cbf59eca6f7/0_0_6684_5347/master/6684.jpg?width=700&quality=85&auto=format&fit=max&s=8bca86e270d07d7280c57a22e57d3592",
-     "topic": "relationships"
-    },
-    {
-     "title": "You be the judge: should my husband stop playing the system to save money?",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/10/you-be-the-judge-should-my-husband-stop-playing-the-system-to-save-money",
-     "summary": "Marguerite thinks it’s unethical for Peter to move money about to keep childcare credits. He says she’s being self-righteous. Is his attitude a bit rich? You decide • Find out how to get a disagreement settled or become a juror There must be lots of families who need free childcare more than us, so I believe we should pay If people are legally allowed to move the goalposts to save money, then they’re going to do so",
-     "source": "The Guardian",
-     "published": "2026-12-10T08:00:23+00:00",
-     "image": "https://i.guim.co.uk/img/media/1cad16afc9745c218b2afa97ba16dc9d2b5a9757/179_115_1341_1072/master/1341.jpg?width=700&quality=85&auto=format&fit=max&s=6271d99bd93933efc4679eca60a0f833",
      "topic": "relationships"
     }
    ],
@@ -708,6 +726,15 @@
    "icon": "📈",
    "color": "#2e86de",
    "articles": [
+    {
+     "title": "They were laid off in the AI boom. But they’re still betting on tech",
+     "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
+     "summary": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that software giant Oracle would slash its workforce, the 46-year-old executive drafted farewell notes before going to bed. She worried she’d be too upset to write them if she was cut, so she decided to get ahead. A generic 6am email the next morning, 31 March, confirmed…",
+     "source": "The Guardian",
+     "published": "2026-12-16T17:00:49+00:00",
+     "image": "https://i.guim.co.uk/img/media/a91116248ad92cefa51ff5c66284c810ca203ccd/336_0_3329_2663/master/3329.jpg?width=700&quality=85&auto=format&fit=max&s=1e415a3c5234e6b2bfa0dccf481b96eb",
+     "topic": "career"
+    },
     {
      "title": "Why AI Shopping Agents Are Problematic",
      "url": "https://knowledge.wharton.upenn.edu/article/why-ai-shopping-agents-are-problematic/",
@@ -751,24 +778,6 @@
      "source": "Knowledge at Wharton",
      "published": "2026-12-11T16:42:13+00:00",
      "image": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2025/07/Jeremy-Siegel-2000x1362-1-600x500.png",
-     "topic": "career"
-    },
-    {
-     "title": "Faculty Prediction Series: AI Agents and What Comes Next in 2027",
-     "url": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/faculty-prediction-series-ai-agents-and-what-comes-next-in-2027/",
-     "summary": "Ethan Mollick, associate professor of management at the Wharton School, shares his 2027 outlook for AI agents, business, and the future of work. …",
-     "source": "Knowledge at Wharton",
-     "published": "2026-12-09T22:26:15+00:00",
-     "image": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2026/12/Ethan-Mollick_-Faculty-Predictions-2027-600x500.png",
-     "topic": "career"
-    },
-    {
-     "title": "Why Baseball Is Locked Out",
-     "url": "https://knowledge.wharton.upenn.edu/podcast/moneyball/why-baseball-is-locked-out/",
-     "summary": "Ben Lindbergh, baseball writer at 'The Ringer' and co-host of 'Effectively Wild,' breaks down the MLB lockout and the debate over a salary cap. …",
-     "source": "Knowledge at Wharton",
-     "published": "2026-12-09T22:22:18+00:00",
-     "image": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2025/08/MoneyBall_Episode-Art_K@W-Art-1300x884-1-600x500.png",
      "topic": "career"
     }
    ],
