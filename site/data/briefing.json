@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T10:47:24.390153+00:00",
+ "generated_at": "2026-12-21T12:55:57.169083+00:00",
  "highlights": [
-  "https://www.psypost.org/defending-yourself-against-false-blame-is-linked-to-healthier-marriages/",
-  "https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
-  "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-  "https://www.theguardian.com/world/2026/dec/20/the-empath-strikes-back",
-  "https://www.theguardian.com/lifeandstyle/2026/dec/20/friends-partner-shouts-at-his-kids-and-scares-mine",
+  "https://www.psypost.org/kids-in-the-60s-and-70s-had-something-modern-childhood-is-missing-and-psychology-links-it-to-resilience/",
+  "https://medicalxpress.com/news/2026-12-veterans-ptsd-faster-biological-aging.html",
+  "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+  "https://dailynous.com/2026/12/21/stanley-on-philosophy-today/",
+  "https://www.theguardian.com/commentisfree/2026/dec/21/why-we-struggle-to-let-go-emotional-hoarding-relationships-modern-mind-mental-health",
   "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/can-ai-help-solve-americas-doctor-shortage/",
   "https://www.sciencedaily.com/releases/2026/12/261216074037.htm"
  ],
@@ -17,57 +17,84 @@
    "color": "#7c5cff",
    "articles": [
     {
-     "title": "A common defensive habit is actually linked to healthier marriages, new study suggests",
-     "url": "https://www.psypost.org/defending-yourself-against-false-blame-is-linked-to-healthier-marriages/",
-     "summary": "Refusing to take the blame during marital arguments is typically viewed as a toxic, defensive habit. However, new psychology research reveals that calmly rejecting misplaced blame may actually be associated with healthier, more positive relationships.",
+     "title": "Kids in the ’60s and ’70s had something modern childhood is missing—and psychology links it to resilience",
+     "url": "https://www.psypost.org/kids-in-the-60s-and-70s-had-something-modern-childhood-is-missing-and-psychology-links-it-to-resilience/",
+     "summary": "What children in the 1960s and 1970s routinely had, things like unscheduled afternoons, independent travel, and room to handle small struggles, is linked across seven studies to stronger self-control, planning, and resilience.",
      "source": "PsyPost",
-     "published": "2026-12-20T03:00:15+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/couple.jpg",
+     "published": "2026-12-21T12:00:56+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/bicycling-kid-parent-hand.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Atypical sensory processing in adults is linked to altered brain network connectivity",
-     "url": "https://www.psypost.org/atypical-sensory-processing-in-adults-is-linked-to-altered-brain-network-connect/",
-     "summary": "Adults with elevated autistic traits often experience the sensory world differently. A new study links these atypical sensory experiences to specific variations in resting brain network connectivity, highlighting the relevance of sensory processing across the broader autism spectrum.",
+     "title": "Spiritual people tend to link abstract ideas more strongly to physical senses and movement",
+     "url": "https://www.psypost.org/spiritual-people-tend-to-link-abstract-ideas-more-strongly-to-physical-senses-and-movement/",
+     "summary": "Across four studies, spiritual people reported stronger sensory and movement links to abstract words like \"intuition\" and \"peace,\" while traditional religiosity showed no independent link once spirituality was accounted for.",
      "source": "PsyPost",
-     "published": "2026-12-20T01:00:04+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2024/07/brain-scan.jpg",
+     "published": "2026-12-21T11:00:46+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/spiritual-woman.jpg",
      "topic": "psychology"
     },
     {
-     "title": "How faith in upward mobility makes childless adults more confident about becoming parents",
-     "url": "https://www.psypost.org/how-faith-in-upward-mobility-makes-childless-adults-more-confident-about-becoming-parents/",
-     "summary": "Childless adults who believe hard work can improve socioeconomic standing report stronger intentions to have children, according to four studies in the British Journal of Psychology. This effect is largely driven by greater confidence in parenting ability.",
+     "title": "Neuroscience shows trying to brush off a swear word still leaves a mark on your brain. Humor, strangely, weakens its pull on your focus.",
+     "url": "https://www.psypost.org/neuroscience-shows-trying-to-brush-off-a-swear-word-still-leaves-a-mark-on-your-brain-humor-strangely-weakens-its-pull-on-your-focus/",
+     "summary": "Two 2026 studies show that taboo words leave a stubborn brainwave footprint even when you try to accept them calmly without judgment. When profanity is genuinely funny, though, it loses some of its power to pull your focus off track.",
      "source": "PsyPost",
-     "published": "2026-12-19T23:00:36+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2024/04/new-parents.jpg",
+     "published": "2026-12-20T23:30:16+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/profanity.jpg",
      "topic": "psychology"
     },
     {
-     "title": "What is “intergenerational trauma”? A social worker explains how one generation’s experiences can affect descendants",
-     "url": "https://www.psypost.org/what-is-intergenerational-trauma-a-social-worker-explains-how-one-generations-experiences-can-affect-descendants/",
-     "summary": "Can the effects of trauma outlive the generation that experienced it? Research on intergenerational trauma explores how family dynamics, social disruption, and potential epigenetic marks may shape descendants’ health, alongside the cultural strengths that foster resilience.",
+     "title": "Diets rich in vegetables, especially leafy greens, are linked to lower dementia risk",
+     "url": "https://www.psypost.org/diets-rich-in-vegetables-especially-leafy-greens-are-linked-to-lower-dementia-ri/",
+     "summary": "An analysis of three long-term cohorts and 13 earlier studies links higher fruit and vegetable intake to lower dementia risk, with green leafy vegetables standing out in the new cohort data.",
      "source": "PsyPost",
-     "published": "2026-12-19T21:00:31+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2025/03/sad-woman-lying-in-bed.jpg",
+     "published": "2026-12-20T21:00:36+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/vegetables.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Having a “waifu” or “husbando” is not just for single people, study of 1,605 anime fans suggests",
-     "url": "https://www.psypost.org/having-a-waifu-or-husbando-is-not-just-for-single-people-study-of-1605-anime-fans-suggests/",
-     "summary": "In a survey of 1,605 adult anime fans, nearly half reported having a \"waifu\" or \"husbando\" at similar rates among single and partnered adults. What actually separated them surprised researchers.",
+     "title": "Energy usage pattern of the brain may be changing with age, study finds",
+     "url": "https://www.psypost.org/energy-usage-pattern-of-the-brain-may-be-changing-with-age-study-finds/",
+     "summary": "A small brain imaging study suggests that the way the brain distributes its energy production looks different in older adults. Some of these age-related differences resembled a pattern of brain metabolism seen in Parkinson’s disease.",
      "source": "PsyPost",
-     "published": "2026-12-19T19:00:11+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/anime-waifu.jpg",
+     "published": "2026-12-20T19:00:25+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2025/07/brain-scans.jpg",
      "topic": "psychology"
     },
     {
-     "title": "People with more chaotic childhoods tend to exhibit more spitefulness in adulthood, especially among men",
-     "url": "https://www.psypost.org/people-with-more-chaotic-childhoods-tend-to-exhibit-more-spitefulness-in-adulthood-especially-among-men/",
-     "summary": "Adults who remember growing up in chaotic, inconsistent homes tend to report higher spitefulness, especially among men, according to new research. Recalled financial hardship, however, did not show the same link.",
+     "title": "Study suggests sleep plays a small role in the link between childhood trauma and teen distress",
+     "url": "https://www.psypost.org/how-sleep-timing-and-duration-modestly-link-childhood-trauma-to-teen-mental-heal/",
+     "summary": "Tracking more than 4,100 young teens with Fitbits, researchers found that shorter sleep, later bedtimes, and weekend schedule shifts account for a small slice of the link between childhood trauma and later emotional and behavioral symptoms.",
      "source": "PsyPost",
-     "published": "2026-12-19T17:00:49+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/spiteful-man.jpg",
+     "published": "2026-12-20T17:00:06+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2024/08/sad-girl.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "Are you emotionally hoarding? How to let go of what keeps you stuck in the past | Leanne Schubert",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/21/why-we-struggle-to-let-go-emotional-hoarding-relationships-modern-mind-mental-health",
+     "summary": "Old resentments and past betrayals can shape how we approach relationships and everyday life. Recognising what we’re holding on to can help us move forward The modern mind is a column where experts discuss mental health issues they are seeing in their work Most of us have homes full of items we struggle to throw away. Clothes we haven’t worn in years, photographs of people we no longer speak to and possessions that…",
+     "source": "The Guardian",
+     "published": "2026-12-20T14:00:10+00:00",
+     "image": "https://i.guim.co.uk/img/media/96257b31eee33ef29f188d80d2894cff58dd07c7/663_0_6627_5304/master/6627.jpg?width=700&quality=85&auto=format&fit=max&s=8fd17236cc145ba5467808672033f006",
+     "topic": "psychology"
+    },
+    {
+     "title": "Romantic partners offer only modest boost to life satisfaction, study finds",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/20/romantic-partners-life-satisfaction-study",
+     "summary": "Participants not highly satisfied with their partner are no happier than single people, shows analysis of 77,000 people Bridget Jones was wrong: single people have less reason than they think to envy those in relationships, according to a major piece of research. Having a romantic partner only offers a modest advantage in life satisfaction, and being in even an averagely “meh” relationship can leave people sadder…",
+     "source": "The Guardian",
+     "published": "2026-12-20T14:00:10+00:00",
+     "image": "https://i.guim.co.uk/img/media/47a8926dd911851304d36a789b398adbcf2fbb74/27_0_4648_3718/master/4648.jpg?width=700&quality=85&auto=format&fit=max&s=dfbc50bf324c5a09b55138bbd99942b7",
+     "topic": "psychology"
+    },
+    {
+     "title": "Proposed changes to how personality disorders are classified could change treatment options",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/personality-disorders-dsm-changes-treatment",
+     "summary": "Existing treatments for personality disorders primarily draw from research on borderline personality disorder Experts disagree on whether the proposed “dimensional model” of personality disorder diagnosis goes far enough in addressing stigma and links to trauma. While many experts agree that treatment should focus less on broad category labels and more on specific symptoms for individual patients, there is debate…",
+     "source": "The Guardian",
+     "published": "2026-12-20T12:00:09+00:00",
+     "image": "https://i.guim.co.uk/img/media/43600542990c7260c4fabe43eee57a025535f755/1920_0_5398_4320/master/5398.jpg?width=700&quality=85&auto=format&fit=max&s=e5c39ecb2db37fa78f00f9c18c47cffd",
      "topic": "psychology"
     },
     {
@@ -108,129 +135,129 @@
    "color": "#0fa3b1",
    "articles": [
     {
-     "title": "Slide two hands across the face: how experts create AI-related signs for BSL",
-     "url": "https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
-     "summary": "A team of 46 deaf scientists, educators and linguists share their process for adding 100 new terms, which included AI slop, chatbot and deepfake Inventing new signs for British Sign Language users is no easy feat, especially when you’re trying to capture fast-moving concepts such as AI slop, chatbot and machine learning. For the BSL Glossary Project, a team of 46 deaf scientists, educators and sign linguists who…",
-     "source": "The Guardian",
-     "published": "2026-12-20T08:00:03+00:00",
-     "image": "https://assets.guim.co.uk/images/eada8aa27c12fe2d5afa3a89d3fbae0d/fallback-logo.png",
+     "title": "Veterans who develop PTSD show signs of faster biological aging",
+     "url": "https://medicalxpress.com/news/2026-12-veterans-ptsd-faster-biological-aging.html",
+     "summary": "Post-traumatic stress disorder (PTSD) is a mental health condition that can develop after people are exposed to one or more traumatic events. It is characterized by recurring distressing memories, avoidance of places or stimuli associated with the traumatic events, difficulty sleeping and feeling consistently edgy or on guard.",
+     "source": "Medical Xpress",
+     "published": "2026-12-21T12:40:10+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-of-veterans-link.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Doctors could have saved my husband's life - but they let him die",
-     "url": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
-     "summary": "Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.",
+     "title": "Retreatment with PRRT viable after neuroendocrine tumor progression",
+     "url": "https://medicalxpress.com/news/2026-12-retreatment-prrt-viable-neuroendocrine-tumor.html",
+     "summary": "The majority of patients with neuroendocrine tumors (NETs) whose disease progresses after peptide receptor radionuclide therapy (PRRT) continue to express somatostatin receptors (SSTRs), suggesting they may be eligible for retreatment. The research, published in The Journal of Nuclear Medicine, also found that nearly half of patients whose disease progressed had progression visible only on SSTR-targeted PET, not on…",
+     "source": "Medical Xpress",
+     "published": "2026-12-21T12:40:06+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/retreatment-with-prrt.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "PSMA PET/CT associated with improved long-term outcomes in prostate cancer patients",
+     "url": "https://medicalxpress.com/news/2026-12-psma-petct-term-outcomes-prostate.html",
+     "summary": "The use of prostate-specific membrane antigen (PSMA) PET/CT in the primary staging of prostate cancer is associated with a longer time to biochemical recurrence, longer cancer-specific survival and longer overall survival, according to new research published in The Journal of Nuclear Medicine.",
+     "source": "Medical Xpress",
+     "published": "2026-12-21T12:20:06+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/male-patient-3.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Faster transfusions could save thousands of crash victims. Drones and refrigerated cars are helping",
+     "url": "https://medicalxpress.com/news/2026-12-faster-transfusions-thousands-victims-drones.html",
+     "summary": "Wide awake but unable to move, Ronny Doll was rapidly losing blood after the bucket truck he was riding in between tree-trimming jobs veered off a Kansas highway, struck a sign and flipped over—the roof crushing his pelvis.",
+     "source": "Medical Xpress",
+     "published": "2026-12-21T12:00:10+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/roadside-blood-deliver.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Most in U.S. don't know children need 2 MMR doses for full protection",
+     "url": "https://medicalxpress.com/news/2026-12-dont-children-mmr-doses-full.html",
+     "summary": "Measles cases are sweeping across the United States this year. As of Dec. 10, 2026, nearly 8,000 U.S. cases have been reported, according to the Centers for Disease Control and Prevention (CDC). In November, the U.S. lost its measles elimination status, 26 years after the Pan American Health Organization determined measles had been \"eliminated\" here.",
+     "source": "Medical Xpress",
+     "published": "2026-12-21T12:00:03+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/most-in-us-dont-know-c.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Scientists succeed at making people temporarily 'forget' how to ride a bike",
+     "url": "https://medicalxpress.com/news/2026-12-scientists-succeed-people-temporarily-bike.html",
+     "summary": "You can go years without riding a bike and still hop on and pedal away. So how could a few minutes of practice make you worse at it? In a new study, 20 adults tried riding a bicycle with reversed steering. Turn the handlebars to the right, and the front wheel swings left.",
+     "source": "Medical Xpress",
+     "published": "2026-12-21T11:20:01+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-succeed-at.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Theatre project shines the spotlight on ageism",
+     "url": "https://www.bbc.co.uk/news/articles/cq0kk4r81jnmo?at_medium=RSS&at_campaign=rss",
+     "summary": "Project seeks people of different ages to challenge ageism in a show at Coventry’s Belgrade Theatre.",
      "source": "BBC Health",
-     "published": "2026-12-20T07:27:37+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fa1e/live/1b6d5ba0-f98e-11f1-9271-195d8410df2e.jpg",
+     "published": "2026-12-21T11:05:29+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8c1f/live/afba7b00-fd24-11f1-857b-116d6e26972c.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Turning physical activity into power for wearable health monitoring",
-     "url": "https://medicalxpress.com/news/2026-12-physical-power-wearable-health.html",
-     "summary": "What if exercising could not only improve your health but also generate the electricity needed to monitor it? Researchers led by Distinguished Professor Zong-Hong Lin at National Taiwan University's Department of Biomedical Engineering have developed a wearable sensing system that brings this idea a step closer to reality. The findings are published in Advanced Science.",
-     "source": "Medical Xpress",
-     "published": "2026-12-20T01:30:03+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/turning-physical-activ.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "Natural antibiotic tackles tuberculosis bacteria by hitting a newfound target",
-     "url": "https://medicalxpress.com/news/2026-12-natural-antibiotic-tackles-tuberculosis-bacteria.html",
-     "summary": "Tuberculosis is the deadliest bacterial infectious disease worldwide, and it is caused by mycobacteria. An international research team has discovered a promising natural antibiotic against this disease and deciphered its mechanism of action. The compound could provide a basis for the development of new drugs.",
-     "source": "Medical Xpress",
-     "published": "2026-12-19T22:00:05+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-compound-found-to.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "Barriers to health care after liver transplantation may lead to more emergency room visits and hospitalizations",
-     "url": "https://medicalxpress.com/news/2026-12-barriers-health-liver-transplantation-emergency.html",
-     "summary": "Organ transplantation often is a lifesaving and increasingly long-lasting treatment. Ensuring the best possible outcome, however, requires lifelong vigilance in the form of routine checkups and testing for signs of rejection or other potential complications.",
-     "source": "Medical Xpress",
-     "published": "2026-12-19T22:00:03+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/barriers-to-health-car-1.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "Global patient data helps AI spot rare genetic disorders more accurately",
-     "url": "https://medicalxpress.com/news/2026-12-global-patient-ai-rare-genetic.html",
-     "summary": "Artificial intelligence can assist doctors in diagnosing rare genetic diseases. However, many of the AI systems used for this purpose have so far been developed primarily using data from European or Western populations. An international research team including researchers from the University Hospital Bonn (UKB), the University of Bonn, and the University Hospital Cologne has now shown that this can compromise…",
-     "source": "Medical Xpress",
-     "published": "2026-12-19T19:00:08+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/global-patient-data-he.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "Three-state pilot study tracks in-person care after people order abortion pills online",
-     "url": "https://medicalxpress.com/news/2026-12-state-tracks-person-people-abortion.html",
-     "summary": "Today, the Guttmacher Institute released findings from a pilot study that is part of a major new research initiative, the Online Medication Abortion Study (OMAS). Published as a research letter in JAMA Network Open, the study provides insights into the in-person care-seeking behavior of 2,508 people in Florida, Indiana and Louisiana who ordered medication abortion pills online in 2023 and 2024.",
-     "source": "Medical Xpress",
-     "published": "2026-12-19T19:00:04+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/pills-1.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "'Male menopause' symptoms ignored and dismissed, say men affected",
-     "url": "https://www.bbc.co.uk/news/articles/cq1j633rpwn0o?at_medium=RSS&at_campaign=rss",
-     "summary": "Symptoms can be caused by a slow decline in testosterone but there is a lack of awareness, campaigners say.",
+     "title": "'It is possible to get out' of cocaine addiction at a young age",
+     "url": "https://www.bbc.co.uk/news/videos/cvrlgggw7wnlo?at_medium=RSS&at_campaign=rss",
+     "summary": "Callum's cocaine addiction began when he was 16 years old.",
      "source": "BBC Health",
-     "published": "2026-12-19T18:59:36+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/82fa/live/cb63fb80-fae8-11f1-a992-c729a2a68608.jpg",
+     "published": "2026-12-21T06:52:47+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0604/live/11efaec0-fad3-11f1-a72f-8fcc7bf921f8.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Scientists engineer ready-to-use T cells that recognize solid tumors in 3 distinct ways",
-     "url": "https://medicalxpress.com/news/2026-12-scientists-ready-cells-solid-tumors.html",
-     "summary": "Scientists at the UCLA Broad Stem Cell Research Center have developed an experimental, off-the-shelf T-cell therapy that can recognize cancer in three distinct ways. The approach aims to address a major challenge in treating solid tumors: Cancer cells within a single tumor can display different molecular markers, allowing some to evade targeted therapies. The study was published in the Proceedings of the National…",
-     "source": "Medical Xpress",
-     "published": "2026-12-19T16:40:01+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/t-cell.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "‘You’re getting your life back’: success stories from alcohol addiction scheme being trialled by NHS",
-     "url": "https://www.theguardian.com/society/2026/dec/19/case-studies-australia-alcohol-addiction-scheme-trial-nhs",
-     "summary": "Two Australians tell how being monitored at home rather than in rehab helped them recover • NHS to trial ‘game-changing’ treatment for alcohol dependence The UK’s NHS is going to trial a new way of treating people with alcohol addiction , based on the success of a scheme in Australia. The Guardian spoke with two people who successfully completed the scheme. Alice Hansen, 46, Hobart, Australia",
-     "source": "The Guardian",
-     "published": "2026-12-19T15:00:40+00:00",
-     "image": "https://i.guim.co.uk/img/media/5f39af842513a50cad757961586e65f62b3fbf38/630_0_4800_3840/master/4800.jpg?width=700&quality=85&auto=format&fit=max&s=86c883d800a1086a3a35e10d14d90107",
-     "topic": "medicine"
-    },
-    {
-     "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
-     "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
-     "summary": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme • You’re getting your life back’: success stories from alcohol addiction scheme Dependent drinkers in England will be offered a “game-changing” new way of treating alcohol addiction in an NHS trial where they will be remotely monitored at home instead of spending weeks in rehabilitation. The £2m study, which is…",
-     "source": "The Guardian",
-     "published": "2026-12-19T15:00:40+00:00",
-     "image": "https://i.guim.co.uk/img/media/3d23327e0603b4f489a9c39f1d3e4f038a1487ad/722_0_7217_5773/master/7217.jpg?width=700&quality=85&auto=format&fit=max&s=37477e79ab3a96238b7609468a049cfa",
-     "topic": "medicine"
-    },
-    {
-     "title": "What the Iowa lead detonation reveals about misinformation and trust in the Trump age",
-     "url": "https://www.theguardian.com/us-news/2026/dec/19/iowa-lead-bomb-analysis",
-     "summary": "The Trump administration’s politicized approach to crises fuels chaos and misinformation during critical moments With a poorly handled hantavirus outbreak, rumors of Siberian plague and the hasty detonation of lead azide in Iowa, 2026 was a year of mistrust and panic online – one that was amplified by the Trump administration’s politicized approach to crises, which will likely continue to fuel misinformation. As…",
-     "source": "The Guardian",
-     "published": "2026-12-19T13:00:36+00:00",
-     "image": "https://i.guim.co.uk/img/media/290bb1985f05376beeb389fb00052baf0db97508/0_0_1500_1200/master/1500.jpg?width=700&quality=85&auto=format&fit=max&s=4932846d8ced034a4dc7d9fa31d19822",
-     "topic": "medicine"
-    },
-    {
-     "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
-     "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
-     "summary": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
+     "title": "Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet",
+     "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
+     "summary": "The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.",
      "source": "BBC Health",
-     "published": "2026-12-19T10:21:20+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/018d/live/a172abe0-fb48-11f1-857b-116d6e26972c.jpg",
+     "published": "2026-12-21T06:31:12+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6ed4/live/0687ac70-fd28-11f1-83aa-1be806eb3ef7.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Family of boy, 12, who died after cardiac arrests say they were 'let down at every point'",
-     "url": "https://www.bbc.co.uk/news/articles/crq5v5ddgn7wo?at_medium=RSS&at_campaign=rss",
-     "summary": "Harrison Angell-Chapman suffered multiple cardiac arrests days after going to his GP.",
+     "title": "China confirms first Mers virus cases since 2015, including one death",
+     "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+     "summary": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said. The cases – confirmed in Urumqi, the capital of China’s arid north-western Xinjiang region – were the first reported in China since 2015, the WHO said.",
+     "source": "The Guardian",
+     "published": "2026-12-21T05:58:56+00:00",
+     "image": "https://i.guim.co.uk/img/media/aba06df90c757a621a501edd11398f061f98d0a4/106_0_1969_1576/master/1969.jpg?width=700&quality=85&auto=format&fit=max&s=8e8cd9cc27f66677898e15acfcf79fc4",
+     "topic": "medicine"
+    },
+    {
+     "title": "China detains 60 people in diseased pork scandal",
+     "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+     "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
      "source": "BBC Health",
-     "published": "2026-12-19T07:14:08+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3659/live/35898f60-fbc6-11f1-83aa-1be806eb3ef7.png",
+     "published": "2026-12-21T05:06:46+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1017/live/1c5314f0-fcf5-11f1-ab88-6f67d407c509.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
+     "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
+     "summary": "More than 100 shortages flagged so far this year and nearly one in 10 are said to pose a high risk to patient safety Shortages of medicines have become an everyday occurrence in England and are putting some patients at serious risk of harm, according to official figures that reveal how often crucial medical supplies run dry. Health authorities have flagged more than 100 shortages so far this year, with formal alerts…",
+     "source": "The Guardian",
+     "published": "2026-12-21T05:01:25+00:00",
+     "image": "https://i.guim.co.uk/img/media/64d4a87e2d63f5bc4ea3d3926225dfdd6130bdf7/324_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=8cb8a30f7c7d3abcf45d447e98af2ada",
+     "topic": "medicine"
+    },
+    {
+     "title": "Cocaine addiction recovery like 'wakening from the dead'",
+     "url": "https://www.bbc.co.uk/news/articles/cm9300d9gdjqo?at_medium=RSS&at_campaign=rss",
+     "summary": "Callum Whoriskey, who started drinking and taking drugs from the age of 15, shares his journey by posting videos on TikTok.",
+     "source": "BBC Health",
+     "published": "2026-12-21T00:00:06+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/87ae/live/45ce8130-fa38-11f1-9bf3-3358e77b22d3.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Slow Horses actor calls for better dementia support",
+     "url": "https://www.bbc.co.uk/news/videos/cw23jj3kxyd9o?at_medium=RSS&at_campaign=rss",
+     "summary": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
+     "source": "BBC Health",
+     "published": "2026-12-20T22:37:03+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fef4/live/3eec6b30-fad7-11f1-b462-6bbda1ac84cb.jpg",
      "topic": "medicine"
     }
    ],
@@ -268,129 +295,129 @@
    "color": "#e4572e",
    "articles": [
     {
-     "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
-     "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-     "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu The former leader had been expected in person at the rally but didn’t attend in the end. Instead he appeared on a video live-stream from what appeared to be a nearby location to the Kaplan street rally. He continued his argument that the vote had been “stolen”, and again called for protests to continue until…",
-     "source": "The Guardian",
-     "published": "2026-12-20T10:33:55+00:00",
-     "image": "https://i.guim.co.uk/img/media/202b341a9a412a4f66b9f06855986cf44aae0e6d/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=d36cce7292614a73319bf18e29d8bd5e",
-     "topic": "world"
-    },
-    {
-     "title": "Huge storm threatening Christmas travels in US East Coast: What to know",
-     "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
-     "summary": "Severe weather is sweeping across the United States, with the risk of travel disruptions over the holiday period.",
-     "source": "Al Jazeera",
-     "published": "2026-12-20T10:05:09+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/03/AP26081489324932-1774206001.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "War and poverty put pregnant women’s lives at risk in Yemen",
-     "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
-     "summary": "As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.",
-     "source": "Al Jazeera",
-     "published": "2026-12-20T10:01:03+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ac518f3d9326-1791301875.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "‘It’s booming’: coach travel to step into its own this Christmas as rail services grind to a halt",
-     "url": "https://www.theguardian.com/travel/2026/dec/20/its-booming-coach-travel-to-step-into-its-own-this-christmas-as-rail-services-grind-to-a-halt",
-     "summary": "‘Cinderella’ mode of transport attracting new operators and routes in Great Britain as travellers lured by cheapness, comfort and convenience Come Christmas, there is one mode of transport that sparkles – and it’s not the sleigh. As trains stop for engineering work across Britain’s railways, it is the season for the perennial Cinderella service, the coach, to step up. Coach travel will be the only long-distance…",
-     "source": "The Guardian",
-     "published": "2026-12-20T10:00:03+00:00",
-     "image": "https://i.guim.co.uk/img/media/2a8b1960f19bced167b87df89d8274a24de2afb8/1025_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=2c64aa420d47bf1849ef6dfa98fa832e",
-     "topic": "world"
-    },
-    {
-     "title": "Senior police withdraw claim Charity Commission referred more than 100 people to Prevent",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/20/senior-police-withdraw-claim-charity-commission-prevent-referrals",
-     "summary": "NPCC expresses regret for ‘data classification’ mistake amid growing scrutiny of alleged bias in referral rates Senior police have withdrawn claims that the Charity Commission referred scores of people to the UK’s anti-radicalisation programme. The National Police Chiefs’ Council (NPCC) said earlier this month that 126 individuals had been referred to Prevent by the charities watchdog.",
-     "source": "The Guardian",
-     "published": "2026-12-20T10:00:02+00:00",
-     "image": "https://i.guim.co.uk/img/media/da874f38adf4bccdc2c317fe890f4bddce6e6854/304_0_7474_5979/master/7474.jpg?width=700&quality=85&auto=format&fit=max&s=26e232fefe9b62671ecf85d6935eea24",
-     "topic": "world"
-    },
-    {
-     "title": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
-     "url": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
-     "summary": "Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.",
-     "source": "Al Jazeera",
-     "published": "2026-12-20T09:38:58+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/s2-copy-1797751087.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "Iran bans sale of GTA 6 over violence and nudity",
-     "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-     "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+     "title": "European investigators to help Serbia establish cause of deadly explosion",
+     "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+     "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
      "source": "BBC World",
-     "published": "2026-12-20T09:37:08+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
+     "published": "2026-12-21T12:51:24+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
      "topic": "world"
     },
     {
-     "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-     "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-     "summary": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
-     "source": "Al Jazeera",
-     "published": "2026-12-20T09:24:33+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091644Z_863798629_RC264PAES8MB_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797754792.jpg?resize=1920%2C1319",
-     "topic": "world"
-    },
-    {
-     "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-     "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+     "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+     "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+     "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
      "source": "BBC World",
-     "published": "2026-12-20T09:24:29+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
+     "published": "2026-12-21T12:47:35+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1b4a/live/4f769350-fd2e-11f1-bbf3-2f61110603a9.jpg",
      "topic": "world"
     },
     {
-     "title": "Belgian students protest police brutality and tuition fees",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
-     "summary": "Belgian students protest police brutality and tuition fees",
+     "title": "US braces for storm that could bring Christmas travel disruption",
+     "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+     "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+     "source": "BBC World",
+     "published": "2026-12-21T12:46:25+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
+     "topic": "world"
+    },
+    {
+     "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+     "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+     "source": "BBC World",
+     "published": "2026-12-21T12:40:14+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+     "topic": "world"
+    },
+    {
+     "title": "Markets shrug off US export control legislation on chip sales to China – business live",
+     "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+     "summary": "Rolling coverage of the latest economic and financial news UK retailers are worried that January will be tough, as households struggle amid the cost of lving squeeze. The latest poll of the sector from the CBI shows that retail sales volumes fell over the last year, following a rebound in November.",
+     "source": "The Guardian",
+     "published": "2026-12-21T12:37:51+00:00",
+     "image": "https://i.guim.co.uk/img/media/be56cbe7dd0dc3eeb3dc2111b1eb8e61d58092f5/125_0_4625_3700/master/4625.jpg?width=700&quality=85&auto=format&fit=max&s=898e38568c63ff69c1fb6a87d2e6d0fb",
+     "topic": "world"
+    },
+    {
+     "title": "Life sentence would be justified for Philip Young who drugged and raped wife, prosecutor tells court – latest updates",
+     "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
+     "summary": "Young, a former Conservative councillor, facing sentencing as well as five other men who abused her at the couple’s Wiltshire home Opening the case against Philip Young, Sarah Jones KC, prosecuting, told Winchester Crown court: Outwardly to his wife, his children, to her family and their friends, Philip Young presented himself as the perfect husband, father, businessman and host. No one in their circle had any…",
+     "source": "The Guardian",
+     "published": "2026-12-21T12:34:50+00:00",
+     "image": "https://i.guim.co.uk/img/media/a5b81dcd19155a539ac0008674064e9a8d873f07/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=f6e6db9e2393a810367ff8848fb2b7f4",
+     "topic": "world"
+    },
+    {
+     "title": "‘He betrayed and violated me,’ says Joanne Young, who was drugged and raped by her husband and strangers",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/21/joanne-young-court-hearing-drugged-raped-by-husband-philip-young",
+     "summary": "Court where Philip Young is to be sentenced hears that his then wife had an unviable pregnancy as a result of the abuse A woman who was drugged and raped by her husband and strangers he had invited to their family home has said she “will never be the same again” as it emerged she had an unviable pregnancy as a result of the abuse. Philip Young, 50, advertised his then wife, Joanne Young, on dating and swinging…",
+     "source": "The Guardian",
+     "published": "2026-12-21T12:31:28+00:00",
+     "image": "https://i.guim.co.uk/img/media/0e629e3da90acb9705476f774cac4fb7ac781ba0/116_0_1587_1270/master/1587.jpg?width=700&quality=85&auto=format&fit=max&s=477b19d27fd04099c3edd0097f727212",
+     "topic": "world"
+    },
+    {
+     "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+     "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
+     "summary": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons.",
+     "source": "BBC World",
+     "published": "2026-12-21T12:31:25+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/92af/live/f0b88850-fd37-11f1-bbf3-2f61110603a9.jpg",
+     "topic": "world"
+    },
+    {
+     "title": "King ‘fantastic’, says Rayner, as No 10 plays down rift with Palace over Lords reform – UK politics live",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
+     "summary": "Housing secretary says Andy Burnham is ‘very upset’ about briefing against Charles said to come from a ‘senior government source’ More in Common has published some extensive polling on Andy Burnham’s 10-year plan. There are findings in the research that are positive for Buckingham Palace and for No 10 in relation to the row over House of Lords, although overall the results may lead Downing Street to wonder whether…",
+     "source": "The Guardian",
+     "published": "2026-12-21T12:17:12+00:00",
+     "image": "https://i.guim.co.uk/img/media/dc22c000a4f21f5b3a34886087925a3e9b3f0eaf/2749_31_2439_1951/master/2439.jpg?width=700&quality=85&auto=format&fit=max&s=5f10e2913905c77b573244737d252b86",
+     "topic": "world"
+    },
+    {
+     "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+     "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+     "summary": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
+     "source": "BBC World",
+     "published": "2026-12-21T12:15:31+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2462/live/36c9ec60-fd2b-11f1-92be-130b135e015a.jpg",
+     "topic": "world"
+    },
+    {
+     "title": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss",
+     "summary": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
      "source": "Al Jazeera",
-     "published": "2026-12-20T09:20:18+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/belgium-protests-horizontal-thumb-1797758342.jpg?resize=1920%2C1080&quality=80",
+     "published": "2026-12-21T12:13:02+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/VP-horizontal-thumb-1797855135.jpg?resize=1920%2C1080&quality=80",
      "topic": "world"
     },
     {
-     "title": "Wawrinka bids farewell to tennis in doubles exhibition with Federer",
-     "url": "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss",
-     "summary": "The Swiss pair teamed up to play Andy Murray and Gael Monfils to raise money for charity.",
+     "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+     "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+     "summary": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
      "source": "Al Jazeera",
-     "published": "2026-12-20T09:18:24+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b277c10ba8b-1797749776.jpg?resize=1920%2C1440",
+     "published": "2026-12-21T12:12:28+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-03-14T215053Z_1018645171_RC2L4KA3QO75_RTRMADP_3_NORTHKOREA-MISSILES-1797849416.jpg?resize=1920%2C1440",
      "topic": "world"
     },
     {
-     "title": "‘They should be muzzled’: the celebrity craze for £40,000 trained attack dogs",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/20/they-should-be-muzzled-the-celebrity-craze-for-40000-trained-attack-dogs",
-     "summary": "Demand grows among wealthy for protection animals, raising fears for safety of smaller pets Maud, a two-year-old jack russell, was being taken for her daily walk down Kensington High Street when she was “ripped apart” by a giant, jet-black cane corso. “This huge dog dragged his walker off the lead and clamped his jaws around my dog, and his jaws are the size of my dog,” said the writer Tom Parker Bowles of the…",
-     "source": "The Guardian",
-     "published": "2026-12-20T09:00:01+00:00",
-     "image": "https://i.guim.co.uk/img/media/549007ee6276d73715166b93ec3d395b0252e900/500_0_5003_4003/master/5003.jpg?width=700&quality=85&auto=format&fit=max&s=156bccf943c82ab2c8c46ffd2018b127",
+     "title": "French FM enters Gaza, calls on Israel to lift blockade",
+     "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+     "summary": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
+     "source": "Al Jazeera",
+     "published": "2026-12-21T12:12:28+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b28f37b3126-1797845883.jpg?resize=1920%2C1440",
      "topic": "world"
     },
     {
-     "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
-     "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
-     "summary": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on Sunday at a cabinet meeting, during which he also urged…",
-     "source": "The Guardian",
-     "published": "2026-12-20T08:58:49+00:00",
-     "image": "https://i.guim.co.uk/img/media/162e6620601acd2ad087a90f27b31c03c147c733/254_0_2368_1894/master/2368.jpg?width=700&quality=85&auto=format&fit=max&s=b6b6a31cd0fa68bcdb2666941dec24d4",
-     "topic": "world"
-    },
-    {
-     "title": "‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies",
-     "summary": "How much a traveller is refunded, if at all, varies – even between operators on the same route – but change is afoot Tom Davison* frequently travels by train between Sheffield and London. If his train is delayed by 20 minutes, he sometimes gets compensation, but on other occasions he doesn’t. It depends which operator is running the service. If Davison takes a train operated by East Midlands Railway (EMR) or…",
-     "source": "The Guardian",
-     "published": "2026-12-20T07:00:03+00:00",
-     "image": "https://i.guim.co.uk/img/media/4677f07b7d2142f63297aa80be64a50e0ff8ea70/613_0_4118_3295/master/4118.jpg?width=700&quality=85&auto=format&fit=max&s=41a83b5fdd4261088f6c80ef52e53daf",
+     "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+     "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+     "summary": "The government orders an investigation into the death of a protester as Hezbollah talks down fears of sectarian strife.",
+     "source": "Al Jazeera",
+     "published": "2026-12-21T11:59:08+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b290891-1797851281.jpg?resize=1920%2C1440",
      "topic": "world"
     }
    ],
@@ -421,6 +448,60 @@
    "icon": "🏛️",
    "color": "#b8860b",
    "articles": [
+    {
+     "title": "Stanley on Philosophy Today",
+     "url": "https://dailynous.com/2026/12/21/stanley-on-philosophy-today/",
+     "summary": "Jason Stanley (Toronto), interviewed by Clifford Sosis (Coastal Carolina) at What Is It Like to Be a Philosopher? , discusses his life, his education, his […]",
+     "source": "Daily Nous",
+     "published": "2026-12-21T11:30:00+00:00",
+     "image": "https://dailynous.com/wp-content/uploads/2026/12/stanley-AI-analytic-philosophers.png",
+     "topic": "philosophy"
+    },
+    {
+     "title": "Lost and found",
+     "url": "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp",
+     "summary": "Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar - by Aeon Video Watch on Aeon",
+     "source": "Aeon",
+     "published": "2026-12-21T11:01:00+00:00",
+     "image": "https://images.aeonmedia.co/images/adb640c9-6e3c-4239-b7fb-70c3780555da/lost-and-found-landscape-1.jpg?width=1200&quality=75&format=auto",
+     "topic": "philosophy"
+    },
+    {
+     "title": "The hominin in the mirror",
+     "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+     "summary": "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’ - by Peter Sahlins Read on Aeon",
+     "source": "Aeon",
+     "published": "2026-12-21T11:00:00+00:00",
+     "image": "https://images.aeonmedia.co/images/feb1a67f-d9e0-4577-b031-ba920abf738e/essay-gettyimages-1294965815.jpg?width=1200&quality=75&format=auto",
+     "topic": "philosophy"
+    },
+    {
+     "title": "Afterimages",
+     "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+     "summary": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
+     "source": "Psyche",
+     "published": "2026-12-21T11:00:00+00:00",
+     "image": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
+     "topic": "philosophy"
+    },
+    {
+     "title": "Still attached",
+     "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+     "summary": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
+     "source": "Psyche",
+     "published": "2026-12-21T11:00:00+00:00",
+     "image": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
+     "topic": "philosophy"
+    },
+    {
+     "title": "Online Philosophy Resources Weekly Update",
+     "url": "https://dailynous.com/2026/12/21/online-philosophy-resources-weekly-update-453/",
+     "summary": "New and revised entries at online philosophy resources, new reviews of philosophy books, new podcast episodes, recently published open access philosophy books, and more… . […]",
+     "source": "Daily Nous",
+     "published": "2026-12-21T10:30:00+00:00",
+     "image": "https://dailynous.com/wp-content/uploads/2026/09/weekly-update-logo-2023.png",
+     "topic": "philosophy"
+    },
     {
      "title": "The empath strikes back",
      "url": "https://www.theguardian.com/world/2026/dec/20/the-empath-strikes-back",
@@ -492,60 +573,6 @@
      "published": "2026-12-17T14:25:40+00:00",
      "image": "https://dailynous.com/wp-content/uploads/2026/12/leibniz-online-searchable-1024x774.jpg",
      "topic": "philosophy"
-    },
-    {
-     "title": "The search for dark matter",
-     "url": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
-     "summary": "Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is - by Aeon Video Watch on Aeon",
-     "source": "Aeon",
-     "published": "2026-12-17T11:01:00+00:00",
-     "image": "https://images.aeonmedia.co/images/450cde4a-6981-4990-90e4-75438a0a19aa/the-search-for-dark-matter-landscape-1.jpg?width=1200&quality=75&format=auto",
-     "topic": "philosophy"
-    },
-    {
-     "title": "The afterlife of certainty",
-     "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
-     "summary": "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft. Two ex-members still believe they made it. Why? - by Henrick Karoliszyn Read on Aeon",
-     "source": "Aeon",
-     "published": "2026-12-17T11:00:00+00:00",
-     "image": "https://images.aeonmedia.co/images/cbf6e515-7a64-4f56-9979-28e1c3687d92/essay-gettyimages-1321525076.jpg?width=1200&quality=75&format=auto",
-     "topic": "philosophy"
-    },
-    {
-     "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
-     "url": "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
-     "summary": "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled - by Ben Lovett Read on Psyche",
-     "source": "Psyche",
-     "published": "2026-12-17T11:00:00+00:00",
-     "image": "https://images.aeonmedia.co/images/2c9d531f-354b-4887-9155-3914e12ae8d8/sz-this-marc-andre-paradis-obmzkzeza5c-unsplash.jpg?top=131&left=0&cropWidth=2512&cropHeight=1413&width=1200&quality=75&format=auto",
-     "topic": "philosophy"
-    },
-    {
-     "title": "John Wallace (1938-2026)",
-     "url": "https://dailynous.com/2026/12/16/john-wallace-1938-2026/",
-     "summary": "John Wallace, professor emeritus in the Department of Philosophy at the University of Minnesota, has died. Professor Wallace worked in philosophy of language and philosophy of […]",
-     "source": "Daily Nous",
-     "published": "2026-12-16T17:35:58+00:00",
-     "image": "https://dailynous.com/wp-content/uploads/2026/12/Wallace-John-philosophy-minnesota.jpg",
-     "topic": "philosophy"
-    },
-    {
-     "title": "Plato’s ship of state",
-     "url": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
-     "summary": "For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar? - by Aeon Video Watch on Aeon",
-     "source": "Aeon",
-     "published": "2026-12-16T11:01:00+00:00",
-     "image": "https://images.aeonmedia.co/images/616e35fa-bb7d-4a22-8e27-e7254899a16d/platos-ship-of-state-landscape-1.jpg?width=1200&quality=75&format=auto",
-     "topic": "philosophy"
-    },
-    {
-     "title": "How to become dirtbag rich",
-     "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
-     "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche",
-     "source": "Psyche",
-     "published": "2026-12-16T11:00:00+00:00",
-     "image": "https://images.aeonmedia.co/images/a5ff7bd7-9007-4ff1-b494-18fc8a05c32a/img_5864-2.jpg?top=425&left=0&cropWidth=3328&cropHeight=1872&width=1200&quality=75&format=auto",
-     "topic": "philosophy"
     }
    ],
    "sources": [
@@ -582,6 +609,33 @@
    "color": "#e0457b",
    "articles": [
     {
+     "title": "Are you emotionally hoarding? How to let go of what keeps you stuck in the past | Leanne Schubert",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/21/why-we-struggle-to-let-go-emotional-hoarding-relationships-modern-mind-mental-health",
+     "summary": "Old resentments and past betrayals can shape how we approach relationships and everyday life. Recognising what we’re holding on to can help us move forward The modern mind is a column where experts discuss mental health issues they are seeing in their work Most of us have homes full of items we struggle to throw away. Clothes we haven’t worn in years, photographs of people we no longer speak to and possessions that…",
+     "source": "The Guardian",
+     "published": "2026-12-20T14:00:10+00:00",
+     "image": "https://i.guim.co.uk/img/media/96257b31eee33ef29f188d80d2894cff58dd07c7/663_0_6627_5304/master/6627.jpg?width=700&quality=85&auto=format&fit=max&s=8fd17236cc145ba5467808672033f006",
+     "topic": "relationships"
+    },
+    {
+     "title": "Romantic partners offer only modest boost to life satisfaction, study finds",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/20/romantic-partners-life-satisfaction-study",
+     "summary": "Participants not highly satisfied with their partner are no happier than single people, shows analysis of 77,000 people Bridget Jones was wrong: single people have less reason than they think to envy those in relationships, according to a major piece of research. Having a romantic partner only offers a modest advantage in life satisfaction, and being in even an averagely “meh” relationship can leave people sadder…",
+     "source": "The Guardian",
+     "published": "2026-12-20T14:00:10+00:00",
+     "image": "https://i.guim.co.uk/img/media/47a8926dd911851304d36a789b398adbcf2fbb74/27_0_4648_3718/master/4648.jpg?width=700&quality=85&auto=format&fit=max&s=dfbc50bf324c5a09b55138bbd99942b7",
+     "topic": "relationships"
+    },
+    {
+     "title": "This is how we do it: ‘Since having sex with other people, there’s more joy in our marriage’",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/20/this-is-how-we-do-it-sex-with-other-people-more-joy-in-marriage",
+     "summary": "Erik’s constant demands for sex prompted Eva to suggest opening up their relationship. The results were surprising • How do you do it? Share the story of your sex life, anonymously A touch, a hug or even a text message can be more arousing than penetration",
+     "source": "The Guardian",
+     "published": "2026-12-20T11:00:04+00:00",
+     "image": "https://i.guim.co.uk/img/media/def2ad9e1504134377c96307364526dc40cc6c0b/0_0_2000_1600/master/2000.jpg?width=700&quality=85&auto=format&fit=max&s=dbeead801adf619f182a1a535a338a4e",
+     "topic": "relationships"
+    },
+    {
      "title": "I’m worried about my friend’s partner – he shouts at his kids and it scares mine | Ask Annalisa Barbieri",
      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/20/friends-partner-shouts-at-his-kids-and-scares-mine",
      "summary": "This behaviour sounds abusive, so you must tread carefully, but there are strategies you can try and helplines you can access for further advice Since becoming a mum, I have made friends with a lovely woman who lives close by. Our kids get on well and over the past few years we’ve become quite close. A while ago her partner changed jobs and is around more often when we socialise . I hate the way he shouts at their…",
@@ -615,33 +669,6 @@
      "source": "Greater Good",
      "published": "2026-12-17T15:50:00+00:00",
      "image": "https://ggsc.s3.us-west-2.amazonaws.com/assets/images/theres_more_to_flourishing_than_happiness_-_abcdef_-_0a21b39134b316e51cdc0dd96c5e6bca3c0093e9-fb_-_abcdef_-_94b15742ccdfc3b16fb1fe35872167fe8d42c35d.jpg",
-     "topic": "relationships"
-    },
-    {
-     "title": "Share your experiences of being single",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/17/share-your-experiences-of-being-single",
-     "summary": "We want to hear from people who are single about how they feel about their lives A new study suggests that although people in romantic relationships tend to be slightly happier than single people, many are not. The report’s findings raise questions about how much having a partner contributes to happiness, and whether being single can be just as fulfilling. We would like to hear from people who are single, whether by…",
-     "source": "The Guardian",
-     "published": "2026-12-17T13:34:04+00:00",
-     "image": "https://i.guim.co.uk/img/media/9258f4fdcd9a6b16c18c1d7a43779e271ff25f7b/546_0_4390_3512/master/4390.jpg?width=700&quality=85&auto=format&fit=max&s=f6172a53eeba54553ec3a9243f0deee9",
-     "topic": "relationships"
-    },
-    {
-     "title": "The gift that changed me: the 2-metre pole that showed my boyfriend cared",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/17/the-gift-that-changed-me-the-2-metre-pole-that-showed-my-boyfriend-cared",
-     "summary": "His presents were often so practical that at first I felt a bit underwhelmed. It was only when each one made my life much better that I realised how thoughtful and observant he was Neil and I hadn’t been dating for long when he told me he had another gift for me. The first thing he had ever given me was a beautiful silk scarf from Italy, so I was excited to see what this second present might be. We were in the…",
-     "source": "The Guardian",
-     "published": "2026-12-17T12:22:27+00:00",
-     "image": "https://i.guim.co.uk/img/media/29f6b23131918ace96b94adeaf434fb57d38951b/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=1f95f9c86ba84baf26f0f1a25630bc42",
-     "topic": "relationships"
-    },
-    {
-     "title": "She had already decided to die. Then she fell in love",
-     "url": "https://www.theguardian.com/society/2026/dec/17/medical-assistance-dying-love-story",
-     "summary": "April Hubbard had been planning her assisted death for months when she met Jeff. They discussed their final moments together … but what would happen if she lived? Seven weeks before April Hubbard planned to die, she fell in love. She had already received permission from Canadian authorities to end her life and had even held her own “living funeral”.",
-     "source": "The Guardian",
-     "published": "2026-12-17T11:00:40+00:00",
-     "image": "https://i.guim.co.uk/img/media/3f4ccc198d794bdd88aae2a94578fad55d1206e1/652_0_6520_5218/master/6520.jpg?width=700&quality=85&auto=format&fit=max&s=625b3dc607cb47fc5c288f1e843f110b",
      "topic": "relationships"
     },
     {
