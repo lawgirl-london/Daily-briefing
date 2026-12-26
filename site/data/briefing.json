@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-25T12:10:07.858190+00:00",
+ "generated_at": "2026-12-26T11:38:59.250722+00:00",
  "highlights": [
-  "https://www.theguardian.com/commentisfree/2026/dec/25/christmas-compulsory-cheer-science-forced-smile-festive-spirit",
-  "https://medicalxpress.com/news/2026-12-china-lab-mers-cases.html",
-  "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-  "https://dailynous.com/2026/12/24/mini-heap-744/",
-  "https://www.gottman.com/blog/what-if-we-focused-on-pleasure-instead-of-desire/",
-  "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
-  "https://www.sciencedaily.com/releases/2026/12/261220024136.htm"
+  "https://www.psypost.org/high-self-esteem-may-offset-jealousy-in-low-power-men-but-psychology-research-points-to-a-catch-for-their-partners/",
+  "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+  "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+  "https://www.theguardian.com/world/2026/dec/25/feelings-of-empathy-may-be-vital-but-they-are-not-necessarily-rational",
+  "https://www.theguardian.com/lifeandstyle/2026/dec/26/blind-date-becca-ben",
+  "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
+  "https://www.sciencedaily.com/releases/2026/12/261214215235.htm"
  ],
  "topics": [
   {
@@ -17,66 +17,66 @@
    "color": "#7c5cff",
    "articles": [
     {
+     "title": "High self-esteem may offset jealousy in low-power men, but psychology research points to a catch for their partners",
+     "url": "https://www.psypost.org/high-self-esteem-may-offset-jealousy-in-low-power-men-but-psychology-research-points-to-a-catch-for-their-partners/",
+     "summary": "Men who feel both influential and confident in their relationships tend to worry less about rivals, yet a new study of 287 couples finds their female partners report the highest levels of jealous suspicion.",
+     "source": "PsyPost",
+     "published": "2026-12-26T11:00:00+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/Jealous-girlfriend-suspecting-secret-texting-on-boyfriends-phone-at-home.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "IQ scores started falling earlier than thought, but a surge in high school attendance hid the decline, study finds",
+     "url": "https://www.psypost.org/rising-high-school-attendance-temporarily-masked-an-earlier-decline-in-iq-scores/",
+     "summary": "A massive study of nearly 580,000 Norwegian men finds that IQ scores began declining earlier among higher-income groups, while surging high school attendance temporarily hid that drop among lower-income peers.",
+     "source": "PsyPost",
+     "published": "2026-12-25T21:00:55+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2024/12/iq-brain-intelligence.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "Sex matters more, not less, to wives’ happiness when they do most of the housework, study finds",
+     "url": "https://www.psypost.org/sex-matters-more-not-less-to-wives-happiness-when-they-do-most-of-the-housework-study-finds/",
+     "summary": "Married people tended to be happier in years when they had more sex. But for women, that link was weaker when housework was split evenly and stronger when they did nearly all of it.",
+     "source": "PsyPost",
+     "published": "2026-12-25T19:00:15+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/asian-japanese-couple-in-bed.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "When a malfunctioning robot begs not to be reset, ancient social instincts collide with modern tech, new psychology research suggests",
+     "url": "https://www.psypost.org/when-a-malfunctioning-robot-begs-not-to-be-reset-ancient-social-instincts-collide-with-modern-tech-new-psychology-research-suggests/",
+     "summary": "When a defective home robot needs a memory-wiping reset yet begs to stay on, ancient social instincts may misfire. New psychology research suggests people's internal thinking habits matter more to the decision than how human the robot looks.",
+     "source": "PsyPost",
+     "published": "2026-12-25T17:00:56+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/woman-shaking-hands-with-robot.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "Blood samples from long-term meditators show altered levels of three neurotransmitters",
+     "url": "https://www.psypost.org/long-term-meditators-show-distinct-neurotransmitter-profiles-in-their-blood/",
+     "summary": "A small study of experienced Vipassana meditators in Sri Lanka finds higher blood levels of GABA and dopamine, alongside lower glutamate, compared with matched non-meditators. The snapshot highlights intriguing biological associations but cannot prove causation.",
+     "source": "PsyPost",
+     "published": "2026-12-25T15:00:35+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2024/07/meditating-woman.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "Real-time dopamine measurements in awake patients challenge how scientists think the brain tracks time",
+     "url": "https://www.psypost.org/real-time-dopamine-measurements-in-awake-patients-challenge-how-scientists-think-the-brain-tracks-time/",
+     "summary": "Whether a brief moment feels long or short may relate to split-second brain chemistry. Measuring dopamine during awake Parkinson’s surgery, a Brain study linked quick dips to overestimating time and slower shifts to steadier timing.",
+     "source": "PsyPost",
+     "published": "2026-12-25T13:00:01+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/neurotransmitters.jpg",
+     "topic": "psychology"
+    },
+    {
      "title": "Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher",
      "url": "https://www.theguardian.com/commentisfree/2026/dec/25/christmas-compulsory-cheer-science-forced-smile-festive-spirit",
      "summary": "A forced smile might lift a flagging festive spirit, but research tells us it can eventually bring out your inner Scrooge IT’S CHRISTMAS! The season of compulsory cheer, when even the most determined grinch is expected to crack a smile. For me, that means saying “cheese” for the 14th family photo and squealing “Oh, you shouldn’t have!” at the gifts people genuinely shouldn’t have. For my daughter, it means forcing a…",
      "source": "The Guardian",
      "published": "2026-12-25T12:00:52+00:00",
      "image": "https://i.guim.co.uk/img/media/6ca07d0e445041d780d5246017e6846bef8365b3/0_0_4280_3424/master/4280.jpg?width=700&quality=85&auto=format&fit=max&s=7dc5b0db8e9dd4fc8db04359da03ccca",
-     "topic": "psychology"
-    },
-    {
-     "title": "Scientists put Bluetooth beacons on pet cats and found an intriguing hormone link with their owners",
-     "url": "https://www.psypost.org/scientists-put-bluetooth-beacons-on-pet-cats-and-found-an-intriguing-hormone-link-with-their-owners/",
-     "summary": "Cats have a reputation for aloofness, but new research using urine tests and Bluetooth collars links higher feline oxytocin to calmer owners, and everyday closeness at home to higher owner energy.",
-     "source": "PsyPost",
-     "published": "2026-12-25T11:00:30+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/woman-with-cat.jpg",
-     "topic": "psychology"
-    },
-    {
-     "title": "The surprising reason “for girls” programs can make people think an activity is really for boys",
-     "url": "https://www.psypost.org/the-surprising-reason-for-girls-programs-can-make-people-think-an-activity-is-really-for-boys/",
-     "summary": "Messages highlighting gender, such as \"A girl is the champion,\" can backfire, according to research. Compared with neutral wording, gender labels lowered perceived participation and, among adults, perceived ability.",
-     "source": "PsyPost",
-     "published": "2026-12-24T21:00:53+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/woman-with-trophy.jpg",
-     "topic": "psychology"
-    },
-    {
-     "title": "Can a weekend workshop ease ADHD relationship strain? A new clinical trial suggests it takes more",
-     "url": "https://www.psypost.org/can-a-weekend-workshop-ease-adhd-relationship-strain-a-new-clinical-trial-suggests-it-takes-more/",
-     "summary": "Couples affected by ADHD gave a weekend relationship course high satisfaction ratings—yet a new clinical trial found it did no better than a waitlist at improving relationship quality, stress, anxiety, depression, or quality of life.",
-     "source": "PsyPost",
-     "published": "2026-12-24T19:00:36+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2023/09/couple-talking-on-couch-relationship-communication.jpg",
-     "topic": "psychology"
-    },
-    {
-     "title": "Dark Triad traits link to sexual urges mainly through what they share",
-     "url": "https://www.psypost.org/dark-triad-traits-link-to-sexual-urges-mainly-through-what-they-share/",
-     "summary": "Two studies of university students find a modest link between shared antagonistic personality traits and problematic sexual urges, while short-term emotional stress did not amplify the connection.",
-     "source": "PsyPost",
-     "published": "2026-12-24T17:00:28+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2025/05/angry-man-dark-personality.jpg",
-     "topic": "psychology"
-    },
-    {
-     "title": "Of five masculine norms, one stood out in women’s dating dissatisfaction",
-     "url": "https://www.psypost.org/of-five-masculine-norms-one-stood-out-in-womens-dating-dissatisfaction/",
-     "summary": "Young women who see their male partners as following certain traditional masculine norms tend to be less happy in their relationships, according to research in Sex Roles. A partner's perceived interest in casual sex stood out most strongly.",
-     "source": "PsyPost",
-     "published": "2026-12-24T15:00:27+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/upset-couple-in-bed.jpg",
-     "topic": "psychology"
-    },
-    {
-     "title": "Mindfulness may protect adolescents from compulsive short video use",
-     "url": "https://www.psypost.org/mindfulness-may-protect-adolescents-from-compulsive-short-video-use/",
-     "summary": "A six-month study of middle schoolers finds that present-moment awareness predicts lower problematic short video use later on, partly through reduced negative thinking habits. Negative biases also feed back into both mindfulness and compulsive scrolling.",
-     "source": "PsyPost",
-     "published": "2026-12-24T14:00:25+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/teen-meditating.jpg",
      "topic": "psychology"
     },
     {
@@ -171,6 +171,60 @@
    "color": "#0fa3b1",
    "articles": [
     {
+     "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+     "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+     "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+     "source": "BBC Health",
+     "published": "2026-12-26T05:23:39+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
+     "topic": "medicine"
+    },
+    {
+     "title": "Brighter night lights in the neighborhood linked to faster brain aging",
+     "url": "https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html",
+     "summary": "Our body's circadian rhythm is fine-tuned to the light and dark cycle of a 24-hour day. As the day moves from bright noon to soft dusk and then to a dark night, that rhythm prepares our body for a good night's sleep. The nights, however, are getting brighter than ever due to artificial outdoor light at night (ALAN) in urban neighborhoods.",
+     "source": "Medical Xpress",
+     "published": "2026-12-25T18:40:01+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/brighter-night-lights.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+     "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
+     "summary": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’ Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer treatment, and more than 100,000 patients were denied timely treatment in the last year, the Guardian can reveal. The NHS target is for at least 85% of patients to wait…",
+     "source": "The Guardian",
+     "published": "2026-12-25T18:06:22+00:00",
+     "image": "https://i.guim.co.uk/img/media/d014a6918a0dae17085d33af2d5696edf8a7f50e/0_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=f0f397da16504069d488af88e4b51051",
+     "topic": "medicine"
+    },
+    {
+     "title": "Disrupted TDP-43 protein interactions trigger ALS-like changes in mice",
+     "url": "https://medicalxpress.com/news/2026-12-disrupted-tdp-protein-interactions-trigger.html",
+     "summary": "Neurodegenerative conditions, disorders that cause the progressive deterioration and loss of nerve cells in the central nervous system (CNS), affect millions of people worldwide. Some of these conditions, including amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD), have been linked with abnormalities affecting a protein called TDP-43.",
+     "source": "Medical Xpress",
+     "published": "2026-12-25T15:10:01+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/disrupted-tdp-43-prote.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "CRISPR gene editing delivers years of relief from severe sickle cell crises",
+     "url": "https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html",
+     "summary": "Days spent in extreme pain become a part of life for many living with sickle cell disease. The genetic blood disorder involves an abnormal form of hemoglobin that causes red blood cells to deform into a sickle or crescent shape. These misshapen cells, which are often rigid, can block blood flow, causing recurrent, severe pain attacks, anemia and, in the long run, even progressive organ damage.",
+     "source": "Medical Xpress",
+     "published": "2026-12-25T13:00:01+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/crispr-gene-editing-de.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+     "summary": "Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who participated in a year-long exercise program spent 45% less time experiencing the abnormal heart rhythm than those receiving standard care alone. They also experienced improved cardiovascular fitness, fewer hospital admissions, and a reduced need for heart…",
+     "source": "ScienceDaily",
+     "published": "2026-12-25T12:33:38+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/health-heart-rate-cardiology.webp",
+     "topic": "medicine"
+    },
+    {
      "title": "China shares lab findings on MERS cases: WHO",
      "url": "https://medicalxpress.com/news/2026-12-china-lab-mers-cases.html",
      "summary": "China has shared laboratory findings from investigations into three human cases of Middle East respiratory syndrome (MERS), the World Health Organization said Thursday.",
@@ -198,12 +252,30 @@
      "topic": "medicine"
     },
     {
+     "title": "Ozempic may become less effective every time you stop and restart it",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+     "summary": "A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass. Even after two months of resumed consistent treatment, mice previously given the drug intermittently remained 20% heavier than those treated continuously.",
+     "source": "ScienceDaily",
+     "published": "2026-12-25T08:56:25+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/ozempic-semaglutide-injection-pens.webp",
+     "topic": "medicine"
+    },
+    {
      "title": "Ex-HGV driver makes support hub for couriers 'who keep Christmas moving'",
      "url": "https://www.bbc.co.uk/news/articles/cjqll31npxkvo?at_medium=RSS&at_campaign=rss",
      "summary": "Peter McKenna, from Preston, says the Christmas films recognise those who \"make Christmas possible\".",
      "source": "BBC Health",
      "published": "2026-12-25T07:49:44+00:00",
      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/74cd/live/639b6100-fd59-11f1-83aa-1be806eb3ef7.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "A common dietary fat may be fueling chronic itching",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
+     "summary": "A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces itch. Disrupting this pathway significantly reduced itching in mice.",
+     "source": "ScienceDaily",
+     "published": "2026-12-25T03:27:26+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/young-man-scratching-itchy-skin.webp",
      "topic": "medicine"
     },
     {
@@ -222,78 +294,6 @@
      "source": "BBC Health",
      "published": "2026-12-24T22:28:24+00:00",
      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2e59/live/7802c5b0-ffe4-11f1-857b-116d6e26972c.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "A workout could make breast milk richer in molecules that support newborn metabolism",
-     "url": "https://medicalxpress.com/news/2026-12-workout-breast-richer-molecules-newborn.html",
-     "summary": "Breastfeeding plays a crucial role in a child's nutrition early in life. Formed in the mother's mammary glands, the milk not only contains all the essential nutrients required by the infant but also carries biochemical signals that guide the immune system and regulate metabolic activity. It does so with the help of small extracellular vesicles, or sEVs (often called exosomes), which act like microscopic bubbles…",
-     "source": "Medical Xpress",
-     "published": "2026-12-24T20:20:03+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-workout-could-make-b.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "FDA authorizes 2 tests to screen urine for xylazine",
-     "url": "https://medicalxpress.com/news/2026-12-fda-authorizes-screen-urine-xylazine.html",
-     "summary": "The U.S. Food and Drug Administration has granted the first marketing authorizations for two urine-based drugs-of-abuse tests to detect the veterinary sedative xylazine.",
-     "source": "Medical Xpress",
-     "published": "2026-12-24T19:40:01+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2022/lab-tests.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
-     "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
-     "summary": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted Doctors have raised concerns over AI chatbots after research showed the models underpinning them can abandon sound medical advice, even in life-threatening situations, when patients push back on the responses. Tests on more than a dozen AI models from OpenAI, Anthropic, Google and…",
-     "source": "The Guardian",
-     "published": "2026-12-24T19:00:31+00:00",
-     "image": "https://i.guim.co.uk/img/media/16a4dc1f9dbe3c665e44e1c4f3cfd03fbd5517f5/2684_0_5600_4480/master/5600.jpg?width=700&quality=85&auto=format&fit=max&s=754455be95758b6a8bd11c1f24b139c8",
-     "topic": "medicine"
-    },
-    {
-     "title": "Nerve implant triggers urination in rats with spinal cord injuries",
-     "url": "https://medicalxpress.com/news/2026-12-nerve-implant-triggers-urination-rats.html",
-     "summary": "Researchers have developed a flexible nerve \"cuff\" that could one day help restore independent bladder and bowel function in people who have been paralyzed following a spinal cord injury.",
-     "source": "Medical Xpress",
-     "published": "2026-12-24T19:00:04+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nerve-implant-restores.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "AI chatbots abandon safe medical advice when facing patient resistance",
-     "url": "https://medicalxpress.com/news/2026-12-ai-chatbots-abandon-safe-medical.html",
-     "summary": "Only a few days into Aakash Reddy's first clinical rotation, a patient handed him a 20-page printout of a conversation with an AI chatbot. The patient did not want to take statins for his high cholesterol, and the chatbot agreed that he did not need them.",
-     "source": "Medical Xpress",
-     "published": "2026-12-24T19:00:01+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-chatbot-3.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "How to take care of your mental health",
-     "url": "https://medicalxpress.com/news/2026-12-mental-health.html",
-     "summary": "As a licensed psychologist with more than a decade of experience working with patients, I often find that people struggle to distinguish normal-range stress associated with life's challenges from a potentially serious mental illness.",
-     "source": "Medical Xpress",
-     "published": "2026-12-24T18:20:01+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/listen-to-music-outsid.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "'It's so nice to see them smile' - the staff making Christmas special for children in hospital",
-     "url": "https://www.bbc.co.uk/news/articles/c3grry28wkkzo?at_medium=RSS&at_campaign=rss",
-     "summary": "Rugby players, hospital staff and families work hard to bring Christmas cheer to children in hospital.",
-     "source": "BBC Health",
-     "published": "2026-12-24T17:34:32+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/68f5/live/78726b70-fdf7-11f1-aeca-836e7cd560a6.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
-     "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
-     "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI chatbots and provide guidance on the safest ways to use them. Dr Sarah Hughes, the chief executive of the mental health charity Mind, said vulnerable people were…",
-     "source": "The Guardian",
-     "published": "2026-12-24T17:00:28+00:00",
-     "image": "https://i.guim.co.uk/img/media/d7ecb3462c6dc2eacd6994db566e10c1bc03863d/538_0_4791_3834/master/4791.jpg?width=700&quality=85&auto=format&fit=max&s=4653656deeaac2801e5636d610a4c013",
      "topic": "medicine"
     }
    ],
@@ -331,129 +331,129 @@
    "color": "#e4572e",
    "articles": [
     {
-     "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-     "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-     "summary": "Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two people and wounded eight more as Moscow and Kyiv continue to accuse each other of violating the first in a series of 48-hour ceasefire agreements planned for the Christmas and new year period. The first of the three US-brokered ceasefires began at 11.01pm Kyiv…",
+     "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+     "summary": "At least 11 people reported injured and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and wounded at least a dozen more just an hour after a a 48-hour Christmas ceasefire endedwith Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting. The first ⁠of three ​planned holiday pauses in…",
      "source": "The Guardian",
-     "published": "2026-12-25T11:58:39+00:00",
-     "image": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=0cad9c0eff2bb8db8f765f20d3eebd60",
+     "published": "2026-12-26T11:31:04+00:00",
+     "image": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=700&quality=85&auto=format&fit=max&s=a05b12b9fc6dc241e1f092bda5a30e46",
      "topic": "world"
     },
     {
-     "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-     "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-     "summary": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
+     "title": "India’s women Gen Z protesters fighting for change",
+     "url": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
+     "summary": "As protests against India’s government continue, 101 East meets the young female leaders defying a severe crackdown.",
      "source": "Al Jazeera",
-     "published": "2026-12-25T11:32:57+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e48e189a9-1798195425.jpg?resize=1920%2C1440",
+     "published": "2026-12-26T11:30:00+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798202766.jpg?resize=1920%2C1080&quality=80",
      "topic": "world"
     },
     {
-     "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-     "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
-     "summary": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
-     "source": "Al Jazeera",
-     "published": "2026-12-25T11:17:31+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_6483-1798193449.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "Queen Camilla to miss Christmas Day church service as she recovers from flu",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu",
-     "summary": "King Charles expected to lead other members ​of the royal family at traditional service in Sandringham The queen will miss this year’s Christmas Day church service with the royal family at Sandringham as she recovers from the flu, Buckingham Palace has said. Camilla was “greatly disappointed” to be missing out on the service “but hopes to join the family for some elements of the private celebrations later in the…",
+     "title": "Water infrastructure upgrade delays holding up 67,000 new homes in England, survey finds",
+     "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
+     "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Delays to water infrastructure upgrades are holding up 67,000 new homes, a survey of homebuilders has found. The Home Builders Federation (HBF) said 90% of its members had experienced problems with water connections over the past three years.",
      "source": "The Guardian",
-     "published": "2026-12-25T10:51:45+00:00",
-     "image": "https://i.guim.co.uk/img/media/bca6d9604e6ce021f2c63d0636df7e33a7cf7dc7/492_0_4920_3936/master/4920.jpg?width=700&quality=85&auto=format&fit=max&s=0b36bd7a385e90040d29947fc9306e58",
+     "published": "2026-12-26T11:15:38+00:00",
+     "image": "https://i.guim.co.uk/img/media/1048578551343dfe2f01d20476f2e4169c594b43/0_0_3344_2677/master/3344.jpg?width=700&quality=85&auto=format&fit=max&s=130e65f353d4cee56bbbbc95d9ae1e77",
      "topic": "world"
     },
     {
-     "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-     "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-     "summary": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
-     "source": "Al Jazeera",
-     "published": "2026-12-25T10:48:41+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Photo-1.1-1798182319.jpg?resize=1920%2C1440",
+     "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+     "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+     "summary": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s immigration…",
+     "source": "The Guardian",
+     "published": "2026-12-26T11:00:21+00:00",
+     "image": "https://i.guim.co.uk/img/media/7f49fd5ca4b3b5ddc612d13f9f65c65f3cffac73/325_0_3251_2600/master/3251.jpg?width=700&quality=85&auto=format&fit=max&s=2bfda964001d97ef2cc83063644daaa9",
      "topic": "world"
     },
     {
-     "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
-     "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
-     "summary": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts.",
+     "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
+     "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
+     "summary": "Kazakh fishing communities hope the reconstruction of Kokaral Dam will help restore their livelihoods.",
      "source": "Al Jazeera",
-     "published": "2026-12-25T10:37:24+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2b90a30ca6-1798017187.jpg?resize=1920%2C1440",
+     "published": "2026-12-26T10:31:39+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Orazbai-Ospanov-the-founder-of-the-Aral-Sea-museum-next-to-a-boat-carcass-in-the-Karashalan-village-1798108898.jpg?resize=1920%2C1440",
      "topic": "world"
     },
     {
-     "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-     "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-     "summary": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
+     "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+     "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+     "summary": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
      "source": "Al Jazeera",
-     "published": "2026-12-25T10:04:12+00:00",
+     "published": "2026-12-26T10:25:09+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f9159acff-1798279513.jpg?resize=1920%2C1440",
+     "topic": "world"
+    },
+    {
+     "title": "China says US must ‘stop threatening Cuba’",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+     "summary": "China’s foreign ministry has condemned threats by the United States towards Cuba.",
+     "source": "Al Jazeera",
+     "published": "2026-12-26T10:24:52+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798280686.jpg?resize=1920%2C1080&quality=80",
+     "topic": "world"
+    },
+    {
+     "title": "Heavy rain forecast after one of UK’s warmest Christmas Days on record",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
+     "summary": "Met Office issues yellow weather warning for parts of southern Scotland on Boxing Day including risk of flooding Heavy rain is expected to follow one of the UK’s warmest Christmas Days on record, as forecasters warn of possible flooding on Boxing Day. The Met Office issued a yellow warning for rain on Saturday for parts of southern Scotland and said there could be transport disruption and flooding in some areas.",
+     "source": "The Guardian",
+     "published": "2026-12-26T10:23:41+00:00",
+     "image": "https://i.guim.co.uk/img/media/63faca6fed47153b457647be6eacf1cbd6199e25/357_21_2276_1823/master/2276.jpg?width=700&quality=85&auto=format&fit=max&s=f37cf06b30aa28da885ca4e4107e689b",
+     "topic": "world"
+    },
+    {
+     "title": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands",
+     "summary": "Designated area over glens and munros would protect ‘darkest skies in Europe that are accessible’ from light pollution It is so dark at Whiteadder reservoir on the edge of Edinburgh that is hard to see your own hands. But look into the freezing night sky, and billions of galaxies beckon. The lip of the reservoir blocks out most of the nearby city lights, revealing the Milky Way and scores of twinkling stars above.…",
+     "source": "The Guardian",
+     "published": "2026-12-26T10:00:19+00:00",
+     "image": "https://i.guim.co.uk/img/media/9b718466b35c840a1ea8831fc51d370db335ec37/0_170_5184_4146/master/5184.jpg?width=700&quality=85&auto=format&fit=max&s=f6803362428215f536e2ff5ad60dc60f",
+     "topic": "world"
+    },
+    {
+     "title": "China hopes boosting childcare will address looming demographic crisis",
+     "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+     "summary": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk On a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery rhyme, while a medic in a white coat looks on. The bright, airy daycare centre is operated by one of the city’s top maternity hospitals. It is a showcase of the…",
+     "source": "The Guardian",
+     "published": "2026-12-26T10:00:18+00:00",
+     "image": "https://i.guim.co.uk/img/media/09cab49fdf5b95c2531dc7d2c2e664d54e248a54/126_0_3780_3024/master/3780.jpg?width=700&quality=85&auto=format&fit=max&s=ceb1cb85060186c0ac3a38c1ae429eb5",
+     "topic": "world"
+    },
+    {
+     "title": "What’s happening along the Sudan-Ethiopia border?",
+     "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+     "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
+     "source": "Al Jazeera",
+     "published": "2026-12-26T09:48:32+00:00",
      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZE364__v1__HighRes__SudanEthiopiaConflict-1798187194.jpg?resize=1920%2C1440",
      "topic": "world"
     },
     {
-     "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-     "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-     "source": "BBC World",
-     "published": "2026-12-25T09:57:25+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
-     "topic": "world"
-    },
-    {
-     "title": "Israel finds its military most likely killed captive soldier in Gaza",
-     "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-     "summary": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
+     "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+     "summary": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
      "source": "Al Jazeera",
-     "published": "2026-12-25T09:54:06+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e316c2af02-1798189420.jpg?resize=1920%2C1440",
+     "published": "2026-12-26T09:35:41+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26e7e09975-1797711840.jpg?resize=1920%2C1440",
      "topic": "world"
     },
     {
-     "title": "Several UK festive swims cancelled over new water safety guidelines",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
-     "summary": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety guidelines following fatalities at similar events last year. Swims in Carmarthenshire, Cornwall and Cumbria have all referenced “recent changes” to RNLI guidance on organised events as a reason for their cancellation.",
-     "source": "The Guardian",
-     "published": "2026-12-25T09:45:58+00:00",
-     "image": "https://i.guim.co.uk/img/media/2f85c038ce6027caf02c456d83e3df2ede3d2aed/501_0_4483_3587/master/4483.jpg?width=700&quality=85&auto=format&fit=max&s=46f6865297a4b2adc4aced40584ffb57",
-     "topic": "world"
-    },
-    {
-     "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
-     "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
-     "summary": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of summer, has seen rare Christmas snow. High pressure moving east to the south of Australia drew a pool of cool Antarctic air into southern parts of the continent earlier this week, sweeping away heatwave…",
-     "source": "The Guardian",
-     "published": "2026-12-25T08:50:57+00:00",
-     "image": "https://i.guim.co.uk/img/media/2a5b530e1ef6edcf89621df8890370ba99abb30f/250_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=bab4269c3198faaeacfb0d8f996896a0",
-     "topic": "world"
-    },
-    {
-     "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
-     "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
-     "summary": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested against the rising cost of living, calling on their governments to tax the richest in society to plug gaps in public services. Even Italy…",
-     "source": "The Guardian",
-     "published": "2026-12-25T08:00:47+00:00",
-     "image": "https://i.guim.co.uk/img/media/f57e1e41a68ab545ea7eb5f040d2104f1694f8ed/510_0_4529_3625/master/4529.jpg?width=700&quality=85&auto=format&fit=max&s=d83d9e85d48338bf6e6ca00e414673f7",
-     "topic": "world"
-    },
-    {
-     "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-     "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
-     "summary": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many organisations are still struggling to find money to pay their bill. The figure includes overdue corporation tax, VAT and pay as you earn, the system used by HM Revenue and…",
-     "source": "The Guardian",
-     "published": "2026-12-25T08:00:47+00:00",
-     "image": "https://i.guim.co.uk/img/media/519ee920827aa928f2ba5165285edadda2d49722/933_0_5840_4672/master/5840.jpg?width=700&quality=85&auto=format&fit=max&s=c91571e2ebb20659b7fe9a58834eb036",
-     "topic": "world"
-    },
-    {
-     "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-     "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-     "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+     "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
      "source": "BBC World",
-     "published": "2026-12-25T01:21:15+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+     "published": "2026-12-26T09:35:19+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+     "topic": "world"
+    },
+    {
+     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+     "source": "BBC World",
+     "published": "2026-12-26T08:34:20+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
      "topic": "world"
     }
    ],
@@ -484,6 +484,15 @@
    "icon": "🏛️",
    "color": "#b8860b",
    "articles": [
+    {
+     "title": "Feelings of empathy may be vital, but they are not necessarily rational | Letters",
+     "url": "https://www.theguardian.com/world/2026/dec/25/feelings-of-empathy-may-be-vital-but-they-are-not-necessarily-rational",
+     "summary": "Feelings alone can’t combat the climate crisis, writes Caroline New , while Isaac Lamb offers an existentialist view I’d like to introduce a couple of distinctions to the interesting disagreement David Runciman outlines in his article about empathy ( The empath strikes back, 20 December ). Ethics are sets of human-made rules embedded in cultures and polities; some codified, some inferred from tradition. They are…",
+     "source": "The Guardian",
+     "published": "2026-12-25T17:28:00+00:00",
+     "image": "https://i.guim.co.uk/img/media/a11e50edebe1eadedf60f3955bac0949ffa4bbf1/753_0_4688_3751/master/4688.jpg?width=700&quality=85&auto=format&fit=max&s=37a22840e8d727900b8f9036c07f6e5f",
+     "topic": "philosophy"
+    },
     {
      "title": "Mini-Heap",
      "url": "https://dailynous.com/2026/12/24/mini-heap-744/",
@@ -600,15 +609,6 @@
      "published": "2026-12-22T11:01:00+00:00",
      "image": "https://images.aeonmedia.co/images/fd338c13-c3a4-48b3-aeba-ac0e59cb8167/grinding-is-making-you-worse-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
      "topic": "philosophy"
-    },
-    {
-     "title": "Mapping our dynamic minds",
-     "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
-     "summary": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on Aeon",
-     "source": "Aeon",
-     "published": "2026-12-22T11:00:00+00:00",
-     "image": "https://images.aeonmedia.co/images/ef1898ec-b0f7-4f4a-9ed4-6f8ef5d80b92/gettyimages-3431874.jpg?width=1200&quality=75&format=auto",
-     "topic": "philosophy"
     }
    ],
    "sources": [
@@ -645,6 +645,33 @@
    "color": "#e0457b",
    "articles": [
     {
+     "title": "Blind date: ‘I accidentally pulled a face when he mentioned a mutual acquaintance’",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/26/blind-date-becca-ben",
+     "summary": "Ben, a medical student, meets Becca, who works in science communications. They are both 26",
+     "source": "The Guardian",
+     "published": "2026-12-26T06:00:13+00:00",
+     "image": "https://i.guim.co.uk/img/media/6302fe6226faf160c4c1dc3065b97f856181b06e/0_0_5000_4000/master/5000.png?width=700&quality=85&auto=format&fit=max&s=7a2d0e7602155d276cb6408c8bd6aa4e",
+     "topic": "relationships"
+    },
+    {
+     "title": "Forget the seven-year itch: 20 years is the real danger zone for a marriage. But this advice could help | Philippa Perry",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/26/marriage-20-years-divorce-advice-reasons-why",
+     "summary": "Data shows more divorces are happening at the two-decade mark. Here are some reasons why – and how to tackle them According to figures from the Office for National Statistics, the seven-year itch that many marriages face has been overtaken by the 20-year glitch . The data shows that more than a quarter of divorces between opposite-sex couples in England and Wales happen after two decades or more together. The…",
+     "source": "The Guardian",
+     "published": "2026-12-26T05:00:12+00:00",
+     "image": "https://i.guim.co.uk/img/media/55f266126ee38eb3984dcdbe9176784c63e01e67/0_0_1500_1200/master/1500.jpg?width=700&quality=85&auto=format&fit=max&s=c611dc1afeb3f08a72c283b29d74ebe1",
+     "topic": "relationships"
+    },
+    {
+     "title": "Can You Get Happier and More Resilient in One Month?",
+     "url": "https://greatergood.berkeley.edu/article/item/can_you_get_happier_and_more_resilient_in_one_month",
+     "summary": "At the start of a new year, many people—myself included—think about setting goals and making resolutions to guide and motivate the year. To help people work toward their New Year’s aspirations last January, the Greater Good Science Center created a four-week online program to support finding meaning and personal growth, then invited our community to try it out. The program, called the New Year’s Pathway to…",
+     "source": "Greater Good",
+     "published": "2026-12-23T16:12:00+00:00",
+     "image": "https://greatergood.berkeley.edu/images/uploads/Virtues_Pathway_to_Happiness.jpg",
+     "topic": "relationships"
+    },
+    {
      "title": "What If We Focused on Pleasure Instead of Desire?",
      "url": "https://www.gottman.com/blog/what-if-we-focused-on-pleasure-instead-of-desire/",
      "summary": "Discover how shifting the focus from sexual desire to shared pleasure can reduce expectations, deepen intimacy, and foster a more satisfying sexual relationship.",
@@ -654,12 +681,30 @@
      "topic": "relationships"
     },
     {
+     "title": "The Top “Science of Happiness” Podcast Episodes of 2026",
+     "url": "https://greatergood.berkeley.edu/article/item/the_top_science_of_happiness_podcast_episodes_of_2026",
+     "summary": "As another year comes to a close, we’re looking back on the conversations, ideas, and moments that made 2026 memorable for the Greater Good Science Center’s podcast series, The Science of Happiness. Since launching in 2018, we’ve explored what helps us live happier, more meaningful, and more connected lives through research, personal stories, and simple practices we can bring into our everyday lives. This year, we…",
+     "source": "Greater Good",
+     "published": "2026-12-22T12:14:00+00:00",
+     "image": "https://ggsc.s3.us-west-2.amazonaws.com/assets/images/top_podcast_episodes_of_2026_-_abcdef_-_0a21b39134b316e51cdc0dd96c5e6bca3c0093e9-fb_-_abcdef_-_94b15742ccdfc3b16fb1fe35872167fe8d42c35d.webp",
+     "topic": "relationships"
+    },
+    {
      "title": "The Christmas I broke the rules: we announced our engagement – then realised we’d made a terrible dinner mistake",
      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/the-christmas-i-broke-the-rules-we-announced-our-engagement-then-realised-wed-made-a-terrible-dinner-mistake",
      "summary": "We thought the big day was perfect for revealing our wedding plans. But an overlong walk, pub stop and lack of kitchen prep left our guests hungering deep into the night In 2013, my girlfriend Lucy and I decided to simultaneously host Christmas for the first time and announce to her parents that we were engaged, after vowing for a decade that we would never become part of the outdated institution of marriage. We had…",
      "source": "The Guardian",
      "published": "2026-12-22T07:00:59+00:00",
      "image": "https://i.guim.co.uk/img/media/a494ba599c89015d3b0de9096923111bacbcc6bd/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=902d14c95dfce6cd69be800078248474",
+     "topic": "relationships"
+    },
+    {
+     "title": "Can You Take a Different Perspective on Family Who Hurt You?",
+     "url": "https://greatergood.berkeley.edu/article/item/can_you_take_a_different_perspective_on_family_who_hurt_you",
+     "summary": "A few months ago, I was speaking with a friend who told me how hurt she still felt by something a relative had done nearly a year earlier. She wanted to move on, but she was having a hard time letting go of her hurt and anger. I asked her what came to mind when she thought about her relative. She told me that each time she thought of this person, she replayed the incident in her head. Our conversation reminded me of…",
+     "source": "Greater Good",
+     "published": "2026-12-21T16:43:00+00:00",
+     "image": "https://ggsc.s3.us-west-2.amazonaws.com/assets/images/seeing_others_with_new_eyes_this_holiday_season_-_abcdef_-_0a21b39134b316e51cdc0dd96c5e6bca3c0093e9-fb_-_abcdef_-_94b15742ccdfc3b16fb1fe35872167fe8d42c35d.webp",
      "topic": "relationships"
     },
     {
@@ -688,24 +733,6 @@
      "published": "2026-12-20T11:00:04+00:00",
      "image": "https://i.guim.co.uk/img/media/def2ad9e1504134377c96307364526dc40cc6c0b/0_0_2000_1600/master/2000.jpg?width=700&quality=85&auto=format&fit=max&s=dbeead801adf619f182a1a535a338a4e",
      "topic": "relationships"
-    },
-    {
-     "title": "I’m worried about my friend’s partner – he shouts at his kids and it scares mine | Ask Annalisa Barbieri",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/20/friends-partner-shouts-at-his-kids-and-scares-mine",
-     "summary": "This behaviour sounds abusive, so you must tread carefully, but there are strategies you can try and helplines you can access for further advice Since becoming a mum, I have made friends with a lovely woman who lives close by. Our kids get on well and over the past few years we’ve become quite close. A while ago her partner changed jobs and is around more often when we socialise . I hate the way he shouts at their…",
-     "source": "The Guardian",
-     "published": "2026-12-20T06:00:59+00:00",
-     "image": "https://i.guim.co.uk/img/media/bd898c43b5bc71b019e405a6cce636d33f3ab62b/786_0_5105_4086/master/5105.jpg?width=700&quality=85&auto=format&fit=max&s=a1325593c85e4c02303cca6c03c6e7fa",
-     "topic": "relationships"
-    },
-    {
-     "title": "The moment I knew: I insisted we should just be friends. Then at the airport I realised I didn’t want to leave",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/20/the-moment-i-knew-i-insisted-we-should-just-be-friends-then-at-the-airport-i-realised-i-didnt-want-to-leave",
-     "summary": "Mikael was extremely charming, but Tina Troberg wasn’t open to love again – until as Christmas approached, she was flooded with unexpected emotion Find more stories from the moment I knew series In 2018 I was 62, unattached, restless and recently retired. I sold everything I owned and decided to move from Perth to Europe. I had the idea that I’d settle in Italy but decided to stop for a holiday in Istria, a stunning…",
-     "source": "The Guardian",
-     "published": "2026-12-19T19:00:44+00:00",
-     "image": "https://i.guim.co.uk/img/media/0f25f550d0d4f264308a404a72dba0be7afa36e0/0_0_1204_963/master/1204.jpg?width=700&quality=85&auto=format&fit=max&s=db3b27101cd7d0f3c91d1a08a3fdb662",
-     "topic": "relationships"
     }
    ],
    "sources": [
@@ -713,7 +740,7 @@
      "name": "Greater Good",
      "about": "Science-based magazine from UC Berkeley's Greater Good Science Center.",
      "home": "https://greatergood.berkeley.edu",
-     "working": false
+     "working": true
     },
     {
      "name": "The Guardian",
@@ -735,6 +762,15 @@
    "icon": "📈",
    "color": "#2e86de",
    "articles": [
+    {
+     "title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
+     "url": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
+     "summary": "Former Labour leader backs campaign for fathers to have more than just the statutory fortnight off at £184 a week Neil Kinnock has joined senior politicians in urging Andy Burnham to overhaul paternity leave, admitting that he regrets not having spent more time with his children. Ahead of the publication of a parental leave review, the former leader of the Labour party said the UK should look to countries where…",
+     "source": "The Guardian",
+     "published": "2026-12-25T13:00:54+00:00",
+     "image": "https://i.guim.co.uk/img/media/120a68b95d3f61fa73f03dd08b36bdb25847df89/189_0_4329_3463/master/4329.jpg?width=700&quality=85&auto=format&fit=max&s=41931e1ed1d8340920d1d001d4c3ff4c",
+     "topic": "career"
+    },
     {
      "title": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
      "url": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
@@ -760,15 +796,6 @@
      "source": "The Guardian",
      "published": "2026-12-22T00:01:48+00:00",
      "image": "https://i.guim.co.uk/img/media/1818a93a6cfdddd975267b9942aa8146908d511c/455_0_4560_3647/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=d9cab55f8627a22a365f83335973f455",
-     "topic": "career"
-    },
-    {
-     "title": "Can AI Help Solve America’s Doctor Shortage?",
-     "url": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/can-ai-help-solve-americas-doctor-shortage/",
-     "summary": "Alon Bergman, Wharton assistant professor of health care management, discusses how AI could help address physician shortages and why regulators are wrestling with its role in diagnosing and treating patients. …",
-     "source": "Knowledge at Wharton",
-     "published": "2026-12-18T16:37:14+00:00",
-     "image": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2026/12/TWIB-2026-12-18-16x9-1-600x500.png",
      "topic": "career"
     }
    ],
@@ -799,6 +826,15 @@
    "icon": "🥗",
    "color": "#3aa655",
    "articles": [
+    {
+     "title": "A common dietary fat may be fueling chronic itching",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
+     "summary": "A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces itch. Disrupting this pathway significantly reduced itching in mice.",
+     "source": "ScienceDaily",
+     "published": "2026-12-25T03:27:26+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/young-man-scratching-itchy-skin.webp",
+     "topic": "nutrition"
+    },
     {
      "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
      "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
@@ -842,15 +878,6 @@
      "source": "ScienceDaily",
      "published": "2026-12-22T15:37:12+00:00",
      "image": "https://www.sciencedaily.com/images/1920/woman-anti-aging-beauty-treatment-face-close-up.webp",
-     "topic": "nutrition"
-    },
-    {
-     "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-     "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-     "source": "ScienceDaily",
-     "published": "2026-12-21T12:31:27+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/tau-tangles-amyloid-beta-neuron-cells-in-brain-alzheimers-dementia.webp",
      "topic": "nutrition"
     }
    ],
