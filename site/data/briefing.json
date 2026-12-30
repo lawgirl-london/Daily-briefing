@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-29T13:29:24.381874+00:00",
+ "generated_at": "2026-12-30T12:48:05.563321+00:00",
  "highlights": [
-  "https://www.psypost.org/people-higher-in-psychopathy-and-sadism-are-more-likely-to-be-wanted-for-a-second-date/",
-  "https://medicalxpress.com/news/2026-12-shoulder-arthritis-rays-adults-pain.html",
-  "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
-  "https://dailynous.com/2026/12/28/struggling-students-without-diagnoses/",
-  "https://greatergood.berkeley.edu/article/item/lessons_in_realistic_optimism_from_young_activists",
-  "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+  "https://www.psypost.org/new-study-reveals-higher-average-narcissism-is-linked-to-more-searches-for-ozempic-in-high-obesity-states/",
+  "https://medicalxpress.com/news/2026-12-waist-circumference-decreased-users-weight.html",
+  "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+  "https://dailynous.com/2026/12/29/philosophy-summer-programs-2027/",
+  "https://www.theguardian.com/lifeandstyle/2026/dec/29/love-refashioned-parents-divorce-taught-about-marriage",
+  "https://www.theguardian.com/business/2026/dec/29/do-you-work-for-poundstretcher-tell-us-how-youre-affected",
   "https://www.sciencedaily.com/releases/2026/12/261220235612.htm"
  ],
  "topics": [
@@ -17,21 +17,57 @@
    "color": "#7c5cff",
    "articles": [
     {
-     "title": "People higher in psychopathy and sadism are more likely to be wanted for a second date",
-     "url": "https://www.psypost.org/people-higher-in-psychopathy-and-sadism-are-more-likely-to-be-wanted-for-a-second-date/",
-     "summary": "New research has found that people with higher levels of psychopathic and sadistic personality traits were more likely to be chosen for a second date following a brief speed-dating encounter.",
+     "title": "New study reveals higher average narcissism is linked to more searches for Ozempic in high-obesity states",
+     "url": "https://www.psypost.org/new-study-reveals-higher-average-narcissism-is-linked-to-more-searches-for-ozempic-in-high-obesity-states/",
+     "summary": "States with higher narcissism scores showed more health and beauty Google searches for weight-loss drugs like Ozempic, mainly where obesity was common, a new study suggests. Because it used state averages, it cannot say who searched.",
      "source": "PsyPost",
-     "published": "2026-12-29T13:00:29+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/speed-dating-evil-psychopathic-devil-man.jpg",
+     "published": "2026-12-30T12:00:08+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2024/07/ozempic.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Vagus nerve stimulation for epilepsy may work partly by reshaping gut bacteria",
-     "url": "https://www.psypost.org/vagus-nerve-stimulation-for-epilepsy-may-work-partly-by-reshaping-gut-bacteria/",
-     "summary": "A new study suggests vagus nerve stimulation, a therapy for drug-resistant epilepsy, alters gut bacteria and levels of a microbial compound called butyrate. In mice, those gut changes helped reduce seizures when the vagus nerve stayed intact.",
+     "title": "The AI chatbots people enjoy most are the ones that ask the least of their brains, study finds",
+     "url": "https://www.psypost.org/the-ai-chatbots-people-enjoy-most-are-the-ones-that-ask-the-least-of-their-brains-study-finds/",
+     "summary": "Worries that AI dulls human thinking may say as much about us as the software. In a new experiment, students preferred an agreeable chatbot, even though a challenging one pushed them to write more and reason harder.",
      "source": "PsyPost",
-     "published": "2026-12-29T11:00:41+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2025/06/vagus-nerve.jpg",
+     "published": "2026-12-30T11:00:37+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/digital-brain.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "Family bonds predict how children with ADHD recover from earthquake trauma",
+     "url": "https://www.psypost.org/family-bonds-predict-how-children-with-adhd-recover-from-earthquake-trauma/",
+     "summary": "A one-year study following the 2023 Türkiye earthquakes finds that attachment styles, family functioning, and ADHD medication use predicted how well children with ADHD recovered from depression, anxiety, and PTSD symptoms.",
+     "source": "PsyPost",
+     "published": "2026-12-30T01:00:20+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/muslim-family.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "Part of the reason cigarette smoking runs in families is genetic nurture",
+     "url": "https://www.psypost.org/part-of-the-reason-cigarette-smoking-runs-in-families-is-genetic-nurture/",
+     "summary": "Smoking runs in families, but not only because of inherited DNA. A study of thousands of Dutch families suggests that parents’ genes can also shape how much their children smoke through the home environment those genes help create.",
+     "source": "PsyPost",
+     "published": "2026-12-29T23:00:26+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/DNA.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "MDMA-assisted therapy linked to gains in self-compassion and well-being in small depression trial",
+     "url": "https://www.psypost.org/mdma-assisted-therapy-linked-to-gains-in-self-compassion-and-well-being-in-small-depression-trial/",
+     "summary": "Adults with moderate to severe depression in a small clinical trial of MDMA-assisted therapy reported gains in emotional awareness, self-compassion, and well-being six months after treatment, according to findings in the Journal of Psychiatric Research.",
+     "source": "PsyPost",
+     "published": "2026-12-29T21:00:30+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/psychedelic-head.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "Walking through doorways can cause forgetting even when you only imagine the walk with your eyes shut, psychologists found",
+     "url": "https://www.psypost.org/walking-through-doorways-can-cause-forgetting-even-when-you-only-imagine-the-walk-with-your-eyes-shut-psychologists-found/",
+     "summary": "You step into the kitchen and draw a blank. Across nine papers, researchers suggest doorways act like mental chapter breaks, helping the brain store what just happened while briefly making recent details harder to reach.",
+     "source": "PsyPost",
+     "published": "2026-12-29T19:00:40+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/doorway-memory-psychology.jpg",
      "topic": "psychology"
     },
     {
@@ -44,48 +80,12 @@
      "topic": "psychology"
     },
     {
-     "title": "Narcissism predicts scorekeeping most strongly in our closest relationships, new psychology research finds",
-     "url": "https://www.psypost.org/why-some-people-keep-score-even-in-their-closest-relationships/",
-     "summary": "A pair of studies finds that unconditional care depends mostly on how close a bond feels, whereas keeping score in close relationships tracks consistently with both grandiose and vulnerable narcissism.",
-     "source": "PsyPost",
-     "published": "2026-12-28T21:00:15+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/08/couple-talking.jpg",
-     "topic": "psychology"
-    },
-    {
-     "title": "Fifteen minutes of mindfulness may boost teamwork and brain responses to feedback",
-     "url": "https://www.psypost.org/fifteen-minutes-of-mindfulness-may-boost-teamwork-and-brain-responses-to-feedback/",
-     "summary": "A 15-minute guided mindfulness exercise helped pairs of strangers synchronize better on a cooperative computer game and heightened brainwave signals tied to processing feedback and rewards, new EEG research suggests.",
-     "source": "PsyPost",
-     "published": "2026-12-28T19:00:33+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2024/10/woman-meditating.jpg",
-     "topic": "psychology"
-    },
-    {
      "title": "How just 20 minutes of meditation could help you make fewer mistakes",
      "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
      "summary": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
      "source": "ScienceDaily",
      "published": "2026-12-28T17:07:57+00:00",
      "image": "https://www.sciencedaily.com/images/1920/senior-woman-outdoors-meditation.webp",
-     "topic": "psychology"
-    },
-    {
-     "title": "Distinct brain wiring patterns may buffer youth against adversity-related distress",
-     "url": "https://www.psypost.org/distinct-brain-wiring-patterns-may-buffer-youth-against-adversity-related-distre/",
-     "summary": "A brain-imaging study of 607 youth finds that tighter emotion-circuit alignment and looser memory-circuit alignment are each linked with weaker ties between childhood adversity and emotional distress.",
-     "source": "PsyPost",
-     "published": "2026-12-28T17:00:54+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2025/12/colorful-wireframe-brain.jpg",
-     "topic": "psychology"
-    },
-    {
-     "title": "Does social media go with a worse mood? iPhone tracking suggests it depends on how you felt yesterday",
-     "url": "https://www.psypost.org/does-social-media-go-with-a-worse-mood-iphone-tracking-suggests-it-depends-on-how-you-felt-yesterday/",
-     "summary": "A three-month iPhone study of 266 new doctors found that heavier social media use was linked to lower mood after average or bad days, but higher mood after rare, unusually good ones.",
-     "source": "PsyPost",
-     "published": "2026-12-28T15:00:39+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/stressed-woman-making-phone-call.jpg",
      "topic": "psychology"
     },
     {
@@ -123,24 +123,6 @@
      "published": "2026-12-24T05:33:48+00:00",
      "image": "https://www.sciencedaily.com/images/1920/anatomy-vagus-nerve-digestive-system.webp",
      "topic": "psychology"
-    },
-    {
-     "title": "Eating less sugar early in life may protect your mental health for decades",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
-     "summary": "A historical experiment involving British sugar rationing suggests that limiting sugar during pregnancy and early childhood may offer lasting protection against anxiety and depression. People exposed to sugar restrictions throughout their first 1,000 days had substantially lower risks of both conditions and received their first recorded diagnoses years later.",
-     "source": "ScienceDaily",
-     "published": "2026-12-22T18:58:35+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/happy-baby-eating-lollipop.webp",
-     "topic": "psychology"
-    },
-    {
-     "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-     "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
-     "source": "ScienceDaily",
-     "published": "2026-12-22T15:37:12+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/woman-anti-aging-beauty-treatment-face-close-up.webp",
-     "topic": "psychology"
     }
    ],
    "sources": [
@@ -171,57 +153,120 @@
    "color": "#0fa3b1",
    "articles": [
     {
-     "title": "Shoulder arthritis is often found on X-rays even in adults without pain",
-     "url": "https://medicalxpress.com/news/2026-12-shoulder-arthritis-rays-adults-pain.html",
-     "summary": "A population-based study found that radiographic glenohumeral osteoarthritis, or shoulder arthritis found on X-rays, is common among middle-aged and older adults, but most adults with the condition do not have shoulder pain. Researchers found that 85% of shoulders with radiographic evidence of osteoarthritis had no current symptoms, suggesting that age-related changes seen on imaging may not necessarily be the cause…",
+     "title": "Waist circumference decreased among users of a weight management app",
+     "url": "https://medicalxpress.com/news/2026-12-waist-circumference-decreased-users-weight.html",
+     "summary": "Participants using the Onnikka weight management app in a University of Oulu study published in BMC Medicine lost weight, and some maintained their weight loss through the end of the 18-month follow-up. Weight changes varied widely from person to person, however. By the end of follow-up, participants' waist circumference was smaller on average than at the start of the study, and researchers also observed favorable…",
      "source": "Medical Xpress",
-     "published": "2026-12-29T13:20:04+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/shoulder-x-ray-1.jpg",
+     "published": "2026-12-30T12:40:01+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/bmi-2.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Insulin resistance accelerates during the transition into menopause, new study shows",
-     "url": "https://medicalxpress.com/news/2026-12-insulin-resistance-transition-menopause.html",
-     "summary": "Doctors have long known that insulin resistance, a precursor to developing type 2 diabetes, amps up in midlife. A new study led by physician researchers at UCLA Health has found for the first time that the increase actually accelerates during a woman's menopause transition.",
+     "title": "New study highlights potential connection between hospital closures and medical debt",
+     "url": "https://medicalxpress.com/news/2026-12-highlights-potential-hospital-closures-medical.html",
+     "summary": "Medical debt and access to medical care are two of the biggest challenges facing the American health care system today. A recent study from the University of Alabama at Birmingham School of Public Health suggests that hospital closures in Alabama may have contributed to an increase in medical debt.",
      "source": "Medical Xpress",
-     "published": "2026-12-29T13:00:04+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2024/menopause-1.jpg",
+     "published": "2026-12-30T12:20:06+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/medical-debt.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Preclinical study explores a drug target for obesity-related atrial fibrillation",
-     "url": "https://medicalxpress.com/news/2026-12-preclinical-explores-drug-obesity-atrial.html",
-     "summary": "Obesity is a known risk factor for atrial fibrillation (AFib), a common type of heart arrhythmia that can lead to stroke or heart failure if left untreated. However, there are no drugs that target the pathways through which obesity impacts AFib risk.",
+     "title": "Indigenous cultural practices shape new approach to heart health",
+     "url": "https://medicalxpress.com/news/2026-12-indigenous-cultural-approach-heart-health.html",
+     "summary": "A University of Hawaiʻi at Mānoa researcher has co-led a study showing positive initial findings on how Indigenous languages, cultural teachings and mindfulness practices can help lower blood pressure and improve heart health in Indigenous communities.",
      "source": "Medical Xpress",
-     "published": "2026-12-29T12:40:01+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/atrial-fibrillation.jpg",
+     "published": "2026-12-30T12:00:06+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2023/blood-pressure.jpg",
      "topic": "medicine"
     },
     {
-     "title": "AI measures fat around the heart to uncover signs of cardiovascular risk",
-     "url": "https://medicalxpress.com/news/2026-12-ai-fat-heart-uncover-cardiovascular.html",
-     "summary": "Traditional methods of assessing cardiovascular disease risk don't always capture the full picture. Measuring the fat enveloping the heart and its arteries can offer another useful layer of insight into cardiometabolic health, but it's not yet a routine part of clinical workflows. There are a few reasons for this, including the time and expertise it takes to quantify cardiac fat manually and the limitations of…",
+     "title": "Ask your doctor: How prescription drug ads took over the US airwaves",
+     "url": "https://medicalxpress.com/news/2026-12-doctor-prescription-drug-ads-airwaves.html",
+     "summary": "The familiar rhythms are instantly recognizable to just about every American with a television or computer.",
      "source": "Medical Xpress",
-     "published": "2026-12-29T12:20:06+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2024/cardiovascular-disease.jpg",
+     "published": "2026-12-30T11:00:06+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/america-250-objects-dr.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Mouse brain map unveils connections between specialized circuits",
-     "url": "https://medicalxpress.com/news/2026-12-mouse-brain-unveils-specialized-circuits.html",
-     "summary": "To fulfill its many functions, including the processing of sensory information, emotional responses, movement, perception and decision-making, the brain relies on many interconnected regions. Neuroscientists have long been trying to map the connections between different brain regions and understand how they contribute to different functions.",
-     "source": "Medical Xpress",
-     "published": "2026-12-29T12:20:01+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mouse-brain-map-unveil.jpg",
+     "title": "'If you don't stop drinking, you'll die' - the warning that finally made politician quit",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yy2525z4qo?at_medium=RSS&at_campaign=rss",
+     "summary": "Lis McLean MS shares her alcohol dependency story in the hope others will see support is available.",
+     "source": "BBC Health",
+     "published": "2026-12-30T10:54:55+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0a18/live/691c3990-036e-11f2-b462-6bbda1ac84cb.jpg",
      "topic": "medicine"
     },
     {
-     "title": "New tool assesses older adults' protein intake",
-     "url": "https://medicalxpress.com/news/2026-12-tool-older-adults-protein-intake.html",
-     "summary": "As we age, our protein needs increase as muscle mass naturally decreases, posing a risk for loss of function and injury. A new tool developed by UConn researchers provides a convenient way to estimate whether older adults are getting enough protein in their diets before elective joint replacement surgery.",
+     "title": "Measles surges toward 10,000 US cases",
+     "url": "https://medicalxpress.com/news/2026-12-measles-surges-cases.html",
+     "summary": "Measles continues to surge in the United States, with cases now approaching 10,000 this year.",
      "source": "Medical Xpress",
-     "published": "2026-12-29T12:00:03+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/older-person-eating-fo.jpg",
+     "published": "2026-12-30T10:39:33+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/measles-infants-2.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "I've missed out on life due to endometriosis pain",
+     "url": "https://www.bbc.co.uk/news/videos/cq0llp7034r7o?at_medium=RSS&at_campaign=rss",
+     "summary": "A woman from North Yorkshire says she has \"missed out on life\" due to endometriosis pain.",
+     "source": "BBC Health",
+     "published": "2026-12-30T10:33:19+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a0c8/live/efbdc7e0-ff98-11f1-9dfe-497ae87e6995.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Living in my car meant I had to turn down bowel surgery",
+     "url": "https://www.bbc.co.uk/news/articles/cwn88lnv1ygvo?at_medium=RSS&at_campaign=rss",
+     "summary": "Sarah, 40, said she became homeless after she was unable to get a guarantor for a rental property",
+     "source": "BBC Health",
+     "published": "2026-12-30T06:38:54+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/58b4/live/c4c5d050-87ea-11ef-b403-c1aa1d1a1676.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Through something utterly traumatic, I found a true passion",
+     "url": "https://www.bbc.co.uk/news/articles/cxr5gpmpjm83o?at_medium=RSS&at_campaign=rss",
+     "summary": "After being diagnosed with a rare disease, one woman says she feels oddly lucky.",
+     "source": "BBC Health",
+     "published": "2026-12-30T06:14:20+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8faf/live/ce7def60-f48a-11f1-82ed-d7a9ea026b70.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "RSV vaccine effectiveness wanes but still provides protection over 2 seasons",
+     "url": "https://medicalxpress.com/news/2026-12-rsv-vaccine-effectiveness-wanes-seasons.html",
+     "summary": "Despite waning effectiveness with longer time since vaccination, respiratory syncytial virus (RSV) vaccination provides protection against RSV-associated emergency department encounters, hospitalization and critical illness across two RSV seasons, according to a study published online in the Annals of Internal Medicine.",
+     "source": "Medical Xpress",
+     "published": "2026-12-29T23:40:01+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2021/12-vaccine.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+     "summary": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots. Surprisingly, researchers observed these potentially harmful changes in human cells after exposure to an amount equivalent to just one sugar-free beverage.",
+     "source": "ScienceDaily",
+     "published": "2026-12-29T16:28:00+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/skull-fusion-mri-mra-brain-stenosis-stroke-disease.webp",
+     "topic": "medicine"
+    },
+    {
+     "title": "What my grandparents’ wartime letters told me about resilience in a time of uncertainty | Gaby Hinsliff",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/29/grandparents-wartime-letters-prewar-resilience-britain",
+     "summary": "As Britain edges towards a prewar footing, we may brace ourselves for hysteria and panic. But it’s the loneliness and monotony we really need to prepare for We found the letters buried at the back of a cupboard, behind my mother’s stash of Christmas wrapping paper. Wadded up small and stuffed into impossibly tiny envelopes – for this was 1940, and paper was rationed – they are all that now remains of my…",
+     "source": "The Guardian",
+     "published": "2026-12-29T16:00:04+00:00",
+     "image": "https://i.guim.co.uk/img/media/dd0fc4bd6a20da4dc7aaef661b52a0fab10c6639/16_0_2289_1831/master/2289.jpg?width=700&quality=85&auto=format&fit=max&s=9bcaa3dd77f1458f4c3dcb24fa75097b",
+     "topic": "medicine"
+    },
+    {
+     "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
+     "summary": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering hope for a new treatment strategy.",
+     "source": "ScienceDaily",
+     "published": "2026-12-29T09:46:34+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/breast-cancer-study-baseline-to-progression.webp",
      "topic": "medicine"
     },
     {
@@ -231,69 +276,6 @@
      "source": "BBC Health",
      "published": "2026-12-29T07:10:25+00:00",
      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a15e/live/cf993be0-035b-11f2-857b-116d6e26972c.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "As I turn 80, I despair of my generation. But I have real hope for the next | Polly Toynbee",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/29/80-generation-hope-had-it-all-wealth-health-polly-toynbee",
-     "summary": "We had it all – and we made sure we kept it. My peers became wealthier and healthier, but never gave a thought to those coming after us • Tell us: do you agree that 80-year-olds are the luckiest generation? I briefly considered begging or bribing the Guardian’s birthday column to keep my name out, but why be coy about turning 80? I will spare you my commonplace thoughts about time, age or the blessings of…",
-     "source": "The Guardian",
-     "published": "2026-12-29T06:00:43+00:00",
-     "image": "https://i.guim.co.uk/img/media/2d9a0e926f96b86333e86749552fac5ef842ea6b/0_450_4566_3653/master/4566.jpg?width=700&quality=85&auto=format&fit=max&s=9ef0119baa2a47f686914bb856cc6b35",
-     "topic": "medicine"
-    },
-    {
-     "title": "Britons urged to look out for heart attack and cardiac arrest symptoms amid seasonal surge",
-     "url": "https://www.theguardian.com/society/2026/dec/29/nhs-heart-attack-cardiac-arrest-symptoms-seasonal-surge",
-     "summary": "NHS data from previous years shows rises in hospital admissions for heart issues on 30 and 31 December Millions of Britons have been urged to look out for symptoms of heart attacks and cardiac arrests, as figures show a surge in cases in the last 48 hours of the year. On average, there were 275 hospital admissions for these issues on 30 and 31 December in 2024 and 2025, up 19% on the daily average for the rest of…",
-     "source": "The Guardian",
-     "published": "2026-12-29T06:00:42+00:00",
-     "image": "https://i.guim.co.uk/img/media/226c8041da016718543b7a5e20784f234008bd64/0_783_3599_2877/master/3599.jpg?width=700&quality=85&auto=format&fit=max&s=6c516b692b837e8f726f2880a721c578",
-     "topic": "medicine"
-    },
-    {
-     "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
-     "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
-     "summary": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
-     "source": "BBC Health",
-     "published": "2026-12-29T03:21:17+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0aaa/live/d25d2d20-0377-11f2-857b-116d6e26972c.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "How just 20 minutes of meditation could help you make fewer mistakes",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
-     "summary": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
-     "source": "ScienceDaily",
-     "published": "2026-12-28T17:07:57+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/senior-woman-outdoors-meditation.webp",
-     "topic": "medicine"
-    },
-    {
-     "title": "Online alcohol detox programme is flawed | Letters",
-     "url": "https://www.theguardian.com/society/2026/dec/28/online-alcohol-detox-programme-is-flawed",
-     "summary": "Peter Hart and Giovanni Musella respond to an NHS trial of an Australian treatment scheme I read with interest your article on the NHS trial of Clean Slate’s home detox programme ( NHS to trial ‘game-changing’ treatment for alcohol dependence, 19 December ). Anything that helps more people stop drinking is welcome and I hope the trial succeeds. But I want to speak up for something that risks being lost. In 2000, at…",
-     "source": "The Guardian",
-     "published": "2026-12-28T17:05:42+00:00",
-     "image": "https://i.guim.co.uk/img/media/5760dd6536a4bb0dc27f533b810c07818991d78f/1362_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=434420cfdab86c95c855b8f9d6698af2",
-     "topic": "medicine"
-    },
-    {
-     "title": "A common mineral may hold the key to shutting down gut inflammation",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
-     "summary": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough could lead to more targeted treatments for inflammatory bowel disease and other chronic inflammatory conditions.",
-     "source": "ScienceDaily",
-     "published": "2026-12-28T15:23:23+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/human-body-digestive-system-boost.webp",
-     "topic": "medicine"
-    },
-    {
-     "title": "Vitamin D could cut cancer deaths by 13%, but only for certain people",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm",
-     "summary": "Vitamin D could help reduce cancer deaths, but its benefits may depend on how much of the vitamin people already have. An extensive analysis of UK Biobank data suggests that correcting vitamin D deficiency could reduce cancer mortality by approximately 13% among people with insufficient levels.",
-     "source": "ScienceDaily",
-     "published": "2026-12-28T14:50:22+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/hand-holding-vitamin-d-pill-in-sunshine.webp",
      "topic": "medicine"
     }
    ],
@@ -331,129 +313,129 @@
    "color": "#e4572e",
    "articles": [
     {
-     "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
-     "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
-     "summary": "Kyiv and Moscow plan to exchange 700 prisoners each as Ukraine warns of another major attack before New Year's truce.",
-     "source": "Al Jazeera",
-     "published": "2026-12-29T13:11:16+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b328a97-1798474391.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
-     "url": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss",
-     "summary": "Naftali Bennet claims Qatar is running a worldwide propaganda campaign against Israel, but offers no evidence.",
-     "source": "Al Jazeera",
-     "published": "2026-12-29T13:03:00+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-27T073356Z_1126927857_RC2JBOAP7YBJ_RTRMADP_3_ISRAEL-ELECTION-1796286678.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "People aged 65 and over projected to outnumber children in UK next year for first time",
-     "url": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
-     "summary": "PwC predicts population to rise 47,000 in 2027, the lowest this century, adding to concerns about falling ratio of workers to pensioners Britain could have more pensioners than children next year, with people aged 65 and over set to outnumber the under-18s for the first time in 2027, according to population projections. According to analysis by the accountancy firm PwC, the overall UK population is on track to rise…",
+     "title": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
+     "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+     "summary": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ In London, the stock market is ending the year on the front foot. The FTSE 100 index of blue-chip shares is up 29 points, or 0.26%, at 10,974 points this morning. A big part of the story is what the index doesn’t have - namely any meaningful exposure to the technology giants that have dominated global markets. While investors…",
      "source": "The Guardian",
-     "published": "2026-12-29T13:01:56+00:00",
-     "image": "https://i.guim.co.uk/img/media/d2843b06cba545e58ba438414969502856a44ed9/1192_84_6648_5319/master/6648.jpg?width=700&quality=85&auto=format&fit=max&s=95bed1111afe56f689293b31cac6961f",
+     "published": "2026-12-30T12:27:36+00:00",
+     "image": "https://i.guim.co.uk/img/media/b6413c58a7eebac07ada6d5c0e094766d9840dfd/519_435_6025_4823/master/6025.jpg?width=700&quality=85&auto=format&fit=max&s=d56c25182f6486b1f8b58574eeddb399",
      "topic": "world"
     },
     {
-     "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
-     "url": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss",
-     "summary": "India's army says the soldiers were killed while on operational duty in Kupwara district on Monday.",
+     "title": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
+     "url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
+     "summary": "Israel joins executive board of UN children's division, sparking outrage over grave violations against children in Gaza.",
      "source": "Al Jazeera",
-     "published": "2026-12-29T13:01:13+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26361327739455-1798534491.jpg?resize=1920%2C1440",
+     "published": "2026-12-30T12:23:20+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/02/AA-20260204-40455516-40455490-SEVEN_PALESTINIANS_LOSE_THEIR_LIVES_IN_ATTACK_ON_GAZA_CITY_DESPITE_CEASEFIRE-1770226600.jpg?resize=1920%2C1440",
      "topic": "world"
     },
     {
-     "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
-     "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
-     "summary": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared AI-generated videos and misattributed footage that included fake fiery explosions of the attack and of Cubans celebrating in Havana waving flags and wearing…",
-     "source": "The Guardian",
-     "published": "2026-12-29T13:00:54+00:00",
-     "image": "https://i.guim.co.uk/img/media/7ee09812e595f1ac5433d011bacb8ece6bd51b3f/171_0_2358_1887/master/2358.jpg?width=700&quality=85&auto=format&fit=max&s=eecc74d3fb707f23a3416d7f1ae9064b",
-     "topic": "world"
-    },
-    {
-     "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
-     "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
-     "summary": "Trump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is Donald Trump has declared the US airstrikes on Cuba a success. But the administration’s comments after the military action have left experts and officials questioning what comes next. Trump said on Monday that his secretary of state, Marco Rubio, had presented Havana with “the outline of our vision for…",
-     "source": "The Guardian",
-     "published": "2026-12-29T13:00:54+00:00",
-     "image": "https://i.guim.co.uk/img/media/3c30d0ead2ec3e5b912bb305f84e647766bb6ff1/799_0_4285_3430/master/4285.jpg?width=700&quality=85&auto=format&fit=max&s=ce4f77946b4631f75c77c484dc33e277",
-     "topic": "world"
-    },
-    {
-     "title": "Suspension of refugee family reunions cost my girl her life, says UK-based father",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/29/suspension-of-refugee-family-reunions-cost-my-girl-her-life-father",
-     "summary": "Exclusive: Hira, an 11-year-old Kurd, died after crossing the Channel on a small boat on 4 December The father of a girl who died after crossing the Channel in a small boat said she would definitely be alive today if refugee family reunion had not been suspended last year. It is the first death of an asylum seeker and a child that can be linked to the closure of a legal arrival route for refugees. The father asked…",
-     "source": "The Guardian",
-     "published": "2026-12-29T13:00:54+00:00",
-     "image": "https://i.guim.co.uk/img/media/9cf518498e1a83e5afde1061d1c7b809542a1ced/0_256_1200_960/master/1200.jpg?width=700&quality=85&auto=format&fit=max&s=a79e11ce26890d8d86d4fa7a14f81506",
-     "topic": "world"
-    },
-    {
-     "title": "Lebanon’s second airport brings optimism over potential economic boost",
-     "url": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
-     "summary": "Locals have high hopes that opening of Rene Moawad International Airport will help underserved region.",
+     "title": "Tensions flare in Beirut as Hezbollah supporters block major roads",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
+     "summary": "Major roads in Beirut have reopened following renewed protests by Hezbollah supporters.",
      "source": "Al Jazeera",
-     "published": "2026-12-29T13:00:27+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T082631Z_522532612_RC2KDPA5A7CN_RTRMADP_3_LEBANON-AIRPORT-NORTH-FLIGHT-1798021469.jpg?resize=1920%2C1440",
+     "published": "2026-12-30T12:18:53+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798633098.jpg?resize=1920%2C1080&quality=80",
      "topic": "world"
     },
     {
-     "title": "What ties does Cuba have to Russia and China, and could they act?",
-     "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
-     "summary": "Moscow and Beijing have requested emergency UN Security Council session to discuss US attacks on their longtime ally.",
-     "source": "Al Jazeera",
-     "published": "2026-12-29T12:46:45+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261228__E3JY774__v2__HighRes__CubaUsConflictAttackProtest-1798523200.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "Andy Burnham says UK cannot support US strikes against Cuba",
-     "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-     "summary": "Prime minister says Britain is focusing on de-escalation and diplomacy and is in touch with the US and partners US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba and has seen no evidence to justify the US president’s actions. A day after the American operation on Havana began, the prime minister said Britain did not back the US intervention, posting…",
+     "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+     "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+     "summary": "Denise Coates’s gambling firm reports record revenue of just above £4bn in year to end of March 2026 Britain’s richest businesswoman, the Bet365 tycoon Denise Coates, has awarded herself £276m in pay and dividends, taking her lifetime earnings from her global online gambling empire beyond £3bn. Bet365, which Coates started in a portable building in Stoke-on-Trent , reported record revenue of just above £4bn in the…",
      "source": "The Guardian",
-     "published": "2026-12-29T12:12:57+00:00",
-     "image": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=700&quality=85&auto=format&fit=max&s=37c2176ec850c2760a482a5b48ac3dcc",
+     "published": "2026-12-30T12:18:25+00:00",
+     "image": "https://i.guim.co.uk/img/media/0f22f8d4a9fe1bf2427889753ad338156f3b557f/460_1076_1876_1499/master/1876.jpg?width=700&quality=85&auto=format&fit=max&s=e3ce44491d52612d163cc08c1cbc3544",
      "topic": "world"
     },
     {
-     "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
-     "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
-     "summary": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that was incredibly rare. He came about as close as he ever does to saying sorry to a leader of a Nato country. The Russian president picked up the phone to his Finnish counterpart, Alexander Stubb, acknowledged that a Russian cruise missile had entered Finnish…",
+     "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+     "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+     "summary": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by racist chanting and the display of a fake pig’s head draped in a keffiyeh. The fixture on Tuesday between the Jerusalem-based club Beitar…",
      "source": "The Guardian",
-     "published": "2026-12-29T12:08:45+00:00",
-     "image": "https://i.guim.co.uk/img/media/680ac02a363b1eac77ce47bc2f1f96e0ff7e7afc/89_0_4804_3846/master/4804.jpg?width=700&quality=85&auto=format&fit=max&s=175c4894e233e77b32e4b3cf74e362d2",
+     "published": "2026-12-30T12:13:37+00:00",
+     "image": "https://i.guim.co.uk/img/media/76a87486eb4ee4f8574b3f24dc11716a10f465f5/768_0_5663_4529/master/5663.jpg?width=700&quality=85&auto=format&fit=max&s=4a8e84ee1989bf6b90f27f4ae15f79be",
      "topic": "world"
     },
     {
-     "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
-     "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
-     "summary": "Questions being raised on whether her aborted homecoming was calculated gamble, and if it has deepened Delhi-Dhaka rift.",
-     "source": "Al Jazeera",
-     "published": "2026-12-29T12:07:57+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T055408Z_834392359_RC2TGPA5XNA4_RTRMADP_3_BANGLADESH-POLITICS-HASINA-1798439091.jpg?resize=1920%2C1440",
+     "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+     "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+     "summary": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an…",
+     "source": "The Guardian",
+     "published": "2026-12-30T12:12:27+00:00",
+     "image": "https://i.guim.co.uk/img/media/aa348308bf2f8cbbed9230d34d3b5d5d6256edf5/1820_777_5190_4152/master/5190.jpg?width=700&quality=85&auto=format&fit=max&s=c28d643a6e314acbc32c6fd9a59ee5d1",
      "topic": "world"
     },
     {
-     "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-     "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-     "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+     "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+     "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+     "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
      "source": "BBC World",
-     "published": "2026-12-29T11:22:35+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png",
+     "published": "2026-12-30T12:01:59+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
      "topic": "world"
     },
     {
-     "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-     "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-     "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+     "title": "Giant hailstones pelt Argentina during severe storm",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
+     "summary": "Giant hailstones battered the city of Cordoba during a powerful storm, as torrential rain dumped 43mm in 35 minutes.",
+     "source": "Al Jazeera",
+     "published": "2026-12-30T11:59:18+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798631950.jpg?resize=1920%2C1080&quality=80",
+     "topic": "world"
+    },
+    {
+     "title": "Russ Winstanley, pioneering northern soul DJ, dies aged 74",
+     "url": "https://www.theguardian.com/music/2026/dec/30/russ-winstanley-pioneering-northern-soul-dj-wigan-casino-dies",
+     "summary": "‘Mr Wigan Casino’ turned nightclub into venue that drew more than 4m visitors before becoming star in his own right • Share your memories of northern soul and Wigan Casino Tributes have been paid to the pioneering northern soul DJ Russ Winstanley, who has died aged 74. Winstanley founded the renowned Wigan Casino all-nighters in 1973, turning the venue into a global centre for soul music fans. By the time it closed…",
+     "source": "The Guardian",
+     "published": "2026-12-30T11:56:43+00:00",
+     "image": "https://i.guim.co.uk/img/media/03ad97336c4720d4de027431119fcc55bea7f815/0_0_2039_1632/master/2039.jpg?width=700&quality=85&auto=format&fit=max&s=ea64c4e79bd41b6b9ae1fc5dd62d850a",
+     "topic": "world"
+    },
+    {
+     "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+     "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
      "source": "BBC World",
-     "published": "2026-12-29T11:19:52+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg",
+     "published": "2026-12-30T11:56:25+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/da79/live/aab24870-0442-11f2-b2f2-99ab563de293.jpg",
+     "topic": "world"
+    },
+    {
+     "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+     "url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
+     "summary": "Prosecutors say they discovered video material produced by the man intended to promote al-Qaeda.",
+     "source": "Al Jazeera",
+     "published": "2026-12-30T11:51:06+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b34e8380f-1798629432.jpg?resize=1920%2C1440",
+     "topic": "world"
+    },
+    {
+     "title": "Corsican crime figure shot dead in French Riviera",
+     "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
+     "summary": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
+     "source": "BBC World",
+     "published": "2026-12-30T11:50:23+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dfc3/live/6c608ae0-0439-11f2-867a-3f6d23f2a099.jpg",
+     "topic": "world"
+    },
+    {
+     "title": "What reasons are US leaders giving for Cuba strikes?",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+     "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+     "source": "BBC World",
+     "published": "2026-12-30T11:43:44+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8528/live/3b44cb10-029a-11f2-8bae-f330ea4b322a.jpg",
+     "topic": "world"
+    },
+    {
+     "title": "Fan violence halts football game in Mogadishu",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
+     "summary": "According to local media reports, young Somali footballer Ahmed Zakariye has died following fan violence at a game.",
+     "source": "Al Jazeera",
+     "published": "2026-12-30T11:33:35+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798630389.jpg?resize=1920%2C1080&quality=80",
      "topic": "world"
     }
    ],
@@ -484,6 +466,42 @@
    "icon": "🏛️",
    "color": "#b8860b",
    "articles": [
+    {
+     "title": "Philosophy Summer Programs 2027",
+     "url": "https://dailynous.com/2026/12/29/philosophy-summer-programs-2027/",
+     "summary": "Are you putting on a philosophy summer program, philosophy summer school, or philosophy camp in 2027? Listing your summer programs here at Daily Nous increases the chances […]",
+     "source": "Daily Nous",
+     "published": "2026-12-29T15:58:16+00:00",
+     "image": "https://dailynous.com/wp-content/uploads/2026/12/summer-programs-2027-all-1024x731.jpg",
+     "topic": "philosophy"
+    },
+    {
+     "title": "Philosophy Summer Programs for Graduate Students / PhDs – 2027",
+     "url": "https://dailynous.com/2026/12/29/philosophy-summer-programs-for-graduate-students-phds-2027/",
+     "summary": "Please use the comments section on this post to share information about Summer 2027 Programs in Philosophy for graduate students and/or PhDs in philosophy. If […]",
+     "source": "Daily Nous",
+     "published": "2026-12-29T15:58:10+00:00",
+     "image": "https://dailynous.com/wp-content/uploads/2026/12/summer-programs-2027-grad-1024x731.jpg",
+     "topic": "philosophy"
+    },
+    {
+     "title": "Philosophy Summer Programs for College Students – 2027",
+     "url": "https://dailynous.com/2026/12/29/philosophy-summer-programs-for-college-students-2027/",
+     "summary": "Please use the comments section on this post to share information about Summer 2026 Programs in Philosophy for college students. If you are organizing such […]",
+     "source": "Daily Nous",
+     "published": "2026-12-29T15:58:05+00:00",
+     "image": "https://dailynous.com/wp-content/uploads/2026/12/summer-programs-2027-college-1024x731.jpg",
+     "topic": "philosophy"
+    },
+    {
+     "title": "Philosophy Summer Programs for High School Students – 2027",
+     "url": "https://dailynous.com/2026/12/29/philosophy-summer-programs-for-high-school-students-2027/",
+     "summary": "Please use the comments section on this post to share information about Summer 2027 Programs in Philosophy for high school students. If you are organizing […]",
+     "source": "Daily Nous",
+     "published": "2026-12-29T15:57:57+00:00",
+     "image": "https://dailynous.com/wp-content/uploads/2026/12/summer-programs-2027-high-school-1024x731.jpg",
+     "topic": "philosophy"
+    },
     {
      "title": "Struggling Students Without Diagnoses",
      "url": "https://dailynous.com/2026/12/28/struggling-students-without-diagnoses/",
@@ -555,60 +573,6 @@
      "published": "2026-12-23T18:16:09+00:00",
      "image": "https://i.guim.co.uk/img/media/c0f2e348687d6a5da5d7752fd240d450ec3e253e/285_0_1350_1080/master/1350.jpg?width=700&quality=85&auto=format&fit=max&s=04802db8650180cdac8212e23d1f85cc",
      "topic": "philosophy"
-    },
-    {
-     "title": "The Methods of Ethics: The Poem",
-     "url": "https://dailynous.com/2026/12/23/the-methods-of-ethics-the-poem/",
-     "summary": "While Derek Parfit seems to have thought Henry Sidwick’s The Methods of Ethics was the greatest book in the history of moral philosophy, as Aaron […]",
-     "source": "Daily Nous",
-     "published": "2026-12-23T17:41:21+00:00",
-     "image": "https://dailynous.com/wp-content/uploads/2026/12/Sidgwick-Henry-smiling.jpg",
-     "topic": "philosophy"
-    },
-    {
-     "title": "The Well-Rounded Grad Student (guest post)",
-     "url": "https://dailynous.com/2026/12/23/the-well-rounded-grad-student-guest-post/",
-     "summary": "“Grad school is a real part of your life, not just a holding pen while you wait for real life to start.” As the end […]",
-     "source": "Daily Nous",
-     "published": "2026-12-23T11:30:00+00:00",
-     "image": "https://dailynous.com/wp-content/uploads/2026/12/Fortescue-Brickdale-Eleanor-Gather-Ye-Rosebuds-Mirror-Book-2.jpg",
-     "topic": "philosophy"
-    },
-    {
-     "title": "Penny, here",
-     "url": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
-     "summary": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
-     "source": "Aeon",
-     "published": "2026-12-23T11:01:00+00:00",
-     "image": "https://images.aeonmedia.co/images/379a23d7-0e71-4f26-8863-d3bb6ed9c6f3/penny-here-landscape-1-v2.jpg?width=1200&quality=75&format=auto",
-     "topic": "philosophy"
-    },
-    {
-     "title": "Understanding seasonal affective disorder",
-     "url": "https://psyche.co/videos/the-elusive-causes-of-seasonal-depression-and-how-to-treat-it",
-     "summary": "As the days shorten, about one per cent of people fall into depression. A psychologist explains what scientists know so far - Video by TED-Ed Watch on Psyche",
-     "source": "Psyche",
-     "published": "2026-12-23T11:01:00+00:00",
-     "image": "https://images.aeonmedia.co/images/ee3470f4-62b4-40fc-9d9a-ca07cd9afa44/understanding-seasonal-affective-disorder-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
-     "topic": "philosophy"
-    },
-    {
-     "title": "The last heresy",
-     "url": "https://psyche.co/turning-points/my-fiance-doesnt-like-dogs-the-red-flag-was-my-reaction",
-     "summary": "When my fiancé pulled away from the new puppy, I saw a red flag. But I’m the one with the problem - by Olivia Richter Read on Psyche",
-     "source": "Psyche",
-     "published": "2026-12-23T11:00:00+00:00",
-     "image": "https://images.aeonmedia.co/images/21821e53-da56-4870-afdf-eec9be899e53/main-winni-scale.jpg?top=129&left=0&cropWidth=2480&cropHeight=1395&width=1200&quality=75&format=auto",
-     "topic": "philosophy"
-    },
-    {
-     "title": "Alvin Plantinga (1932-2026)",
-     "url": "https://dailynous.com/2026/12/22/alvin-plantinga-1932-2026/",
-     "summary": "Alvin Carl Plantinga, professor emeritus of philosophy at the University of Notre Dame and one of the most influential philosophers of religion of his time, […]",
-     "source": "Daily Nous",
-     "published": "2026-12-22T17:36:29+00:00",
-     "image": "https://dailynous.com/wp-content/uploads/2026/12/plantinga-alvin.jpg",
-     "topic": "philosophy"
     }
    ],
    "sources": [
@@ -644,6 +608,24 @@
    "icon": "💞",
    "color": "#e0457b",
    "articles": [
+    {
+     "title": "Love can be refashioned: what my parents’ divorce taught me about marriage",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/29/love-refashioned-parents-divorce-taught-about-marriage",
+     "summary": "Their divorce called the pride I’d felt in them as a couple into question – that was, until I saw them unpicking the life they’d created together Just over 10 years ago, Mum and Dad randomly asked to Skype. They had some news to deliver: they were getting divorced. I wasn’t exactly gobsmacked as they’d been living apart for some years, Dad in Alice Springs and Mum in rural Victoria. But the news wasn’t wholly…",
+     "source": "The Guardian",
+     "published": "2026-12-29T19:00:01+00:00",
+     "image": "https://i.guim.co.uk/img/media/0f04344a20581a03f1fa4c904a980404685370af/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=390f63e91979ed83f64f25ed63c78891",
+     "topic": "relationships"
+    },
+    {
+     "title": "The Best Greater Good Articles of 2026",
+     "url": "https://greatergood.berkeley.edu/article/item/the_best_greater_good_articles_of_2026",
+     "summary": "Here are the 20 most popular Greater Good articles from the past year, according to Google Analytics, followed by our staff’s nominations for the 10 best (but not-as-popular) articles we published in the past year. 1. How to Let Go of Little Annoyances, by Jill Suttie: How we deal with our daily hassles can profoundly affect our health and relationships. Here’s how to do better. 2. 10 Movies That Highlight the Best…",
+     "source": "Greater Good",
+     "published": "2026-12-29T16:46:00+00:00",
+     "image": "https://ggsc.s3.us-west-2.amazonaws.com/assets/images/what_if_we_could_spread_compassion_like_a_disease_2_-_abcdef_-_0a21b39134b316e51cdc0dd96c5e6bca3c0093e9-fb_-_abcdef_-_94b15742ccdfc3b16fb1fe35872167fe8d42c35d.jpg",
+     "topic": "relationships"
+    },
     {
      "title": "Lessons in Realistic Optimism From Young Activists",
      "url": "https://greatergood.berkeley.edu/article/item/lessons_in_realistic_optimism_from_young_activists",
@@ -699,30 +681,12 @@
      "topic": "relationships"
     },
     {
-     "title": "Forget the seven-year itch: 20 years is the real danger zone for a marriage. But this advice could help | Philippa Perry",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/26/marriage-20-years-divorce-advice-reasons-why",
-     "summary": "Data shows more divorces are happening at the two-decade mark. Here are some reasons why – and how to tackle them According to figures from the Office for National Statistics, the seven-year itch that many marriages face has been overtaken by the 20-year glitch . The data shows that more than a quarter of divorces between opposite-sex couples in England and Wales happen after two decades or more together. The…",
-     "source": "The Guardian",
-     "published": "2026-12-26T05:00:12+00:00",
-     "image": "https://i.guim.co.uk/img/media/55f266126ee38eb3984dcdbe9176784c63e01e67/0_0_1500_1200/master/1500.jpg?width=700&quality=85&auto=format&fit=max&s=c611dc1afeb3f08a72c283b29d74ebe1",
-     "topic": "relationships"
-    },
-    {
      "title": "Can You Get Happier and More Resilient in One Month?",
      "url": "https://greatergood.berkeley.edu/article/item/can_you_get_happier_and_more_resilient_in_one_month",
      "summary": "At the start of a new year, many people—myself included—think about setting goals and making resolutions to guide and motivate the year. To help people work toward their New Year’s aspirations last January, the Greater Good Science Center created a four-week online program to support finding meaning and personal growth, then invited our community to try it out. The program, called the New Year’s Pathway to…",
      "source": "Greater Good",
      "published": "2026-12-23T16:12:00+00:00",
      "image": "https://greatergood.berkeley.edu/images/uploads/Virtues_Pathway_to_Happiness.jpg",
-     "topic": "relationships"
-    },
-    {
-     "title": "What If We Focused on Pleasure Instead of Desire?",
-     "url": "https://www.gottman.com/blog/what-if-we-focused-on-pleasure-instead-of-desire/",
-     "summary": "Discover how shifting the focus from sexual desire to shared pleasure can reduce expectations, deepen intimacy, and foster a more satisfying sexual relationship.",
-     "source": "The Gottman Institute",
-     "published": "2026-12-22T20:33:34+00:00",
-     "image": "https://www.gottman.com/wp-content/uploads/2026/12/GettyImages-2259972497.webp",
      "topic": "relationships"
     }
    ],
@@ -753,6 +717,15 @@
    "icon": "📈",
    "color": "#2e86de",
    "articles": [
+    {
+     "title": "Do you work for Poundstretcher? Tell us how you’re affected by the retailer’s uncertain future",
+     "url": "https://www.theguardian.com/business/2026/dec/29/do-you-work-for-poundstretcher-tell-us-how-youre-affected",
+     "summary": "How is the uncertainty affecting you and your colleagues? What would redundancy mean for you and your family? Thousands of Poundstretcher workers face an uncertain future after the budget retailer said it intends to appoint administrators . The directors of the high street retailer have filed a notice of intention to appoint administrators after failing to find a buyer, putting about 3,000 high street jobs at risk…",
+     "source": "The Guardian",
+     "published": "2026-12-29T15:28:46+00:00",
+     "image": "https://i.guim.co.uk/img/media/3523308c7677b1792f54d2146bc1f1e8ab342db6/1198_0_6723_5381/master/6723.jpg?width=700&quality=85&auto=format&fit=max&s=a8a37a1301fa6c0d3bcd0dcb0980580f",
+     "topic": "career"
+    },
     {
      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
@@ -787,15 +760,6 @@
      "source": "The Guardian",
      "published": "2026-12-24T06:00:53+00:00",
      "image": "https://i.guim.co.uk/img/media/d3d8d64d7eb06d025646776c89c30fa9fb5fdf20/22_0_2916_2333/master/2916.jpg?width=700&quality=85&auto=format&fit=max&s=71548e520071088abe87d83ae0949cd0",
-     "topic": "career"
-    },
-    {
-     "title": "A better deal for gen Z would be good for us all | Letters",
-     "url": "https://www.theguardian.com/society/2026/dec/22/a-better-deal-for-gen-z-would-be-good-for-us-all",
-     "summary": "Readers respond to an article by Polly Toynbee in which she argues that this maligned generation offers us hope Polly Toynbee is right to highlight concerns over negative stereotypes of younger people ( Ignore the brickbats: gen Z is the most maligned generation – yet it offers the most hope for all our futures, 15 December ). This is a problem for gen Z, but has been common to young people in many generations past…",
-     "source": "The Guardian",
-     "published": "2026-12-22T17:49:04+00:00",
-     "image": "https://i.guim.co.uk/img/media/0cec55b4d7b956f9283b03073982e3fa9406bb37/91_0_2588_2070/master/2588.jpg?width=700&quality=85&auto=format&fit=max&s=800d10a5eea13b45cedb2e7c6b4bda38",
      "topic": "career"
     }
    ],
