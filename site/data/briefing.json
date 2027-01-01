@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T13:02:59.138782+00:00",
+ "generated_at": "2027-01-01T13:37:45.719703+00:00",
  "highlights": [
-  "https://www.psypost.org/new-psychology-research-indicates-dissimilarity-pessimism-is-widespread-and-prevents-people-from-connecting/",
-  "https://www.theguardian.com/commentisfree/2026/dec/31/me-diagnosis-science-women-dismissed-medical-profession",
-  "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
-  "https://www.theguardian.com/world/2026/dec/30/humanism-isnt-the-same-as-human-exceptionalism",
-  "https://www.theguardian.com/lifeandstyle/2026/dec/31/you-be-the-judge-should-my-wife-stop-leaving-cups-all-over-the-house",
+  "https://www.psypost.org/parents-happiness-is-linked-to-how-their-culture-handles-uncertainty-new-study-suggests/",
+  "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+  "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+  "https://dailynous.com/2026/12/31/philosophers-comment-on-the-us-attack-on-cuba/",
+  "https://greatergood.berkeley.edu/article/item/your_happiness_calendar_for_january_2027",
   "https://www.theguardian.com/commentisfree/2026/dec/31/maxxing-maxxed-out-minimise-life-style-declutter",
   "https://www.sciencedaily.com/releases/2026/12/261230080901.htm"
  ],
@@ -17,21 +17,57 @@
    "color": "#7c5cff",
    "articles": [
     {
-     "title": "New psychology research indicates “dissimilarity pessimism” is widespread and prevents people from connecting",
-     "url": "https://www.psypost.org/new-psychology-research-indicates-dissimilarity-pessimism-is-widespread-and-prevents-people-from-connecting/",
-     "summary": "People often assume someone from a different background is less interested in talking than they are. Across six experiments, researchers found this \"dissimilarity pessimism\" across race, workplace roles, and even made-up personality types.",
+     "title": "Parents’ happiness is linked to how their culture handles uncertainty, new study suggests",
+     "url": "https://www.psypost.org/parents-happiness-is-linked-to-how-their-culture-handles-uncertainty-new-study-suggests/",
+     "summary": "Does parenthood relate to happiness differently around the world? A survey of more than 330,000 people in 82 countries suggests parents report slightly lower well-being than nonparents primarily in cultures that prefer predictability and routines.",
      "source": "PsyPost",
-     "published": "2026-12-31T13:00:28+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/loner.jpg",
+     "published": "2027-01-01T13:00:16+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/happy-family-parents-with-children.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Mothers in more conservative couples are somewhat more likely to see parenting as unfair, study finds",
-     "url": "https://www.psypost.org/mothers-in-more-conservative-couples-are-somewhat-more-likely-to-see-parenting-as-unfair-study-finds/",
-     "summary": "New research suggests mothers of young children tend to see the parenting split as less fair when fathers are more politically conservative, and that sense of unfairness is linked to lower relationship quality and parenting satisfaction.",
+     "title": "Psychology study finds popular New Year’s resolution advice shows no convincing payoff over 12 months",
+     "url": "https://www.psypost.org/psychology-study-finds-popular-new-years-resolution-advice-shows-no-convincing-payoff-over-12-months/",
+     "summary": "Popular goal-setting advice may do little to help New Year’s resolutions last. In a yearlong study published in PLOS One, one-time prompts on social support, subgoals, or SMART goals showed no convincing benefit over no extra advice.",
      "source": "PsyPost",
-     "published": "2026-12-31T11:00:49+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/stressed-overwhelmed-mother.jpg",
+     "published": "2027-01-01T11:00:14+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/choosing-between-food-or-exercise.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "Fear of rejection and pressure to “be a man” linked to deeper frustration over not finding a partner",
+     "url": "https://www.psypost.org/fear-of-rejection-and-pressure-to-be-a-man-linked-to-deeper-frustration-over-not-finding-a-partner/",
+     "summary": "Even among young men experiencing similar levels of romantic loneliness, those worried about falling short of masculine norms report more frustration over not finding a partner, according to new research published in the European Journal of Social Psychology.",
+     "source": "PsyPost",
+     "published": "2027-01-01T01:00:34+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2025/06/sad-depressed-man.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "Separation anxiety and parental accommodation are more tightly linked when attachment security is lower",
+     "url": "https://www.psypost.org/child-attachment-security-shapes-the-link-between-parental-accommodation-and-sep/",
+     "summary": "When parents adjust daily routines to calm a child's fears, how strongly does that tie to separation anxiety? A study of 243 anxious children suggests the strength of that link varies with attachment security.",
+     "source": "PsyPost",
+     "published": "2026-12-31T23:00:16+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2023/05/sad-boy-child.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "New study sheds light on how appreciating your body relates to sexual difficulties, for both you and your partner",
+     "url": "https://www.psypost.org/new-study-sheds-light-on-how-appreciating-your-body-relates-to-sexual-difficulties-for-both-you-and-your-partner/",
+     "summary": "People who appreciate their bodies tend to report fewer distressing sexual difficulties, regardless of gender identity or sexual orientation. A study of 151 couples suggests their partners report fewer difficulties too, though only among heterosexual partners.",
+     "source": "PsyPost",
+     "published": "2026-12-31T21:00:58+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/happy-couple-in-bed.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "Why does MDMA make heavy-drinking rats cut back? Neuroscientists point to the amygdala",
+     "url": "https://www.psypost.org/why-does-mdma-make-heavy-drinking-rats-cut-back-neuroscientists-point-to-the-amygdala/",
+     "summary": "MDMA, the drug known as ecstasy, made rats bred for heavy drinking cut back on alcohol from the very first dose, without changing their anxiety. The effect may involve the brain's own opioid-like signaling systems.",
+     "source": "PsyPost",
+     "published": "2026-12-31T19:00:19+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2024/11/prefrontal-cortext-amygdala-hypothalamus-cerebellum-hippocampus.jpg",
      "topic": "psychology"
     },
     {
@@ -50,42 +86,6 @@
      "source": "The Guardian",
      "published": "2026-12-31T00:00:35+00:00",
      "image": "https://i.guim.co.uk/img/media/c9f2ae09f0a2995e7a4d5423a500b49eedb1e13a/1050_0_5250_4200/master/5250.jpg?width=700&quality=85&auto=format&fit=max&s=6e6f97475bf356d88cc13d5ca02a1657",
-     "topic": "psychology"
-    },
-    {
-     "title": "Psychology says family weight teasing in teen girls is linked to emotional eating and higher obesity odds 15 years later",
-     "url": "https://www.psypost.org/psychology-says-family-weight-teasing-in-teen-girls-is-linked-to-emotional-eating-and-higher-obesity-odds-15-years-later/",
-     "summary": "You reach across the dinner table for a second serving, and a parent tosses off a quick line about your plate or your waist. A grin follows, maybe a soft laugh, signaling that everyone should move right along. It’s easy to assume that classmates, glossy ads, and social media have the most to do with […]",
-     "source": "PsyPost",
-     "published": "2026-12-30T23:00:08+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/sad-girl-in-bedroom.jpg",
-     "topic": "psychology"
-    },
-    {
-     "title": "A computer model of emotion suggests outward composure can mask very different internal costs",
-     "url": "https://www.psypost.org/a-computer-model-of-emotion-suggests-outward-composure-can-mask-very-different-internal-costs/",
-     "summary": "A new computer simulation published in Acta Psychologica suggests standing firm under pressure can hide a steep cost, and changing how stress and avoidance are weighted can flip which model looks best.",
-     "source": "PsyPost",
-     "published": "2026-12-30T21:00:06+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/stoic-woman.jpg",
-     "topic": "psychology"
-    },
-    {
-     "title": "Campus sugar dating tied to higher debt, trauma histories, and depression risk",
-     "url": "https://www.psypost.org/about-1-in-20-undergraduates-at-a-u-s-university-reported-sugar-dating-study-fin/",
-     "summary": "A survey of 1,582 undergraduates at a U.S. university found that 5.2 percent had engaged in sugar dating, a practice linked to Pell Grant eligibility, childhood trauma, and elevated depressive symptoms.",
-     "source": "PsyPost",
-     "published": "2026-12-30T19:00:05+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/woman-flirting-with-old-rich-man.jpg",
-     "topic": "psychology"
-    },
-    {
-     "title": "Not one of thousands of people said computers deserve human treatment, but psychology researchers caught them being polite anyway",
-     "url": "https://www.psypost.org/not-one-of-thousands-of-people-said-computers-deserve-human-treatment-but-psychology-researchers-caught-them-being-polite-anyway/",
-     "summary": "Adults insist computers have no feelings, yet three psychology studies show knowing something isn't alive doesn't stop people from going easy on a machine or seeing motives in glitchy gadgets.",
-     "source": "PsyPost",
-     "published": "2026-12-30T17:00:03+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/man-on-laptop-computer.jpg",
      "topic": "psychology"
     },
     {
@@ -132,15 +132,6 @@
      "published": "2026-12-27T12:00:51+00:00",
      "image": "https://i.guim.co.uk/img/media/f24d02aaf92a8c8b989bd378c4e81a595bc208dd/73_0_4991_3992/master/4991.jpg?width=700&quality=85&auto=format&fit=max&s=e08e91a74bf1164378030de38c4889ec",
      "topic": "psychology"
-    },
-    {
-     "title": "Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/25/christmas-compulsory-cheer-science-forced-smile-festive-spirit",
-     "summary": "A forced smile might lift a flagging festive spirit, but research tells us it can eventually bring out your inner Scrooge IT’S CHRISTMAS! The season of compulsory cheer, when even the most determined grinch is expected to crack a smile. For me, that means saying “cheese” for the 14th family photo and squealing “Oh, you shouldn’t have!” at the gifts people genuinely shouldn’t have. For my daughter, it means forcing a…",
-     "source": "The Guardian",
-     "published": "2026-12-25T12:00:52+00:00",
-     "image": "https://i.guim.co.uk/img/media/6ca07d0e445041d780d5246017e6846bef8365b3/0_0_4280_3424/master/4280.jpg?width=700&quality=85&auto=format&fit=max&s=7dc5b0db8e9dd4fc8db04359da03ccca",
-     "topic": "psychology"
     }
    ],
    "sources": [
@@ -171,129 +162,129 @@
    "color": "#0fa3b1",
    "articles": [
     {
-     "title": "My ME diagnosis pushed me to understand the science behind it. Too many still think it’s ‘all in your head’ | JJ Fox",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/31/me-diagnosis-science-women-dismissed-medical-profession",
-     "summary": "People who have the illness, especially women, are routinely dismissed by the medical profession. That needs to stop Why does uncertainty about a woman’s biology so often become certainty about her psychology? I am an actor, or I was before I became unable to reliably sit up. I played Queen Judith in Vikings among other roles, until I was hospitalised with an acute Epstein-Barr virus infection and severe viral…",
+     "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+     "url": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+     "summary": "Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people Cheryl Gates was looking for answers. Her 10-year marriage had become strained, and in 2025 she increasingly took solace in ChatGPT, asking it for advice on gardening, children’s activities and her marital life. The 43-year-old vented about her husband being “controlling”…",
      "source": "The Guardian",
-     "published": "2026-12-31T13:00:52+00:00",
-     "image": "https://i.guim.co.uk/img/media/50b33484c07f7fa52c32371beb047b4446c6b2fa/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=1fd0c3656b799b12848c6792f1195088",
+     "published": "2027-01-01T12:00:19+00:00",
+     "image": "https://i.guim.co.uk/img/media/eb1178366a65ee1f55e69c30b22ad3f008ae323a/137_0_2507_2006/master/2507.jpg?width=700&quality=85&auto=format&fit=max&s=5ef7679fefe03da2db4d99dd7c3b0b25",
      "topic": "medicine"
     },
     {
-     "title": "Tens of thousands of NHS patients needing urgent care taken to hospital by taxi",
-     "url": "https://www.theguardian.com/society/2026/dec/31/nhs-patients-urgent-care-hospital-taxi",
-     "summary": "Exclusive: Widespread use of taxis across England and Scotland has sparked fears patients could deteriorate en route Tens of thousands of patients are being taken to hospital by taxi after asking the NHS for urgent or emergency medical care, the Guardian has found. The NHS’s widespread use of taxis in England and Scotland has raised concerns that patients may deteriorate en route to hospital because drivers cannot…",
+     "title": "Death of doctor jailed by China for criticising traditional medicine sparks grief and anger",
+     "url": "https://www.theguardian.com/world/2027/jan/01/tan-qindong-death-chinese-doctor-outpouring-sadness-china",
+     "summary": "News of Tan Qindong’s death rekindled outrage about his jailing in a case that epitomised the helplessness of ordinary people The death of a doctor in China has provoked an outpouring of sadness and anger online, years after he was imprisoned for almost 100 days for criticising a brand of traditional medicinal liquor. Tan Qindong, a former anaesthetist from the southern province of Guangdong, died of a cardiac…",
      "source": "The Guardian",
-     "published": "2026-12-31T13:00:51+00:00",
-     "image": "https://i.guim.co.uk/img/media/5ba80d917026ac22a067b036b42d6cc5b33fe45a/754_0_5419_4333/master/5419.jpg?width=700&quality=85&auto=format&fit=max&s=47c9935c9c857cc43a3523a70f835c5d",
+     "published": "2027-01-01T11:30:16+00:00",
+     "image": "https://i.guim.co.uk/img/media/65ca2ed91f33aec0a42ebd96f3ca6a9c011c54ea/0_137_2000_1600/master/2000.jpg?width=700&quality=85&auto=format&fit=max&s=c965eeae386b9c3e68067fb453aebc3d",
      "topic": "medicine"
     },
     {
-     "title": "Study links overlooked RNA sequences to ALS onset and progression",
-     "url": "https://medicalxpress.com/news/2026-12-links-overlooked-rna-sequences-als.html",
-     "summary": "Amyotrophic lateral sclerosis (ALS) is a neurodegenerative condition associated with progressive damage to motor neurons, the nerve cells involved in voluntary movements. This condition is characterized by a gradual decline in the ability to move, speak, swallow and even breathe.",
-     "source": "Medical Xpress",
-     "published": "2026-12-31T12:40:01+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/rna.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "Cold-health alert across England as Storm Eric is set to bring snow and high winds to UK",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
-     "summary": "Met Office issues yellow weather warnings for snow across large parts of England, Wales and Scotland Snow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as authorities warn of extra pressure on health services in the cold weather across England. Storm Eric is set to bring windy conditions across southern England and Wales, with snow possible at higher elevations…",
+     "title": "Young men: are you under pressure over your fitness and appearance?",
+     "url": "https://www.theguardian.com/society/2027/jan/01/young-men-pressure-fitness-appearance-diet-looksmaxxing",
+     "summary": "How do you feel about the way you look? Are you taking steps to try to change it? We would like to hear from you As we enter the new year, we again face the annual push to lose weight, join the gym and get fit. There has long been an expectation on young women to present the perfect body type, but in recent years young men have come under growing pressure to match up to the hypermuscled images of social media.",
      "source": "The Guardian",
-     "published": "2026-12-31T12:38:47+00:00",
-     "image": "https://i.guim.co.uk/img/media/bdc48326f3818dbbb9f206bae5cdb3eef870f155/149_0_3464_2772/master/3464.jpg?width=700&quality=85&auto=format&fit=max&s=7bef943274dd02720c9feeb1480ab490",
+     "published": "2027-01-01T09:00:16+00:00",
+     "image": "https://i.guim.co.uk/img/media/dab916f99f3a65c7fe1bd3b22596b044beec675e/317_0_4275_3420/master/4275.jpg?width=700&quality=85&auto=format&fit=max&s=6ae78b2970bbd1225ce3285f561816a0",
      "topic": "medicine"
     },
     {
-     "title": "Building your own exercise playlist is sound advice, research shows",
-     "url": "https://medicalxpress.com/news/2026-12-playlist-advice.html",
-     "summary": "Austin Head set two Guinness World Records this year for the most lunges within one and three minutes while wearing a 20-pound (9-kilogram) weighted vest. And he has Beyoncé to thank.",
-     "source": "Medical Xpress",
-     "published": "2026-12-31T11:13:12+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/be-well-exercise-playl.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
-     "url": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
-     "summary": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
+     "title": "Competing in Miss Universe was 'life-changing'",
+     "url": "https://www.bbc.co.uk/news/articles/cmvgg80nzdwyo?at_medium=RSS&at_campaign=rss",
+     "summary": "Angela Aumonier, who represents Great Britain, says the experience has given her a stronger voice.",
      "source": "BBC Health",
-     "published": "2026-12-31T10:50:55+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8291/live/935dabd0-050d-11f2-8c99-63d4bb1b0bbe.jpg",
+     "published": "2027-01-01T07:42:39+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5cf8/live/19eb0700-0537-11f2-99bc-6bc8f8b395ce.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Now that we’ve maxxed out the craze for maxxing, it’s a good time to minimise | André Spicer",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/31/maxxing-maxxed-out-minimise-life-style-declutter",
-     "summary": "In this season of stuff and more stuff, here is the social and scientific case for scaling down. Wise people say less is more for a reason André Spicer is professor of organisational behaviour at the Bayes Business School at City, University of London Self-maximisation seems to be everywhere. People are looksmaxxing , fibremaxxing , frictionmaxxing and even whimsymaxxing . Dictionary.com named “maxxing” as its word…",
-     "source": "The Guardian",
-     "published": "2026-12-31T10:00:46+00:00",
-     "image": "https://i.guim.co.uk/img/media/cf4dd71781568ac404a5d6ff3a33b9bb689e7cd4/787_0_3775_3023/master/3775.jpg?width=700&quality=85&auto=format&fit=max&s=6b898c911e21c9c5765457e5b89c78dc",
-     "topic": "medicine"
-    },
-    {
-     "title": "‘Abusive patent games’ to delay cheaper drugs cost NHS millions, makers of generics say",
-     "url": "https://www.theguardian.com/society/2026/dec/31/patent-games-delay-cheaper-medicines-cost-nhs-millions",
-     "summary": "Medicines UK argues more routine legal interventions by health service would stop profiting from IP system Pharmaceutical companies are routinely using patents and legal challenges to delay cheaper medicines reaching the market, potentially costing the NHS hundreds of millions of pounds, generic drugmakers have claimed. With a wave of patent expiries on big-selling drugs approaching, cheaper generic versions could…",
-     "source": "The Guardian",
-     "published": "2026-12-31T07:00:45+00:00",
-     "image": "https://i.guim.co.uk/img/media/47c5913a19041d4a74ca4606c3dd6c3c415b1746/250_0_2624_2100/master/2624.jpg?width=700&quality=85&auto=format&fit=max&s=3bb71e29b564b7a552022c21551f90c4",
-     "topic": "medicine"
-    },
-    {
-     "title": "MBE for campaigner who got menopause on curriculum",
-     "url": "https://www.bbc.co.uk/news/articles/cr899y9vvx8zo?at_medium=RSS&at_campaign=rss",
-     "summary": "Diane Danzebrink pushes for change since experiencing the \"woeful\" lack of information on menopause.",
+     "title": "Closed community hub premises could be sold",
+     "url": "https://www.bbc.co.uk/news/articles/ckx22wp10z0jo?at_medium=RSS&at_campaign=rss",
+     "summary": "Administrators explore options for the sale and future use of Romney Marsh Community Hub in Kent.",
      "source": "BBC Health",
-     "published": "2026-12-31T06:31:45+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/11aa/live/087904b0-0445-11f2-b2f2-99ab563de293.jpg",
+     "published": "2027-01-01T07:04:26+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1634/live/70ca3440-0502-11f2-b979-8da7a3a83feb.png",
      "topic": "medicine"
     },
     {
-     "title": "'Dehumanising' - Blood cancer patients isolate for weeks with just a commode",
-     "url": "https://www.bbc.co.uk/news/articles/c9rkggg13vp7o?at_medium=RSS&at_campaign=rss",
-     "summary": "The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made.",
-     "source": "BBC Health",
-     "published": "2026-12-31T06:08:22+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cc6b/live/f2f38660-fad5-11f1-9a3b-5d1eca5dc5f4.jpg",
+     "title": "More than 1,000 under-fives with obesity treated in English hospitals in 2026",
+     "url": "https://www.theguardian.com/society/2027/jan/01/more-than-1000-under-fives-with-obesity-treated-in-english-hospitals-in-2026",
+     "summary": "NHS data analysis alarms public health experts who fear government has axed plan forcing retailers to sell healthier food More than 1,000 children with obesity aged four and under were treated in hospital in England last year, according to NHS figures that have prompted alarm among public health experts. Rising numbers of children are dangerously overweight, with 11% already officially living with obesity when they…",
+     "source": "The Guardian",
+     "published": "2027-01-01T06:00:13+00:00",
+     "image": "https://i.guim.co.uk/img/media/76f942f41947736fffc59db9dfeeb64f339c6466/0_0_3540_2832/master/3540.jpg?width=700&quality=85&auto=format&fit=max&s=f613cf25b069e2ab74cbf101bb9105d1",
      "topic": "medicine"
     },
     {
-     "title": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
+     "title": "Best of 2026: The body snatchers: how a young Nigerian man was lured to London in an organ-trafficking plot – podcast",
+     "url": "https://www.theguardian.com/news/audio/2027/jan/01/best-of-2026-the-body-snatchers-how-a-young-nigerian-man-was-lured-to-london-in-an-organ-trafficking-plot-podcast",
+     "summary": "To celebrate the winter edition of the Long Read magazine, every Monday and Friday for the rest of December we’re publishing some of our favourite crime-themed audio long reads of 2026, or an archive story from the magazine. Each episode features an introduction from one of the long read editors. This week from August: Daniel was working at a market in Lagos when he was given the chance to start anew in the UK. He…",
+     "source": "The Guardian",
+     "published": "2027-01-01T05:00:11+00:00",
+     "image": "https://i.guim.co.uk/img/media/16cf57f3b18d47aa2909be1969ea874598c1b907/0_998_4000_3198/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=02ebaaf6450509296e4a3119bb4198c6",
+     "topic": "medicine"
+    },
+    {
+     "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+     "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+     "summary": "Health leaders and politicians hail landmark law designed to create country’s first smoke-free generation The UK has permanently banned the sale or supply of cigarettes to anyone born after 2008 in a landmark moment for public health, becoming only the second country in the world to launch a generational ban on tobacco sales. On Friday, it became illegal to sell cigarettes and other tobacco products, herbal smoking…",
+     "source": "The Guardian",
+     "published": "2027-01-01T05:00:10+00:00",
+     "image": "https://i.guim.co.uk/img/media/c03d132e8ab9b1ec9f0165ccbcbc49fb9858ccf8/695_0_3542_2832/master/3542.jpg?width=700&quality=85&auto=format&fit=max&s=6514e076df2f1fc636c9fa4eaced1a89",
+     "topic": "medicine"
+    },
+    {
+     "title": "Why your hangover might feel especially bad - and food swaps to try today",
      "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-     "summary": "Dr Andrew Scholey, a member of the Alcohol Hangover Research Group, gives his advice on what to eat before a heavy night.",
+     "summary": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
      "source": "BBC Health",
-     "published": "2026-12-31T02:10:25+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/aa53/live/1ea5d200-045d-11f2-857b-116d6e26972c.jpg",
+     "published": "2027-01-01T01:43:13+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6047/live/4a9a2dd0-051f-11f2-857b-116d6e26972c.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Can the food we eat boost our mood?",
-     "url": "https://www.bbc.co.uk/news/articles/cwddd7l337pqo?at_medium=RSS&at_campaign=rss",
-     "summary": "There is a deep connection between our mind and our gut - so could the right foods boost our mental health?",
+     "title": "Lifelong smoking ban for under-18s starts in UK",
+     "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+     "summary": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
      "source": "BBC Health",
-     "published": "2026-12-31T01:18:06+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d330/live/cd42ec20-fd42-11f1-846a-eb263a05727a.jpg",
+     "published": "2027-01-01T00:03:29+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg",
      "topic": "medicine"
     },
     {
-     "title": "UK study finds Black and Asian women much less likely to have successful IVF",
-     "url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
-     "summary": "Exclusive: Disparities in live birth rates persist even after accounting for age, BMI and socioeconomic status Black and Asian women are significantly less likely to have successful IVF treatment resulting in a baby, according to the most comprehensive study of its kind. In the UK, births via IVF have increased in recent years, with about one in 32 births now the result of the treatment. Yet women from ethnic…",
-     "source": "The Guardian",
-     "published": "2026-12-30T23:44:12+00:00",
-     "image": "https://i.guim.co.uk/img/media/171752763d9dea4a49e357b1b4cb457ab558112d/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=e4a366fcf68b25c5679f61ee981feb52",
-     "topic": "medicine"
-    },
-    {
-     "title": "Adjuvant chemo use above 4-cm threshold does not improve survival in early-stage node-negative NSCLC",
-     "url": "https://medicalxpress.com/news/2026-12-adjuvant-chemo-cm-threshold-survival.html",
-     "summary": "For node-negative, surgically resected non-small cell lung cancer (NSCLC), an observed increase in use of adjuvant chemotherapy above the 4.0-cm threshold does not yield a meaningful survival difference, according to a study published in the Annals of Internal Medicine.",
+     "title": "South Africa confirms Zika virus in traveler from Vietnam",
+     "url": "https://medicalxpress.com/news/2026-12-south-africa-zika-virus-vietnam.html",
+     "summary": "South Africa has said a traveler returning from Vietnam was confirmed as having the Zika virus, but there was no evidence of local transmission.",
      "source": "Medical Xpress",
-     "published": "2026-12-30T23:40:01+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2024/lung-1.jpg",
+     "published": "2026-12-31T17:20:01+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2017/zika.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Scientists identify nearly 500 chemicals in pesticides that may increase breast cancer risk",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
+     "summary": "Scientists have identified nearly 500 chemicals used in pesticide products that may increase breast cancer risk, many of which receive limited safety scrutiny. The discovery raises troubling questions about everyday chemical exposures as breast cancer rates climb, particularly among younger women.",
+     "source": "ScienceDaily",
+     "published": "2026-12-31T17:11:49+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/spraying-pesticides-plants-in-garden.webp",
+     "topic": "medicine"
+    },
+    {
+     "title": "New study reveals how key genes help shape the developing human spine",
+     "url": "https://medicalxpress.com/news/2026-12-reveals-key-genes-human-spine.html",
+     "summary": "HOX genes are a family of 39 genes that help cells determine where they belong along the developing body, such as the neck, chest or lower back. They are among the most well-known genes in biology. Their discovery, which contributed to the 1995 Nobel Prize in Physiology or Medicine, revolutionized our understanding of how the body takes shape during early development.",
+     "source": "Medical Xpress",
+     "published": "2026-12-31T17:00:02+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2022/xray-spine.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Brain cooling during stroke treatment shows mixed results in clinical trials",
+     "url": "https://medicalxpress.com/news/2026-12-brain-cooling-treatment-results-clinical.html",
+     "summary": "A blood clot blocking a large artery in the brain can lead to a stroke whose outcomes range from weakness or paralysis to death. Endovascular thrombectomy (EVT) is a standard minimally invasive surgical procedure that uses a thin tube inside the blood vessels to remove such blood clots in eligible patients. Even when EVT is successful and blood flow is restored, many patients continue to struggle with everyday…",
+     "source": "Medical Xpress",
+     "published": "2026-12-31T15:20:01+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/brain-cooling-during-s.jpg",
      "topic": "medicine"
     }
    ],
@@ -331,129 +322,129 @@
    "color": "#e4572e",
    "articles": [
     {
-     "title": "Cold-health alert across England as Storm Eric is set to bring snow and high winds to UK",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
-     "summary": "Met Office issues yellow weather warnings for snow across large parts of England, Wales and Scotland Snow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as authorities warn of extra pressure on health services in the cold weather across England. Storm Eric is set to bring windy conditions across southern England and Wales, with snow possible at higher elevations…",
-     "source": "The Guardian",
-     "published": "2026-12-31T12:38:47+00:00",
-     "image": "https://i.guim.co.uk/img/media/bdc48326f3818dbbb9f206bae5cdb3eef870f155/149_0_3464_2772/master/3464.jpg?width=700&quality=85&auto=format&fit=max&s=7bef943274dd02720c9feeb1480ab490",
-     "topic": "world"
-    },
-    {
-     "title": "One million set to descend on Sydney Harbour for New Year’s Eve fireworks",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-     "summary": "Early display paying tribute to First Nations history lights up city while 500,000 are expected in Melbourne Crowds have gathered around Sydney Harbour to see the early New Year’s Eve fireworks display ahead of the main event at midnight. A dazzling display lit up the Harbour Bridge as other towns and cities across Australia counted down to their own celebrations.",
-     "source": "The Guardian",
-     "published": "2026-12-31T12:37:22+00:00",
-     "image": "https://i.guim.co.uk/img/media/473f09d56aa1ab976f0f0cc0d206bc7b2d3abc79/192_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=d8a3125386e55ad46d8776b34026ec2e",
-     "topic": "world"
-    },
-    {
-     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-     "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+     "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+     "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
      "source": "BBC World",
-     "published": "2026-12-31T12:33:17+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg",
+     "published": "2027-01-01T13:10:09+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
      "topic": "world"
     },
     {
-     "title": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
-     "url": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
-     "summary": "Pro-Palestinian flags and banners have become a regular sight in Turkish stadiums amid Israel's genocidal war on Gaza.",
-     "source": "Al Jazeera",
-     "published": "2026-12-31T12:29:02+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AA-20261222-43428638-43428622-ARTISTS_FROM_GAZA_EXPRESSED_THEIR_GRATITUDE_TO_TURKIYE_THROUGH_THEIR_DRAWINGS_FOR_THE_GAZA_MARCH-1798656207.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
-     "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
-     "summary": "Assassinations mark the continuation of Israel’s covert operations, alongside open conflict.",
-     "source": "Al Jazeera",
-     "published": "2026-12-31T12:12:55+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b25204e8880-1797595214_ad3a9a-1798715625.jpg?resize=1200%2C630&quality=80",
-     "topic": "world"
-    },
-    {
-     "title": "Energy price cap expected to fall by just 1% in April due to cost of grid upgrades",
-     "url": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
-     "summary": "Experts says bills will remain high for at least six months as millions in Great Britain face 26% rise from 1 January Business live – latest updates Millions of people who are already bracing for a steep rise in energy costs from New Year’s Day have been warned that bills will remain high until the summer because of the cost of upgrading Great Britain’s electricity grid. The energy price cap will rise by 26% from 1…",
+     "title": "Nuclear plant could be built in south Wales without UK government signoff",
+     "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+     "summary": "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concerns A “micro” nuclear energy plant could be built in south Wales without UK government permission under an untested area of devolution law, raising concerns about national oversight. Plans for the privately funded plant at Llynfi, a former coal-fired power station between Bridgend and Maesteg, were…",
      "source": "The Guardian",
-     "published": "2026-12-31T12:09:37+00:00",
-     "image": "https://i.guim.co.uk/img/media/bf895d419b661bb8e452da929fdd018e71fffbe0/1248_526_6163_4931/master/6163.jpg?width=700&quality=85&auto=format&fit=max&s=544ce3d8ae64487a6d9636ef30c190d1",
+     "published": "2027-01-01T13:00:20+00:00",
+     "image": "https://i.guim.co.uk/img/media/c5101cd4caab4acc339b5aa583c98bbfc750cdcb/93_35_2484_1985/master/2484.jpg?width=700&quality=85&auto=format&fit=max&s=0c2ac40cb42010d9b59b9f332a6f16a5",
      "topic": "world"
     },
     {
-     "title": "‘Wiped off the face of the earth’: meet the UK man on a mission to bring back polytechnics",
-     "url": "https://www.theguardian.com/education/2026/dec/31/wiped-off-the-face-of-the-earth-meet-the-uk-man-on-a-mission-to-bring-back-polytechnics",
-     "summary": "They disappeared three decades ago but Richard Robinson wants them revived – and he may get a boost from the PM Polytechnics disappeared from British education more than 30 years ago, when they were transformed into fully fledged universities. But one man thinks their image deserves to be revived – and he’s sold a thousand hoodies, T-shirts and baseball caps to prove it. Richard Robinson enrolled at Oxford…",
+     "title": "Digested week: The joy of missing out and 88 returned wigs help 2026 end on a high | Lucy Mangan",
+     "url": "https://www.theguardian.com/uk-news/2027/jan/01/digested-week-joy-of-missing-out-returned-wigs-2026-end-on-a-high",
+     "summary": "Why dwell on political events when a chow chow has entered the Vatican and there is a nice slice of schadenfreude to enjoy? Like massages and like sex, Christmas is lovely when it stops. At last we have reached the far side, the calm after the storm, the bit where there are no people (goodbye family! Goodbye friends! Goodbye guest of all kinds! It was a particular kind of torture to have you. Yes, absolutely, same…",
      "source": "The Guardian",
-     "published": "2026-12-31T12:00:51+00:00",
-     "image": "https://i.guim.co.uk/img/media/c3100c153b4ac6121ab07109153b0d7e8da07806/14_0_10338_8266/master/10338.jpg?width=700&quality=85&auto=format&fit=max&s=4297bb348ae22561b1ebd08042a1a125",
+     "published": "2027-01-01T12:56:21+00:00",
+     "image": "https://i.guim.co.uk/img/media/9b292ed15e1988df015ae4cf451aec620bdd5c88/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=14ce8b26a8caad176e6e6af8c396c63d",
      "topic": "world"
     },
     {
-     "title": "European memorial for the victims of totalitarianism moves closer to reality",
-     "url": "https://www.theguardian.com/world/2026/dec/31/never-break-love-into-crumbs-an-extraordinary-letter-from-a-mother-to-her-daughter-on-the-eve-of-her-execution",
-     "summary": "Final letter of executed Czech dissident to her teenage daughter to form part of remembrance of millions of victims On a bright winter morning, a steady stream of people cross Esplanade Solidarność in Brussels, reading phones, pulling suitcases or walking purposefully across the blank pedestrian area alongside the European parliament. It seems unlikely, but this workaday corner of Brussels could one day evoke the…",
-     "source": "The Guardian",
-     "published": "2026-12-31T12:00:49+00:00",
-     "image": "https://i.guim.co.uk/img/media/a8328b5e76d99fdfd56e23771d738d6d6c559ac5/116_0_1767_1414/master/1767.jpg?width=700&quality=85&auto=format&fit=max&s=f31c87f2116720cc83e20619e64e494c",
-     "topic": "world"
-    },
-    {
-     "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
-     "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-     "summary": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acceptable to Washington. The foreign minister, Abbas Araghchi, said Iranian forces were more prepared for war than at any…",
-     "source": "The Guardian",
-     "published": "2026-12-31T11:43:09+00:00",
-     "image": "https://i.guim.co.uk/img/media/0316e0b599637d06672c86abfc6afd28ea9ecb2d/107_0_3518_2815/master/3518.jpg?width=700&quality=85&auto=format&fit=max&s=006bff68504b5412de43d53a43a73fbe",
-     "topic": "world"
-    },
-    {
-     "title": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
-     "url": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss",
-     "summary": "Egyptian striker has helped Turkish Super League team Trabzonspor in their title challenge.",
+     "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+     "summary": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
      "source": "Al Jazeera",
-     "published": "2026-12-31T11:31:33+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2295492595-1789897578-1798710120.jpg?resize=1200%2C630&quality=80",
+     "published": "2027-01-01T12:54:02+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/wide-thumb-gaza-0101-1798807995.png?resize=1920%2C1080&quality=80",
      "topic": "world"
     },
     {
-     "title": "Turkiye expects return to F-35 programme after removal of S-400s",
-     "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
-     "summary": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia's S-400 systems left the country.",
+     "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+     "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+     "summary": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say.",
      "source": "Al Jazeera",
-     "published": "2026-12-31T11:29:04+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/getty_6ad93dbdd2-1792622013.jpg?resize=1920%2C1440",
+     "published": "2027-01-01T12:52:59+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26365635759257-1798804884.jpg?resize=1920%2C1440",
      "topic": "world"
     },
     {
-     "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
-     "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
-     "summary": "Prime Minister Peter Magyar says man suspected of shooting dead a nine-year-old Roma girl posted racist threats online.",
-     "source": "Al Jazeera",
-     "published": "2026-12-31T11:28:13+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/04/getty_69dd2276b4-1776099958.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-     "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+     "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+     "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+     "summary": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
      "source": "BBC World",
-     "published": "2026-12-31T11:25:36+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+     "published": "2027-01-01T12:16:53+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/03df/live/592bb830-05df-11f2-8a05-a59d269f810f.jpg",
      "topic": "world"
     },
     {
-     "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-     "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+     "title": "Indian-administered Kashmir mourns avalanche victims",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
+     "summary": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
+     "source": "Al Jazeera",
+     "published": "2027-01-01T12:01:22+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798804760.jpg?resize=1620%2C1080&quality=80",
+     "topic": "world"
+    },
+    {
+     "title": "US school group that educates children using AI prepares to open London branch",
+     "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+     "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027. Alpha School, which relies on screen-based learning while charging US students up to £55,000 a year, has been wining and…",
+     "source": "The Guardian",
+     "published": "2027-01-01T12:00:19+00:00",
+     "image": "https://i.guim.co.uk/img/media/457439fd3342fac20dc0b800cae82ff0a0733388/1397_0_5397_4320/master/5397.jpg?width=700&quality=85&auto=format&fit=max&s=1e51f61588c85018b13bfae41d5f946f",
+     "topic": "world"
+    },
+    {
+     "title": "Ethiopia’s elusive quest for regional hegemony",
+     "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
+     "summary": "Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan.",
+     "source": "Al Jazeera",
+     "published": "2027-01-01T11:59:41+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b356d560cd3-1798663510.jpg?resize=1920%2C1440",
+     "topic": "world"
+    },
+    {
+     "title": "Darts player’s amputated toe, pickled in vodka for 27 years, sells for £5,000",
+     "url": "https://www.theguardian.com/uk-news/2027/jan/01/darts-players-amputated-toe-pickled-in-vodka-for-27-years-sells-for-5000",
+     "summary": "Former champion Bobby George had kept toe in jar behind his home bar since it was removed because of genetic deformity They say that one person’s trash is another one’s treasure. And in the world of sporting memorabilia, it seems, that includes an amputated toe. Aaron Devitt, an insurance executive, has become the proud owner of the darts player Bobby George ’s pickled appendage after paying £5,000 for it at…",
+     "source": "The Guardian",
+     "published": "2027-01-01T11:58:39+00:00",
+     "image": "https://i.guim.co.uk/img/media/7d06a5f70c4294a230c7f4917ae80ecff3bb5b99/148_0_1958_1566/master/1958.jpg?width=700&quality=85&auto=format&fit=max&s=cf89b7365c0a431af82c48a542a7c18a",
+     "topic": "world"
+    },
+    {
+     "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
+     "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+     "summary": "At least 65 people killed by avalanche that ​buried Gund Gul Sheikh, with 13 others believed trapped Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit village in Indian-administered Kashmir, an army official has said. At least 65 people have been ⁠killed by the avalanche that ​buried Gund Gul Sheikh village, in the Gurez valley in the Himalayas, the federal minister…",
+     "source": "The Guardian",
+     "published": "2027-01-01T11:52:54+00:00",
+     "image": "https://i.guim.co.uk/img/media/aa8b0d33b3dc6fa4a65e2c086095cb8b7e157f6d/72_0_815_652/master/815.jpg?width=700&quality=85&auto=format&fit=max&s=e033546eed1e73a878df24da58a3a350",
+     "topic": "world"
+    },
+    {
+     "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+     "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+     "summary": "Search and rescue teams continue looking for 13 missing residents, official says.",
+     "source": "Al Jazeera",
+     "published": "2027-01-01T11:50:58+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-01T103052Z_1111571410_RC2MJPAENGWE_RTRMADP_3_INDONESIA-FLOODS-1798799773.jpg?resize=1200%2C630",
+     "topic": "world"
+    },
+    {
+     "title": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
+     "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
+     "summary": "Latest such step by Beijing ends the Uighur language's equal status with Mandarin in Xinjiang.",
+     "source": "Al Jazeera",
+     "published": "2027-01-01T11:49:00+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26345347130731-1798799447.jpg?resize=1920%2C1440",
+     "topic": "world"
+    },
+    {
+     "title": "In pictures: World rings in new year with spectacular celebrations",
+     "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+     "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
      "source": "BBC World",
-     "published": "2026-12-31T11:19:18+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+     "published": "2027-01-01T11:47:07+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg",
      "topic": "world"
     }
    ],
@@ -484,6 +475,15 @@
    "icon": "🏛️",
    "color": "#b8860b",
    "articles": [
+    {
+     "title": "Philosophers Comment on the US Attack on Cuba",
+     "url": "https://dailynous.com/2026/12/31/philosophers-comment-on-the-us-attack-on-cuba/",
+     "summary": "Over at Philosophy Goes to War, Graham Parsons (Vassar) is hosting a series of posts by philosophers on the US attack on Cuba. So far, […]",
+     "source": "Daily Nous",
+     "published": "2026-12-31T19:10:02+00:00",
+     "image": "https://dailynous.com/wp-content/uploads/2016/01/trump-2.jpg",
+     "topic": "philosophy"
+    },
     {
      "title": "Humanism isn’t the same as human exceptionalism | Letters",
      "url": "https://www.theguardian.com/world/2026/dec/30/humanism-isnt-the-same-as-human-exceptionalism",
@@ -539,15 +539,6 @@
      "topic": "philosophy"
     },
     {
-     "title": "Philosophy Summer Programs for High School Students – 2027",
-     "url": "https://dailynous.com/2026/12/29/philosophy-summer-programs-for-high-school-students-2027/",
-     "summary": "Please use the comments section on this post to share information about Summer 2027 Programs in Philosophy for high school students. If you are organizing […]",
-     "source": "Daily Nous",
-     "published": "2026-12-29T15:57:57+00:00",
-     "image": "https://dailynous.com/wp-content/uploads/2026/12/summer-programs-2027-high-school-1024x731.jpg",
-     "topic": "philosophy"
-    },
-    {
      "title": "How to have an existential crisis and (kind of) enjoy it | Nadine Levy",
      "url": "https://www.theguardian.com/commentisfree/2026/dec/28/how-to-have-an-existential-crisis-and-kind-of-enjoy-it",
      "summary": "There is a temptation to bypass a good crisis or squeeze a useful lesson out of it. Instead, I choose to follow the example of a good Buddhist Get our weekend culture and lifestyle email A friend of mine is a clown. Like, a literal clown. That’s her job. She has clowned in theatres, public squares, aged care and with people living with dementia. She tells me that clowning can be serious and poignant, and I believe…",
@@ -599,6 +590,15 @@
    "icon": "💞",
    "color": "#e0457b",
    "articles": [
+    {
+     "title": "Your Happiness Calendar for January 2027",
+     "url": "https://greatergood.berkeley.edu/article/item/your_happiness_calendar_for_january_2027",
+     "summary": "Our monthly Happiness Calendar is a day-by-day guide to well-being. This month, we hope it helps you find hope in a new year. To open the clickable calendar, click on the image below. (Please note: If you are having trouble clicking on calendar links with the Chrome browser, try these tips to fix the issue or try a different browser.) {embed=\"happiness_calendar/subscribe\"} View the latest calendar here.",
+     "source": "Greater Good",
+     "published": "2027-01-01T11:37:00+00:00",
+     "image": "https://greatergood.berkeley.edu/images/uploads/GGSC_Happiness_Calendar_Jan_2027.jpg",
+     "topic": "relationships"
+    },
     {
      "title": "You be the judge: should my wife stop leaving cups all over the house?",
      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/31/you-be-the-judge-should-my-wife-stop-leaving-cups-all-over-the-house",
@@ -752,15 +752,6 @@
      "published": "2026-12-27T14:00:54+00:00",
      "image": "https://i.guim.co.uk/img/media/36ec20c53a077d6c3a20438d547316e8007aade3/0_0_1959_1568/master/1959.png?width=700&quality=85&auto=format&fit=max&s=67cb38b1ebca05bbc63ac24e5e2f7f4a",
      "topic": "career"
-    },
-    {
-     "title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
-     "url": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
-     "summary": "Former Labour leader backs campaign for fathers to have more than just the statutory fortnight off at £184 a week Neil Kinnock has joined senior politicians in urging Andy Burnham to overhaul paternity leave, admitting that he regrets not having spent more time with his children. Ahead of the publication of a parental leave review, the former leader of the Labour party said the UK should look to countries where…",
-     "source": "The Guardian",
-     "published": "2026-12-25T13:00:54+00:00",
-     "image": "https://i.guim.co.uk/img/media/120a68b95d3f61fa73f03dd08b36bdb25847df89/189_0_4329_3463/master/4329.jpg?width=700&quality=85&auto=format&fit=max&s=41931e1ed1d8340920d1d001d4c3ff4c",
-     "topic": "career"
     }
    ],
    "sources": [
@@ -833,15 +824,6 @@
      "source": "ScienceDaily",
      "published": "2026-12-27T16:03:59+00:00",
      "image": "https://www.sciencedaily.com/images/1920/high-blood-pressure-monitor.webp",
-     "topic": "nutrition"
-    },
-    {
-     "title": "A common dietary fat may be fueling chronic itching",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
-     "summary": "A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces itch. Disrupting this pathway significantly reduced itching in mice.",
-     "source": "ScienceDaily",
-     "published": "2026-12-25T03:27:26+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/young-man-scratching-itchy-skin.webp",
      "topic": "nutrition"
     }
    ],
