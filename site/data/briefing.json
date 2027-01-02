@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-01T13:37:45.719703+00:00",
+ "generated_at": "2027-01-02T12:10:40.232457+00:00",
  "highlights": [
-  "https://www.psypost.org/parents-happiness-is-linked-to-how-their-culture-handles-uncertainty-new-study-suggests/",
-  "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
-  "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+  "https://www.psypost.org/stable-romantic-relationships-are-linked-to-higher-blood-levels-of-a-brain-relat/",
+  "https://www.theguardian.com/science/2027/jan/02/project-living-heart-laboratory-cardiac-defects-children",
+  "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
   "https://dailynous.com/2026/12/31/philosophers-comment-on-the-us-attack-on-cuba/",
-  "https://greatergood.berkeley.edu/article/item/your_happiness_calendar_for_january_2027",
+  "https://www.theguardian.com/lifeandstyle/2027/jan/02/blind-date-liz-paul",
   "https://www.theguardian.com/commentisfree/2026/dec/31/maxxing-maxxed-out-minimise-life-style-declutter",
-  "https://www.sciencedaily.com/releases/2026/12/261230080901.htm"
+  "https://www.sciencedaily.com/releases/2026/12/261218221253.htm"
  ],
  "topics": [
   {
@@ -17,57 +17,66 @@
    "color": "#7c5cff",
    "articles": [
     {
-     "title": "Parents’ happiness is linked to how their culture handles uncertainty, new study suggests",
-     "url": "https://www.psypost.org/parents-happiness-is-linked-to-how-their-culture-handles-uncertainty-new-study-suggests/",
-     "summary": "Does parenthood relate to happiness differently around the world? A survey of more than 330,000 people in 82 countries suggests parents report slightly lower well-being than nonparents primarily in cultures that prefer predictability and routines.",
+     "title": "Long-term love linked to higher blood levels of brain-related protein",
+     "url": "https://www.psypost.org/stable-romantic-relationships-are-linked-to-higher-blood-levels-of-a-brain-relat/",
+     "summary": "A study of 60 healthy adults links long-term, satisfying romantic relationships to higher blood levels of BDNF, a protein tied to brain plasticity and stress regulation.",
      "source": "PsyPost",
-     "published": "2027-01-01T13:00:16+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/happy-family-parents-with-children.jpg",
+     "published": "2027-01-02T12:00:27+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2027/01/old-couple-in-love.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Psychology study finds popular New Year’s resolution advice shows no convincing payoff over 12 months",
-     "url": "https://www.psypost.org/psychology-study-finds-popular-new-years-resolution-advice-shows-no-convincing-payoff-over-12-months/",
-     "summary": "Popular goal-setting advice may do little to help New Year’s resolutions last. In a yearlong study published in PLOS One, one-time prompts on social support, subgoals, or SMART goals showed no convincing benefit over no extra advice.",
+     "title": "Shyer high school seniors tend to have slightly more gray matter in a brain region linked to self-control",
+     "url": "https://www.psypost.org/shyer-high-school-seniors-tend-to-have-slightly-more-gray-matter-in-a-brain-region-linked-to-self-control/",
+     "summary": "High school seniors who rated themselves as shyer tended to have slightly more gray matter in a right frontal self-control region, according to a study in Cerebral Cortex. Lower extraversion partly linked the two.",
      "source": "PsyPost",
-     "published": "2027-01-01T11:00:14+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/choosing-between-food-or-exercise.jpg",
+     "published": "2027-01-02T11:00:27+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2027/01/prefrontal-cortext.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Fear of rejection and pressure to “be a man” linked to deeper frustration over not finding a partner",
-     "url": "https://www.psypost.org/fear-of-rejection-and-pressure-to-be-a-man-linked-to-deeper-frustration-over-not-finding-a-partner/",
-     "summary": "Even among young men experiencing similar levels of romantic loneliness, those worried about falling short of masculine norms report more frustration over not finding a partner, according to new research published in the European Journal of Social Psychology.",
+     "title": "People naturally time their breathing to sense both heartbeats and light touch",
+     "url": "https://www.psypost.org/people-naturally-time-their-breathing-to-sense-both-heartbeats-and-light-touch/",
+     "summary": "Volunteers naturally align their breaths with upcoming sensory cues and spot both faint heartbeats and subtle touches more accurately while exhaling, extending active sensing to internal bodily awareness.",
      "source": "PsyPost",
-     "published": "2027-01-01T01:00:34+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2025/06/sad-depressed-man.jpg",
+     "published": "2027-01-02T01:00:34+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2025/07/breathing-exercise.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Separation anxiety and parental accommodation are more tightly linked when attachment security is lower",
-     "url": "https://www.psypost.org/child-attachment-security-shapes-the-link-between-parental-accommodation-and-sep/",
-     "summary": "When parents adjust daily routines to calm a child's fears, how strongly does that tie to separation anxiety? A study of 243 anxious children suggests the strength of that link varies with attachment security.",
+     "title": "Principals at U.S. schools with all-day phone bans report better student mood, more socializing, and less cyberbullying",
+     "url": "https://www.psypost.org/principals-at-u-s-schools-with-all-day-phone-bans-report-better-student-mood-more-socializing-and-less-cyberbullying/",
+     "summary": "A national survey of U.S. public middle and high school principals finds that nearly three in four schools now ban cell phones all day, and leaders at those schools report better mood, less cyberbullying, and more socializing.",
      "source": "PsyPost",
-     "published": "2026-12-31T23:00:16+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2023/05/sad-boy-child.jpg",
+     "published": "2027-01-01T23:00:31+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/phone-ban.jpg",
      "topic": "psychology"
     },
     {
-     "title": "New study sheds light on how appreciating your body relates to sexual difficulties, for both you and your partner",
-     "url": "https://www.psypost.org/new-study-sheds-light-on-how-appreciating-your-body-relates-to-sexual-difficulties-for-both-you-and-your-partner/",
-     "summary": "People who appreciate their bodies tend to report fewer distressing sexual difficulties, regardless of gender identity or sexual orientation. A study of 151 couples suggests their partners report fewer difficulties too, though only among heterosexual partners.",
+     "title": "Study challenges the longstanding belief that women lack a post-orgasmic refractory period",
+     "url": "https://www.psypost.org/study-challenges-the-longstanding-belief-that-women-lack-a-post-orgasmic-refractory-period/",
+     "summary": "A small study published in The Journal of Sexual Medicine challenges a 1960s model of human physiology, suggesting women may experience a temporary post-climax recovery period much like men do.",
      "source": "PsyPost",
-     "published": "2026-12-31T21:00:58+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2026/12/happy-couple-in-bed.jpg",
+     "published": "2027-01-01T21:00:30+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2025/01/woman-bed-pleasure-big-o.jpg",
      "topic": "psychology"
     },
     {
-     "title": "Why does MDMA make heavy-drinking rats cut back? Neuroscientists point to the amygdala",
-     "url": "https://www.psypost.org/why-does-mdma-make-heavy-drinking-rats-cut-back-neuroscientists-point-to-the-amygdala/",
-     "summary": "MDMA, the drug known as ecstasy, made rats bred for heavy drinking cut back on alcohol from the very first dose, without changing their anxiety. The effect may involve the brain's own opioid-like signaling systems.",
+     "title": "Psychology says young people haven’t only become harder on themselves since the late 1980s. They’ve become harder on each other",
+     "url": "https://www.psypost.org/psychology-says-young-people-havent-only-become-harder-on-themselves-since-the-late-1980s-theyve-become-harder-on-each-other/",
+     "summary": "Thirty-five years of data on nearly 83,000 college students show the sharpest rise in perfectionism is an accelerating dread of mistakes, self-doubt, and outside judgment that began around 2000. Even as perfectionism became more common, its links to anxiety and depression did not weaken.",
      "source": "PsyPost",
-     "published": "2026-12-31T19:00:19+00:00",
-     "image": "https://www.psypost.org/wp-content/uploads/2024/11/prefrontal-cortext-amygdala-hypothalamus-cerebellum-hippocampus.jpg",
+     "published": "2027-01-01T19:00:28+00:00",
+     "image": "https://www.psypost.org/wp-content/uploads/2026/12/stressed-college-student-woman.jpg",
+     "topic": "psychology"
+    },
+    {
+     "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+     "summary": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the door to an entirely new approach to treating the disorder.",
+     "source": "ScienceDaily",
+     "published": "2027-01-01T12:53:41+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/human-brain-activity-neuron-close-up.webp",
      "topic": "psychology"
     },
     {
@@ -162,129 +171,129 @@
    "color": "#0fa3b1",
    "articles": [
     {
-     "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
-     "url": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
-     "summary": "Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people Cheryl Gates was looking for answers. Her 10-year marriage had become strained, and in 2025 she increasingly took solace in ChatGPT, asking it for advice on gardening, children’s activities and her marital life. The 43-year-old vented about her husband being “controlling”…",
+     "title": "Doctors aim to build ‘living heart’ to help babies born with cardiac defects",
+     "url": "https://www.theguardian.com/science/2027/jan/02/project-living-heart-laboratory-cardiac-defects-children",
+     "summary": "US-funded project plans to create tissue to repair or replace parts of organ and end need for repeated operations Doctors have begun a highly ambitious project to build a living heart in the laboratory in the hope of producing tissues and ultimately whole organs for infants and babies born with life-threatening heart defects. The radical approach aims to end the repeated operations that children with severe…",
      "source": "The Guardian",
-     "published": "2027-01-01T12:00:19+00:00",
-     "image": "https://i.guim.co.uk/img/media/eb1178366a65ee1f55e69c30b22ad3f008ae323a/137_0_2507_2006/master/2507.jpg?width=700&quality=85&auto=format&fit=max&s=5ef7679fefe03da2db4d99dd7c3b0b25",
+     "published": "2027-01-02T11:00:46+00:00",
+     "image": "https://i.guim.co.uk/img/media/ff7fb4c4b516085b0cf3e3d07a8d0eb937cb372f/590_0_4320_3456/master/4320.jpg?width=700&quality=85&auto=format&fit=max&s=3dd048ba085b3e0ceff328a863c6968b",
      "topic": "medicine"
     },
     {
-     "title": "Death of doctor jailed by China for criticising traditional medicine sparks grief and anger",
-     "url": "https://www.theguardian.com/world/2027/jan/01/tan-qindong-death-chinese-doctor-outpouring-sadness-china",
-     "summary": "News of Tan Qindong’s death rekindled outrage about his jailing in a case that epitomised the helplessness of ordinary people The death of a doctor in China has provoked an outpouring of sadness and anger online, years after he was imprisoned for almost 100 days for criticising a brand of traditional medicinal liquor. Tan Qindong, a former anaesthetist from the southern province of Guangdong, died of a cardiac…",
+     "title": "There’s a 70% likelihood of a global pandemic in the next 25 years. Are we prepared for it? | Devi Sridhar",
+     "url": "https://www.theguardian.com/commentisfree/2027/jan/02/global-pandemic-prepared-mers-covid-lessons",
+     "summary": "The re-emergence of Mers has raised fears of an imminent Covid-style outbreak – but there are clear lessons we can take from 2021 to get ahead of that Prof Devi Sridhar is chair of global public health at the University of Edinburgh Three cases of humans catching MERS-CoV , a serious coronavirus carried by camels, is causing major concern in the global health world right now. Why? This outbreak is unusual: none of…",
      "source": "The Guardian",
-     "published": "2027-01-01T11:30:16+00:00",
-     "image": "https://i.guim.co.uk/img/media/65ca2ed91f33aec0a42ebd96f3ca6a9c011c54ea/0_137_2000_1600/master/2000.jpg?width=700&quality=85&auto=format&fit=max&s=c965eeae386b9c3e68067fb453aebc3d",
+     "published": "2027-01-02T08:00:42+00:00",
+     "image": "https://i.guim.co.uk/img/media/4514322b738fb288a9f6899fcd0d2d964c44d1e3/743_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=8d54fdfc422b5e83fda6e9e3ffaf7fdd",
      "topic": "medicine"
     },
     {
-     "title": "Young men: are you under pressure over your fitness and appearance?",
-     "url": "https://www.theguardian.com/society/2027/jan/01/young-men-pressure-fitness-appearance-diet-looksmaxxing",
-     "summary": "How do you feel about the way you look? Are you taking steps to try to change it? We would like to hear from you As we enter the new year, we again face the annual push to lose weight, join the gym and get fit. There has long been an expectation on young women to present the perfect body type, but in recent years young men have come under growing pressure to match up to the hypermuscled images of social media.",
-     "source": "The Guardian",
-     "published": "2027-01-01T09:00:16+00:00",
-     "image": "https://i.guim.co.uk/img/media/dab916f99f3a65c7fe1bd3b22596b044beec675e/317_0_4275_3420/master/4275.jpg?width=700&quality=85&auto=format&fit=max&s=6ae78b2970bbd1225ce3285f561816a0",
-     "topic": "medicine"
-    },
-    {
-     "title": "Competing in Miss Universe was 'life-changing'",
-     "url": "https://www.bbc.co.uk/news/articles/cmvgg80nzdwyo?at_medium=RSS&at_campaign=rss",
-     "summary": "Angela Aumonier, who represents Great Britain, says the experience has given her a stronger voice.",
+     "title": "My best friend tried to be my surrogate three times after cancer left me infertile",
+     "url": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o?at_medium=RSS&at_campaign=rss",
+     "summary": "Jordan went through three rounds of IVF to try and make her best friend's dream of having a child come true.",
      "source": "BBC Health",
-     "published": "2027-01-01T07:42:39+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5cf8/live/19eb0700-0537-11f2-99bc-6bc8f8b395ce.jpg",
+     "published": "2027-01-02T07:42:58+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e8db/live/a117f820-febe-11f1-b629-6b90790b66f4.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Closed community hub premises could be sold",
-     "url": "https://www.bbc.co.uk/news/articles/ckx22wp10z0jo?at_medium=RSS&at_campaign=rss",
-     "summary": "Administrators explore options for the sale and future use of Romney Marsh Community Hub in Kent.",
+     "title": "Charity gives advice on loneliness over new year",
+     "url": "https://www.bbc.co.uk/news/articles/cxp88v2vv229o?at_medium=RSS&at_campaign=rss",
+     "summary": "Islanders are urged to look out for lonely people and respect their boundaries.",
      "source": "BBC Health",
-     "published": "2027-01-01T07:04:26+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1634/live/70ca3440-0502-11f2-b979-8da7a3a83feb.png",
+     "published": "2027-01-02T07:27:09+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c925/live/d98f9af0-0526-11f2-99bc-6bc8f8b395ce.jpg",
      "topic": "medicine"
     },
     {
-     "title": "More than 1,000 under-fives with obesity treated in English hospitals in 2026",
-     "url": "https://www.theguardian.com/society/2027/jan/01/more-than-1000-under-fives-with-obesity-treated-in-english-hospitals-in-2026",
-     "summary": "NHS data analysis alarms public health experts who fear government has axed plan forcing retailers to sell healthier food More than 1,000 children with obesity aged four and under were treated in hospital in England last year, according to NHS figures that have prompted alarm among public health experts. Rising numbers of children are dangerously overweight, with 11% already officially living with obesity when they…",
-     "source": "The Guardian",
-     "published": "2027-01-01T06:00:13+00:00",
-     "image": "https://i.guim.co.uk/img/media/76f942f41947736fffc59db9dfeeb64f339c6466/0_0_3540_2832/master/3540.jpg?width=700&quality=85&auto=format&fit=max&s=f613cf25b069e2ab74cbf101bb9105d1",
-     "topic": "medicine"
-    },
-    {
-     "title": "Best of 2026: The body snatchers: how a young Nigerian man was lured to London in an organ-trafficking plot – podcast",
-     "url": "https://www.theguardian.com/news/audio/2027/jan/01/best-of-2026-the-body-snatchers-how-a-young-nigerian-man-was-lured-to-london-in-an-organ-trafficking-plot-podcast",
-     "summary": "To celebrate the winter edition of the Long Read magazine, every Monday and Friday for the rest of December we’re publishing some of our favourite crime-themed audio long reads of 2026, or an archive story from the magazine. Each episode features an introduction from one of the long read editors. This week from August: Daniel was working at a market in Lagos when he was given the chance to start anew in the UK. He…",
-     "source": "The Guardian",
-     "published": "2027-01-01T05:00:11+00:00",
-     "image": "https://i.guim.co.uk/img/media/16cf57f3b18d47aa2909be1969ea874598c1b907/0_998_4000_3198/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=02ebaaf6450509296e4a3119bb4198c6",
-     "topic": "medicine"
-    },
-    {
-     "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
-     "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
-     "summary": "Health leaders and politicians hail landmark law designed to create country’s first smoke-free generation The UK has permanently banned the sale or supply of cigarettes to anyone born after 2008 in a landmark moment for public health, becoming only the second country in the world to launch a generational ban on tobacco sales. On Friday, it became illegal to sell cigarettes and other tobacco products, herbal smoking…",
-     "source": "The Guardian",
-     "published": "2027-01-01T05:00:10+00:00",
-     "image": "https://i.guim.co.uk/img/media/c03d132e8ab9b1ec9f0165ccbcbc49fb9858ccf8/695_0_3542_2832/master/3542.jpg?width=700&quality=85&auto=format&fit=max&s=6514e076df2f1fc636c9fa4eaced1a89",
-     "topic": "medicine"
-    },
-    {
-     "title": "Why your hangover might feel especially bad - and food swaps to try today",
-     "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-     "summary": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
-     "source": "BBC Health",
-     "published": "2027-01-01T01:43:13+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6047/live/4a9a2dd0-051f-11f2-857b-116d6e26972c.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "Lifelong smoking ban for under-18s starts in UK",
-     "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
-     "summary": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
-     "source": "BBC Health",
-     "published": "2027-01-01T00:03:29+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "South Africa confirms Zika virus in traveler from Vietnam",
-     "url": "https://medicalxpress.com/news/2026-12-south-africa-zika-virus-vietnam.html",
-     "summary": "South Africa has said a traveler returning from Vietnam was confirmed as having the Zika virus, but there was no evidence of local transmission.",
-     "source": "Medical Xpress",
-     "published": "2026-12-31T17:20:01+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2017/zika.jpg",
-     "topic": "medicine"
-    },
-    {
-     "title": "Scientists identify nearly 500 chemicals in pesticides that may increase breast cancer risk",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
-     "summary": "Scientists have identified nearly 500 chemicals used in pesticide products that may increase breast cancer risk, many of which receive limited safety scrutiny. The discovery raises troubling questions about everyday chemical exposures as breast cancer rates climb, particularly among younger women.",
+     "title": "A natural molecule could help you lose weight without losing the joy of eating",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261218221253.htm",
+     "summary": "Researchers have uncovered a previously unknown appetite-regulating system that could lead to weight-loss drugs with fewer side effects than Ozempic and Wegovy. A naturally occurring peptide called BRP3 helped obese mice lose 10% of their body weight in just two weeks without making food appear less rewarding.",
      "source": "ScienceDaily",
-     "published": "2026-12-31T17:11:49+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/spraying-pesticides-plants-in-garden.webp",
+     "published": "2027-01-02T01:02:57+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/happy-skinny-woman-eating-cheesecake.webp",
      "topic": "medicine"
     },
     {
-     "title": "New study reveals how key genes help shape the developing human spine",
-     "url": "https://medicalxpress.com/news/2026-12-reveals-key-genes-human-spine.html",
-     "summary": "HOX genes are a family of 39 genes that help cells determine where they belong along the developing body, such as the neck, chest or lower back. They are among the most well-known genes in biology. Their discovery, which contributed to the 1995 Nobel Prize in Physiology or Medicine, revolutionized our understanding of how the body takes shape during early development.",
+     "title": "Law creating 'smoke-free generation' enters into force in UK",
+     "url": "https://medicalxpress.com/news/2027-01-law-free-generation-uk.html",
+     "summary": "A new law enters into force Friday across the U.K., aiming to create a new generation of young adults who will never be legally allowed to buy cigarettes.",
      "source": "Medical Xpress",
-     "published": "2026-12-31T17:00:02+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2022/xray-spine.jpg",
+     "published": "2027-01-01T20:25:20+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2027/a-new-law-comes-into-f.jpg",
      "topic": "medicine"
     },
     {
-     "title": "Brain cooling during stroke treatment shows mixed results in clinical trials",
-     "url": "https://medicalxpress.com/news/2026-12-brain-cooling-treatment-results-clinical.html",
-     "summary": "A blood clot blocking a large artery in the brain can lead to a stroke whose outcomes range from weakness or paralysis to death. Endovascular thrombectomy (EVT) is a standard minimally invasive surgical procedure that uses a thin tube inside the blood vessels to remove such blood clots in eligible patients. Even when EVT is successful and blood flow is restored, many patients continue to struggle with everyday…",
+     "title": "Calcifications in body tissues driven by universal pathology",
+     "url": "https://medicalxpress.com/news/2026-12-calcifications-body-tissues-driven-universal.html",
+     "summary": "The human kidney, heart and breast are very different organs and tissue types, but all suffer from disease-associated deposits of calcium minerals, from kidney stones to heart valve stiffening to breast lumps and cancers. Those calcifications all start to form the same way: with tiny, round droplets of amorphous calcium phosphate, researchers report in a new study that provides the first comprehensive look at the…",
      "source": "Medical Xpress",
-     "published": "2026-12-31T15:20:01+00:00",
-     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/brain-cooling-during-s.jpg",
+     "published": "2027-01-01T19:00:08+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/calcifications-in-body.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Timing is everything in new cancer vaccine design",
+     "url": "https://medicalxpress.com/news/2026-12-cancer-vaccine.html",
+     "summary": "When it comes to training the immune system to fight cancer, slow and steady might win the race. By harnessing structural nanomedicine, Northwestern University scientists discovered that controlling where and how quickly immune cells process vaccine ingredients can generate more powerful cancer-fighting T cells.",
+     "source": "Medical Xpress",
+     "published": "2027-01-01T19:00:01+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cancer-vaccine-1.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call",
+     "url": "https://www.theguardian.com/commentisfree/2027/jan/01/the-guardian-view-on-early-onset-cancer-a-medical-mystery-and-a-societal-wake-up-call",
+     "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at why some cancers are rising faster in younger adults and what governments can do to reverse this worrying trend It is one of the most baffling mysteries in modern medicine. Across the developed world there has been a worrying rise in so-called early-onset cancers – that is, cases affecting people below the…",
+     "source": "The Guardian",
+     "published": "2027-01-01T17:30:25+00:00",
+     "image": "https://i.guim.co.uk/img/media/35142d02632f0283952ef16e472f76500f72b341/1440_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=31ff77371beaf3fcc9c0e0b21cfab44c",
+     "topic": "medicine"
+    },
+    {
+     "title": "CT scans on asymptomatic patients are not the best use of resources | Letter",
+     "url": "https://www.theguardian.com/science/2027/jan/01/ct-scans-on-asymptomatic-patients-are-not-the-best-use-of-resources",
+     "summary": "Responding to an article on the use of AI to detect cardiovascular disease, Dr Michael Jackson applauds the technology but recommends a focus on disease prevention News that AI-driven analysis of CT scans in asymptomatic patients can detect evidence of cardiovascular disease, which that was previously invisible to human radiologists ( New AI tool spots heart inflammation years before it can cause heart attack, 29…",
+     "source": "The Guardian",
+     "published": "2027-01-01T16:13:51+00:00",
+     "image": "https://i.guim.co.uk/img/media/099e4dddffde92adb15e1e65b538b017d6ee7b9a/327_0_6139_4912/master/6139.jpg?width=700&quality=85&auto=format&fit=max&s=1d237136e93bf821017f4f5733735528",
+     "topic": "medicine"
+    },
+    {
+     "title": "A natural compound in green tea may help build muscle and fight fat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261218221248.htm",
+     "summary": "Scientists have discovered that a powerful compound in green tea may activate a hidden gut-brain signaling pathway that regulates metabolism, appetite, and muscle growth. Animal experiments suggest this mechanism could help control blood sugar, limit weight gain, and even mimic certain benefits of exercise.",
+     "source": "ScienceDaily",
+     "published": "2027-01-01T15:05:26+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/fresh-green-tea-with-tea-leaves.webp",
+     "topic": "medicine"
+    },
+    {
+     "title": "‘Community is fundamental’: how to inspire young black people to give blood",
+     "url": "https://www.theguardian.com/society/2027/jan/01/how-to-inspire-young-black-people-give-blood",
+     "summary": "Grassroots campaigns are trying to help the NHS remedy a chronic shortage of black donors Nnenna Ohaka was inspired to encourage more young black people to give blood by her passion for raising awareness on health disparities, especially regarding conditions that disproportionately affect black communities. “I donate blood myself, and I started to encourage my friends to donate by hosting intimate blood drives for…",
+     "source": "The Guardian",
+     "published": "2027-01-01T15:00:22+00:00",
+     "image": "https://i.guim.co.uk/img/media/ae2f53c5480d491896869860447b4750d9bdb464/260_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=02d84b4511bd740894211c491b6354f0",
+     "topic": "medicine"
+    },
+    {
+     "title": "The molecular flexibility of 'good' cholesterol offers new clues about its function in familial hypercholesterolemia",
+     "url": "https://medicalxpress.com/news/2026-12-molecular-flexibility-good-cholesterol-clues.html",
+     "summary": "Having high blood levels of \"good\" cholesterol does not necessarily imply greater protection against cardiovascular disease. Just as important as the amount of cholesterol transported by high-density lipoproteins (HDL) is the ability of these particles to perform their biological functions.",
+     "source": "Medical Xpress",
+     "published": "2027-01-01T14:20:02+00:00",
+     "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-molecular-flexibil-1.jpg",
+     "topic": "medicine"
+    },
+    {
+     "title": "Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs",
+     "url": "https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers",
+     "summary": "Tutus used to get caught in the wheels of Suzie Birchwood’s chair. Now costumes fitted with electrodes are freeing her to dance without fear Suzie Birchwood has spent years mastering classical ballet from her wheelchair, learning to use its movement as an extension of her body. She can glide across a stage and appear to hover, or tilt backwards before sweeping upright again. Pushing against the chair to stand, she…",
+     "source": "The Guardian",
+     "published": "2027-01-01T14:00:20+00:00",
+     "image": "https://i.guim.co.uk/img/media/6e41875d304fb42297fc2c820e4b31ad5f484954/527_74_5435_4348/master/5435.jpg?width=700&quality=85&auto=format&fit=max&s=4455b95a8cb9c360c619d96f0d7e140f",
      "topic": "medicine"
     }
    ],
@@ -322,129 +331,129 @@
    "color": "#e4572e",
    "articles": [
     {
-     "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-     "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+     "title": "At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live",
+     "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+     "summary": "Iran claims Mojtaba Khamenei not dead, though no independent confirmation is available Full report: US and Israel launch airstrikes against Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the…",
+     "source": "The Guardian",
+     "published": "2027-01-02T12:02:24+00:00",
+     "image": "https://i.guim.co.uk/img/media/b677732b4d6b93f15b281201fa5d374950d0d836/0_0_2118_1696/master/2118.jpg?width=700&quality=85&auto=format&fit=max&s=c5ed23fa1edf1b18a8d3e44639dd3a03",
+     "topic": "world"
+    },
+    {
+     "title": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
+     "url": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble",
+     "summary": "The US leader has targeted an Iranian military only strengthened by previous attacks, and put Gulf states at risk again US-Israel attacks on Iran – latest updates Full report: US and Israel launch airstrikes against Iran As Donald Trump launched his third attempt in 19 months to wipe out Iran’s leadership, he likened the entire Islamic Revolutionary Guards Corps to a cancer that had to be eradicated. Judging by the…",
+     "source": "The Guardian",
+     "published": "2027-01-02T12:00:49+00:00",
+     "image": "https://i.guim.co.uk/img/media/3d5cad9ef67ce0abd5959fdf3a0f06d90fa637c0/455_0_4291_3433/master/4291.jpg?width=700&quality=85&auto=format&fit=max&s=f53394cf221c97981870a2126483dfb5",
+     "topic": "world"
+    },
+    {
+     "title": "Democrat who treated wounded children in Gaza seeks answers on US weapons to Israel",
+     "url": "https://www.theguardian.com/us-news/2027/jan/02/adam-hamawy-democrat-congress",
+     "summary": "Adam Hamawy, who hopes to lead delegation to Gaza, to use oversight powers to test whether US transfers are legal Adam Hamawy, the army combat surgeon who treated wounded children in Gaza before winning a House seat in New Jersey , says he intends to use Congress’s oversight powers to test whether US weapons transfers to Israel comply with US and international law – and hopes to lead a congressional delegation into…",
+     "source": "The Guardian",
+     "published": "2027-01-02T12:00:48+00:00",
+     "image": "https://i.guim.co.uk/img/media/32caa3624e92ab5d08de58c1ed116cc2dbada642/499_0_5001_4000/master/5001.jpg?width=700&quality=85&auto=format&fit=max&s=d37e4fca1b39ed6978762d001ccdcd07",
+     "topic": "world"
+    },
+    {
+     "title": "World reacts to renewed US-Israeli attacks on Iran",
+     "url": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+     "summary": "Countries from around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
+     "source": "Al Jazeera",
+     "published": "2027-01-02T11:19:59+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AA-20270102-43517594-43517582-USISRAELI_AIRSTRIKE_HITS_SHAHID_KHARRAZI_COMPLEX_IN_TEHRAN-1798878465.jpg?resize=1920%2C1440",
+     "topic": "world"
+    },
+    {
+     "title": "How fresh attacks on Iran by US and Israel have unfolded",
+     "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+     "summary": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
      "source": "BBC World",
-     "published": "2027-01-01T13:10:09+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+     "published": "2027-01-02T11:15:04+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fb56/live/a8834a90-069f-11f2-b95c-3b742ce37f43.png",
      "topic": "world"
     },
     {
-     "title": "Nuclear plant could be built in south Wales without UK government signoff",
-     "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
-     "summary": "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concerns A “micro” nuclear energy plant could be built in south Wales without UK government permission under an untested area of devolution law, raising concerns about national oversight. Plans for the privately funded plant at Llynfi, a former coal-fired power station between Bridgend and Maesteg, were…",
-     "source": "The Guardian",
-     "published": "2027-01-01T13:00:20+00:00",
-     "image": "https://i.guim.co.uk/img/media/c5101cd4caab4acc339b5aa583c98bbfc750cdcb/93_35_2484_1985/master/2484.jpg?width=700&quality=85&auto=format&fit=max&s=0c2ac40cb42010d9b59b9f332a6f16a5",
-     "topic": "world"
-    },
-    {
-     "title": "Digested week: The joy of missing out and 88 returned wigs help 2026 end on a high | Lucy Mangan",
-     "url": "https://www.theguardian.com/uk-news/2027/jan/01/digested-week-joy-of-missing-out-returned-wigs-2026-end-on-a-high",
-     "summary": "Why dwell on political events when a chow chow has entered the Vatican and there is a nice slice of schadenfreude to enjoy? Like massages and like sex, Christmas is lovely when it stops. At last we have reached the far side, the calm after the storm, the bit where there are no people (goodbye family! Goodbye friends! Goodbye guest of all kinds! It was a particular kind of torture to have you. Yes, absolutely, same…",
-     "source": "The Guardian",
-     "published": "2027-01-01T12:56:21+00:00",
-     "image": "https://i.guim.co.uk/img/media/9b292ed15e1988df015ae4cf451aec620bdd5c88/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=14ce8b26a8caad176e6e6af8c396c63d",
-     "topic": "world"
-    },
-    {
-     "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
-     "summary": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
-     "source": "Al Jazeera",
-     "published": "2027-01-01T12:54:02+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/wide-thumb-gaza-0101-1798807995.png?resize=1920%2C1080&quality=80",
-     "topic": "world"
-    },
-    {
-     "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
-     "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
-     "summary": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say.",
-     "source": "Al Jazeera",
-     "published": "2027-01-01T12:52:59+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26365635759257-1798804884.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-     "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
-     "summary": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
+     "title": "What we know about US and Israel's latest strikes on Iran",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+     "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
      "source": "BBC World",
-     "published": "2027-01-01T12:16:53+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/03df/live/592bb830-05df-11f2-8a05-a59d269f810f.jpg",
+     "published": "2027-01-02T11:13:58+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
      "topic": "world"
     },
     {
-     "title": "Indian-administered Kashmir mourns avalanche victims",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
-     "summary": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
+     "title": "America’s military supremacy is exposing the limits of its power",
+     "url": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+     "summary": "From Cuba to Iran, Washington is demonstrating its capacity to destroy, but not to secure the political outcomes it wants.",
      "source": "Al Jazeera",
-     "published": "2027-01-01T12:01:22+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798804760.jpg?resize=1620%2C1080&quality=80",
+     "published": "2027-01-02T11:02:26+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AA-20270102-43517594-43517578-USISRAELI_AIRSTRIKE_HITS_SHAHID_KHARRAZI_COMPLEX_IN_TEHRAN-1798878446.jpg?resize=1920%2C1440",
      "topic": "world"
     },
     {
-     "title": "US school group that educates children using AI prepares to open London branch",
-     "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
-     "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027. Alpha School, which relies on screen-based learning while charging US students up to £55,000 a year, has been wining and…",
+     "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+     "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+     "summary": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
+     "source": "Al Jazeera",
+     "published": "2027-01-02T10:43:57+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2021/04/2019-02-15T101344Z_1018502762_RC1263A11080_RTRMADP_3_EMIRATES-DRONES.jpg?resize=1920%2C1440",
+     "topic": "world"
+    },
+    {
+     "title": "Dukes of Hazard: aristocratic drivers more likely to have UK penalty points",
+     "url": "https://www.theguardian.com/world/2027/jan/02/aristocratic-drivers-more-likely-to-have-uk-penalty-points",
+     "summary": "Lords and ladies rack up motoring offences at twice the rate of commoners, DVLA figures show Drivers with aristocratic titles are far more likely than ordinary motorists to have UK penalty points on their licence, official data shows. As the 12 days of Christmas count down, evidence has emerged that lords may indeed be leaping the red lights and ladies dancing past the speed limit.",
      "source": "The Guardian",
-     "published": "2027-01-01T12:00:19+00:00",
-     "image": "https://i.guim.co.uk/img/media/457439fd3342fac20dc0b800cae82ff0a0733388/1397_0_5397_4320/master/5397.jpg?width=700&quality=85&auto=format&fit=max&s=1e51f61588c85018b13bfae41d5f946f",
+     "published": "2027-01-02T10:00:46+00:00",
+     "image": "https://i.guim.co.uk/img/media/35d838c6fc7b5e20dfc85f5e6a202029ff0451e3/0_0_2883_2307/master/2883.jpg?width=700&quality=85&auto=format&fit=max&s=0a9774e582e484b9ca68eb5f60e5435d",
      "topic": "world"
     },
     {
-     "title": "Ethiopia’s elusive quest for regional hegemony",
-     "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
-     "summary": "Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan.",
+     "title": "As US, Israel resume strikes on Iran, what happens next?",
+     "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+     "summary": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
      "source": "Al Jazeera",
-     "published": "2027-01-01T11:59:41+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b356d560cd3-1798663510.jpg?resize=1920%2C1440",
+     "published": "2027-01-02T10:00:45+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/epa_6b385a2a8a77-1798855210.jpg?resize=1920%2C1440",
      "topic": "world"
     },
     {
-     "title": "Darts player’s amputated toe, pickled in vodka for 27 years, sells for £5,000",
-     "url": "https://www.theguardian.com/uk-news/2027/jan/01/darts-players-amputated-toe-pickled-in-vodka-for-27-years-sells-for-5000",
-     "summary": "Former champion Bobby George had kept toe in jar behind his home bar since it was removed because of genetic deformity They say that one person’s trash is another one’s treasure. And in the world of sporting memorabilia, it seems, that includes an amputated toe. Aaron Devitt, an insurance executive, has become the proud owner of the darts player Bobby George ’s pickled appendage after paying £5,000 for it at…",
+     "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+     "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+     "summary": "British leader reiterated need for ‘meaningful diplomacy’ in call with US president, Downing Street spokesperson says US and Israel attack Iran – latest updates Full report Andy Burnham attempted to persuade Donald Trump to consider “alternatives” to attacking Iran during a telephone call before renewed US military action in Iran. The British prime minister’s appeal for “restraint” went unheeded, with the US…",
      "source": "The Guardian",
-     "published": "2027-01-01T11:58:39+00:00",
-     "image": "https://i.guim.co.uk/img/media/7d06a5f70c4294a230c7f4917ae80ecff3bb5b99/148_0_1958_1566/master/1958.jpg?width=700&quality=85&auto=format&fit=max&s=cf89b7365c0a431af82c48a542a7c18a",
+     "published": "2027-01-02T09:56:52+00:00",
+     "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=700&quality=85&auto=format&fit=max&s=623c67f614e21b86621652396f8b86b9",
      "topic": "world"
     },
     {
-     "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
-     "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
-     "summary": "At least 65 people killed by avalanche that ​buried Gund Gul Sheikh, with 13 others believed trapped Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit village in Indian-administered Kashmir, an army official has said. At least 65 people have been ⁠killed by the avalanche that ​buried Gund Gul Sheikh village, in the Gurez valley in the Himalayas, the federal minister…",
+     "title": "Colombia’s president says strike on drug trafficking group kills 31",
+     "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+     "summary": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
+     "source": "Al Jazeera",
+     "published": "2027-01-02T09:48:13+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26338711310301-1797305682.jpg?resize=1920%2C1440",
+     "topic": "world"
+    },
+    {
+     "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+     "url": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+     "summary": "President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again.",
+     "source": "Al Jazeera",
+     "published": "2027-01-02T09:43:48+00:00",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20260916__C8FG863__v3__HighRes__LebanonIsraelIranUsWar-1795281239.jpg?resize=1920%2C1440",
+     "topic": "world"
+    },
+    {
+     "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+     "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+     "summary": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck status at home would make him far more mercurial and dangerous on the world stage, he has put them to rest with airstrikes on Cuba and Iran in the same week. Trump has responded to historic…",
      "source": "The Guardian",
-     "published": "2027-01-01T11:52:54+00:00",
-     "image": "https://i.guim.co.uk/img/media/aa8b0d33b3dc6fa4a65e2c086095cb8b7e157f6d/72_0_815_652/master/815.jpg?width=700&quality=85&auto=format&fit=max&s=e033546eed1e73a878df24da58a3a350",
-     "topic": "world"
-    },
-    {
-     "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
-     "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
-     "summary": "Search and rescue teams continue looking for 13 missing residents, official says.",
-     "source": "Al Jazeera",
-     "published": "2027-01-01T11:50:58+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-01T103052Z_1111571410_RC2MJPAENGWE_RTRMADP_3_INDONESIA-FLOODS-1798799773.jpg?resize=1200%2C630",
-     "topic": "world"
-    },
-    {
-     "title": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
-     "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
-     "summary": "Latest such step by Beijing ends the Uighur language's equal status with Mandarin in Xinjiang.",
-     "source": "Al Jazeera",
-     "published": "2027-01-01T11:49:00+00:00",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26345347130731-1798799447.jpg?resize=1920%2C1440",
-     "topic": "world"
-    },
-    {
-     "title": "In pictures: World rings in new year with spectacular celebrations",
-     "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-     "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-     "source": "BBC World",
-     "published": "2027-01-01T11:47:07+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg",
+     "published": "2027-01-02T09:01:35+00:00",
+     "image": "https://i.guim.co.uk/img/media/9d8baac94c4cf3508c0f80fb2b97eb35188f5fcf/553_0_4855_3884/master/4855.jpg?width=700&quality=85&auto=format&fit=max&s=fd51776511b53da218c5e3cad450e2b2",
      "topic": "world"
     }
    ],
@@ -546,15 +555,6 @@
      "published": "2026-12-27T14:00:53+00:00",
      "image": "https://i.guim.co.uk/img/media/8337e1b96958e1202d822be2d7425ccbecd698be/1_0_2499_2000/master/2499.jpg?width=700&quality=85&auto=format&fit=max&s=bb56dd43e6681c74412e8d7718fe011f",
      "topic": "philosophy"
-    },
-    {
-     "title": "Feelings of empathy may be vital, but they are not necessarily rational | Letters",
-     "url": "https://www.theguardian.com/world/2026/dec/25/feelings-of-empathy-may-be-vital-but-they-are-not-necessarily-rational",
-     "summary": "Feelings alone can’t combat the climate crisis, writes Caroline New , while Isaac Lamb offers an existentialist view I’d like to introduce a couple of distinctions to the interesting disagreement David Runciman outlines in his article about empathy ( The empath strikes back, 20 December ). Ethics are sets of human-made rules embedded in cultures and polities; some codified, some inferred from tradition. They are…",
-     "source": "The Guardian",
-     "published": "2026-12-25T17:28:00+00:00",
-     "image": "https://i.guim.co.uk/img/media/a11e50edebe1eadedf60f3955bac0949ffa4bbf1/753_0_4688_3751/master/4688.jpg?width=700&quality=85&auto=format&fit=max&s=37a22840e8d727900b8f9036c07f6e5f",
-     "topic": "philosophy"
     }
    ],
    "sources": [
@@ -590,6 +590,24 @@
    "icon": "💞",
    "color": "#e0457b",
    "articles": [
+    {
+     "title": "Blind date: ‘We got into bike chat and he lost me for a while’",
+     "url": "https://www.theguardian.com/lifeandstyle/2027/jan/02/blind-date-liz-paul",
+     "summary": "Liz, 62, a retired IT manager and trainer, meets Paul, 61, a local authority lawyer What were you hoping for? A good meal, pleasant and interesting company and (who knows) true love?",
+     "source": "The Guardian",
+     "published": "2027-01-02T06:00:43+00:00",
+     "image": "https://i.guim.co.uk/img/media/806c018d87bf421e9bbfa5bfaa30ea5e7078e134/0_0_5000_4000/master/5000.png?width=700&quality=85&auto=format&fit=max&s=25cc2aadd4e4b9f65dfbf785dfad0204",
+     "topic": "relationships"
+    },
+    {
+     "title": "My sultry summer: At 25, I slept with men across Europe, nursed several broken hearts – and it felt great",
+     "url": "https://www.theguardian.com/lifeandstyle/2027/jan/02/my-sultry-summer-at-25-i-slept-with-men-across-europe-nursed-several-broken-hearts-and-it-felt-great",
+     "summary": "All along I’d been complaining to my flatmate about the men I’d been seeing, until one said: ‘You’re just as bad as any of us’ It was 2004. I was 25 and it was my second-to-last night in London. I’d come to do the young playwright’s program at the Royal Court. I’d learned a lot in the program, but I learned even more from sleeping with men across Europe and having my flatmate Emma counsel me through several broken…",
+     "source": "The Guardian",
+     "published": "2027-01-01T14:00:24+00:00",
+     "image": "https://i.guim.co.uk/img/media/868fce7314ba43fda4a543da09ae6bc9c8c03390/0_66_2418_1934/master/2418.jpg?width=700&quality=85&auto=format&fit=max&s=292b936e529718e9908c1360111cf601",
+     "topic": "relationships"
+    },
     {
      "title": "Your Happiness Calendar for January 2027",
      "url": "https://greatergood.berkeley.edu/article/item/your_happiness_calendar_for_january_2027",
@@ -660,24 +678,6 @@
      "source": "The Guardian",
      "published": "2026-12-27T11:00:48+00:00",
      "image": "https://i.guim.co.uk/img/media/f4214bcdfa7cae3f682fd52458d19f94136a9603/0_0_2000_1600/master/2000.jpg?width=700&quality=85&auto=format&fit=max&s=1b7567cb4c130d6988b19ed46469f46c",
-     "topic": "relationships"
-    },
-    {
-     "title": "My libido is high, but I feel my wife sees sex as something to cross off her to-do list | Ask Annalisa Barbieri",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/my-libido-is-high-but-my-wife-sees-sex-as-something-to-cross-off-her-to-do-list",
-     "summary": "Couples’ therapy would help you to look at this together, and it may also be useful to explore your difficult adolescence I’m a 44-year-old man, married for 16 years to a woman I met 18 years ago. She is 39. We are childless by choice and live an interesting life filled with shared interests and mutual love. After all these years, we still have a lot to tell each other every day; and I desire her more than ever. The…",
-     "source": "The Guardian",
-     "published": "2026-12-27T06:00:43+00:00",
-     "image": "https://i.guim.co.uk/img/media/3c967e9db66946ed0bf7a09256ccfc1e371489a0/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=4a7f84aac864188892dba48898d0034e",
-     "topic": "relationships"
-    },
-    {
-     "title": "The moment I knew: I turned him down in high school – 17 years later on New Year’s Eve, he changed my mind",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-moment-i-knew-new-years-eve-circus",
-     "summary": "Lizzie McRae was having a summer fling with Robbie. On the last day of the year he was her date to a party, on one condition – he had to bring his juggling balls Find more stories from the moment I knew series Robbie and I met in after-school drama class in 2001 in Armidale, Australia when we were 12 years old. We went to different schools but became fast friends. He asked me out in year eight but I turned him down.…",
-     "source": "The Guardian",
-     "published": "2026-12-26T19:00:30+00:00",
-     "image": "https://i.guim.co.uk/img/media/402cfa0e7f5599cfafb272d533a0f086c9f43635/48_0_2399_1920/master/2399.jpg?width=700&quality=85&auto=format&fit=max&s=6cf307da424b138f2265b7197c928934",
      "topic": "relationships"
     }
    ],
@@ -782,6 +782,33 @@
    "color": "#3aa655",
    "articles": [
     {
+     "title": "A natural molecule could help you lose weight without losing the joy of eating",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261218221253.htm",
+     "summary": "Researchers have uncovered a previously unknown appetite-regulating system that could lead to weight-loss drugs with fewer side effects than Ozempic and Wegovy. A naturally occurring peptide called BRP3 helped obese mice lose 10% of their body weight in just two weeks without making food appear less rewarding.",
+     "source": "ScienceDaily",
+     "published": "2027-01-02T01:02:57+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/happy-skinny-woman-eating-cheesecake.webp",
+     "topic": "nutrition"
+    },
+    {
+     "title": "A natural compound in green tea may help build muscle and fight fat",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261218221248.htm",
+     "summary": "Scientists have discovered that a powerful compound in green tea may activate a hidden gut-brain signaling pathway that regulates metabolism, appetite, and muscle growth. Animal experiments suggest this mechanism could help control blood sugar, limit weight gain, and even mimic certain benefits of exercise.",
+     "source": "ScienceDaily",
+     "published": "2027-01-01T15:05:26+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/fresh-green-tea-with-tea-leaves.webp",
+     "topic": "nutrition"
+    },
+    {
+     "title": "Avoiding these three risk factors could mean living 13 more years without dementia",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm",
+     "summary": "People who avoided three major risk factors in midlife (high blood pressure, diabetes, and smoking) lived nearly 13 years longer without dementia than those with all three. The findings suggest that protecting cardiovascular health could be an important strategy for extending the number of years people live with their memory and thinking abilities intact.",
+     "source": "ScienceDaily",
+     "published": "2027-01-01T14:34:43+00:00",
+     "image": "https://www.sciencedaily.com/images/1920/fit-happy-senior-couple-city-park.webp",
+     "topic": "nutrition"
+    },
+    {
      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
      "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
@@ -806,24 +833,6 @@
      "source": "ScienceDaily",
      "published": "2026-12-28T14:50:22+00:00",
      "image": "https://www.sciencedaily.com/images/1920/hand-holding-vitamin-d-pill-in-sunshine.webp",
-     "topic": "nutrition"
-    },
-    {
-     "title": "A common eye health supplement could supercharge cancer treatments",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
-     "summary": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
-     "source": "ScienceDaily",
-     "published": "2026-12-28T10:42:26+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/cell-explosion-cancer-destruction.webp",
-     "topic": "nutrition"
-    },
-    {
-     "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
-     "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
-     "source": "ScienceDaily",
-     "published": "2026-12-27T16:03:59+00:00",
-     "image": "https://www.sciencedaily.com/images/1920/high-blood-pressure-monitor.webp",
      "topic": "nutrition"
     }
    ],
